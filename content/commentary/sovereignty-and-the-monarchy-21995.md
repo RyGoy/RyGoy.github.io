@@ -9,6 +9,7 @@ connects:
   - "/library/letters-patent-1947/"
   - "/library/stone-canadas-admiralty-court/"
   - "/library/whyte-a-constitutional-conference/"
+  - "/articles/scott-duncan/dustin-myhead/"
 ---
 
 These are not the same thing. The Founding Fathers of America made the mistake of discarding the monarchy instead of consciously crafting a version of their own. More than 200 years later, the role of a proper [English-style Monarch](https://thetenderforlaw.com/library/the-english-constitution/) is needed, and no one knows why. That is what this writing aims to explain.
