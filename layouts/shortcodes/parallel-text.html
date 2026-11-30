@@ -1,0 +1,5 @@
+{{- /* One column of a {{< parallel >}} block: lang (so readers and browsers know the language) and label (shown above it). The body is Markdown. */ -}}
+<div class="parallel-text"{{ with .Get "lang" }} lang="{{ . }}"{{ end }}>
+  {{- with .Get "label" }}<p class="parallel-label">{{ . }}</p>{{ end }}
+  {{ .Inner | .Page.RenderString (dict "display" "block") }}
+</div>

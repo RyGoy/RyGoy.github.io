@@ -1016,6 +1016,28 @@ iframe.video-embed { border: 1px solid var(--line); }
 .prose table { display: block; max-width: 100%; overflow-x: auto; margin-bottom: 1.5em; border-collapse: collapse; font-size: .95rem; }
 .prose td, .prose th { border: 1px solid var(--line); padding: .6rem .9rem; text-align: left; }
 .prose hr { border: 0; border-top: 1px solid var(--line); margin-block: 2.5rem; }
+/* A block that opens on a click (layouts/shortcodes/collapsible.html), styled like the sidebar's fold-outs. */
+.collapsible { margin: 0 0 2.25rem; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.collapsible > summary { display: flex; align-items: center; justify-content: space-between; gap: .75rem; padding: .7rem 0; list-style: none; font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
+.collapsible > summary::-webkit-details-marker { display: none; }
+.collapsible > summary::after { content: "›"; font-size: 1.2rem; line-height: 1; transition: transform .2s; }
+.collapsible[open] > summary::after { transform: rotate(90deg); }
+.collapsible > summary:hover, .collapsible > summary:focus-visible { color: var(--text-bright); }
+.collapsible > summary:focus-visible { outline: 2px solid var(--accent-bright-74-text); outline-offset: 2px; }
+.collapsible-body { padding-top: 1.25rem; }
+.collapsible-body > .parallel:last-child { margin-bottom: 1.25rem; }
+
+/* A text and its translation side by side (layouts/shortcodes/parallel.html), stacked on phones. */
+.parallel { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; margin: 0 0 2.25rem; }
+.parallel-text + .parallel-text { padding-left: 2rem; border-left: 1px solid var(--line); }
+.parallel-label { margin: 0 0 .4rem; font-size: .75rem; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
+.prose .parallel-text p { margin-bottom: 1em; font-size: 1rem; line-height: 1.75; }
+.prose .parallel-text p.parallel-label { margin-bottom: .4rem; font-size: .75rem; line-height: 1.4; }
+.prose .parallel-text > :last-child { margin-bottom: 0; }
+@media (max-width: 48rem) {
+  .parallel { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
+  .parallel-text + .parallel-text { padding: 1.25rem 0 0; border-left: 0; border-top: 1px solid var(--line); }
+}
 .site-footer { margin-top: 5rem; border-top: 1px solid var(--accent-deep-56-line); padding: 2.5rem 0 1.5rem; color: var(--text-dim); background: var(--arcade) 0 0 / 1.2rem 1.2rem repeat-x; }
 .footer-intro { display: flex; align-items: center; flex-wrap: wrap; gap: 1.3rem; padding-bottom: 2rem; margin-bottom: 2rem; border-bottom: 1px solid var(--line); }
 .footer-intro .seal { flex: none; width: 48px; height: 48px; opacity: .65; }

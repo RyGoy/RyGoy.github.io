@@ -1,0 +1,10 @@
+{{- /* A block that opens on a click: <details> and <summary> around the output of the shortcodes inside it,
+     such as parallel. {{< collapsible summary="Show the notes" >}} … {{< /collapsible >}}. The inner content is
+     printed as it is, not rendered as Markdown (Goldmark here leaves out raw HTML, which would drop the inner
+     shortcodes' output), so put only shortcodes inside it. */ -}}
+<details class="collapsible">
+<summary>{{ .Get "summary" | default "Show" }}</summary>
+<div class="collapsible-body">
+{{ .Inner }}
+</div>
+</details>
