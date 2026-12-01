@@ -41,6 +41,16 @@ shelf = "Constitution"
 # The page draws on research notes kept outside the site (research_notes/"Macmillan Commission two narratives" in the project
 # folder); its earlier, longer versions (the two narratives, and the tightened history) are kept there in page_versions/.
 # Quotations were checked against their sources.
+# The emblem beside the title, in place of the rose window: the cobra in its own colours (static/images/emblems/cobra-colour.webp).
+emblem = "cobra"
+
+# The cobra is a link that plays this video in a pop-up (layouts/partials/page-emblem.html).
+[emblem_video]
+src = "/videos/truth-and-the-record.mp4"
+poster = "/videos/truth-and-the-record.webp"
+title = "Truth & the Record"
+width = 1920
+height = 1080
 
 [[links]]
 label = "French edition (PDF)"
