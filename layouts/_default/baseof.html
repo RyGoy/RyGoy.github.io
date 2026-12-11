@@ -1,3 +1,16 @@
+{{- /* A comment's own page (post_id set) is only a redirect to the comment inside its post's page, where the same text
+       already is. The comment pages were 74% of the published site (126,186 pages, 4.7 GB of 6.4 GB; GitHub Pages
+       stopped finishing deployments of it), and are noindex and left out of the sitemap and the search index. Their
+       addresses keep working. The comment's entry on the post's page is id="entry-<id>" (partials/entry.html). */ -}}
+{{- if isset .Params "post_id" -}}
+{{- $post := .Parent -}}
+{{- $to := printf "%s#entry-%s" $post.RelPermalink (.Params.id | string) -}}
+<!doctype html>
+<html lang="{{ site.LanguageCode | default "en" }}">
+<head><meta charset="utf-8"><title>{{ site.Title }}: comment</title><meta name="robots" content="noindex, follow"><link rel="canonical" href="{{ $post.Permalink }}"><meta http-equiv="refresh" content="0; url={{ $to }}"></head>
+<body><p><a href="{{ $to }}">Go to this comment on its post's page</a></p></body>
+</html>
+{{- else -}}
 <!doctype html>
 <html lang="{{ site.LanguageCode | default "en" }}">
 <head>{{ partial "head.html" . }}</head>
@@ -20,3 +33,4 @@
   </div>
 </body>
 </html>
+{{- end -}}
