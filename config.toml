@@ -59,6 +59,13 @@ on = false
 [params.comments_app]
 website = ""
 
+# Visitor counts (layouts/partials/head.html): Cloudflare Web Analytics, which sets no cookies. The token is the one
+# in the snippet Cloudflare gives for the site (dashboard: Analytics & Logs, Web Analytics); it is public, shown in
+# every page's source. Off, or with no token, no script is loaded. Numbers are in that dashboard.
+[params.analytics]
+on = true
+cloudflare_token = "61cac0fcf395456db40abe04b363fb3b"
+
 # Link previews when a page is shared (Open Graph and Twitter tags in layouts/partials/head.html, and the articles'
 # structured data): the one picture for every page, a 1200 by 630 card of the Grand Fluff Auto cover
 # (images/grand-fluff-auto.jpg, made with ImageMagick: the cover at full height over a blurred, darkened copy of itself).

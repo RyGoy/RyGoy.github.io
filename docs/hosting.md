@@ -24,6 +24,7 @@ flowchart LR
   visitor -->|pages| pages
   visitor -->|sign-in, progress| bot
   visitor -->|d3 on /commentary/| cdnjs[cdnjs, run by Cloudflare]
+  visitor -->|beacon on every page| cfwa[Cloudflare Web Analytics]
   telegram -->|webhook: notes, questions, /stop, /delete| bot
   bot -->|messages, reminders| telegram
   bot -->|commits approved notes| repo
@@ -39,11 +40,12 @@ flowchart LR
 | **Worker `ttfl-commentary-bot`** | **In use**: first deployed 12 Nov 2026, last deployed 13 Nov 2026 | `telegram-bot/wrangler.toml` (`main = "cloudflare.js"`) | Runs the commentary bot: Telegram passes every message and button press to it (the webhook), and it commits approved notes and answered questions to GitHub. Its address is `https://ttfl-commentary-bot.<your account>.workers.dev` (shown by `npx wrangler deploy` and in the Cloudflare dashboard). |
 | **The bot's four secrets** | **In use** | Set with `npx wrangler secret put`; held by Cloudflare, not readable back | `TELEGRAM_TOKEN`, `WEBHOOK_SECRET`, `MOD_CHAT_ID`, `GITHUB_TOKEN`. Moving hosts means supplying them again (below). |
 | **cdnjs** (`cdnjs.cloudflare.com`) | **In use** | `layouts/commentary/list.html`, the `d3` script | Serves the d3 library for the connections map on `/commentary/`. Cloudflare runs cdnjs as a free public file server; no account is involved. |
+| **Web Analytics** | **In use** | `[params.analytics]` in `config.toml` (the site's token), loaded by `layouts/partials/head.html` | Counts the site's visitors (pages, referrers, countries, devices, load times) without cookies: every page loads Cloudflare's beacon (`static.cloudflareinsights.com/beacon.min.js`). The numbers are in the Cloudflare dashboard under Analytics & Logs, Web Analytics. It counts by domain, so it carries over from GitHub Pages to the self-hosted copy. `on = false` in `config.toml` removes it. |
 | **`wrangler` login on this computer** | **In use** | `~/.config/.wrangler/` | Lets `npx wrangler …` act on your Cloudflare account. `npx wrangler logout` removes it. |
 | **Daily schedule** (cron trigger) | **Planned**: in `wrangler.toml` since PR #148, but not on Cloudflare yet | `[triggers]` in `telegram-bot/wrangler.toml` | Sends flash card reminders once a day at 15:07 UTC. It reaches Cloudflare with the next `npx wrangler deploy`, and does nothing until the accounts database exists. |
 | **D1 database `ttfl-accounts`** | **Planned**: not created | `[[d1_databases]]` in `telegram-bot/wrangler.toml` (commented out) | Would keep flash card accounts: each player's Telegram ID, first name, progress and reminder choice (`telegram-bot/schema.sql`). |
 
-**Not on Cloudflare:** the site itself (GitHub Pages, built by GitHub Actions) and the domain's DNS (register.com: `dns101.register.com`, `dns102.register.com`, pointing `thetenderforlaw.com` at GitHub Pages). Nothing on the site sends visitors through Cloudflare except the d3 file on `/commentary/`.
+**Not on Cloudflare:** the site itself (GitHub Pages, built by GitHub Actions) and the domain's DNS (register.com: `dns101.register.com`, `dns102.register.com`, pointing `thetenderforlaw.com` at GitHub Pages). Visitors reach Cloudflare only for the d3 file on `/commentary/` and the Web Analytics beacon on every page.
 
 Nothing else in the plan needs Cloudflare. Step 2 of the Telegram integration (flash card accounts) needs exactly three things from whatever host runs the bot: somewhere to run `bot.js`, a database, and a daily schedule. Both hosts below provide all three.
 

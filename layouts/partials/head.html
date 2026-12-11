@@ -51,4 +51,6 @@
 <script src="{{ "js/quatloos-links.js" | relURL }}" data-quatloos="{{ "library/quatloosers/" | relURL }}" defer></script>
 {{/* The sidebar's Webamp player, with its button in partials/navbar.html: [params.webamp_dock] in config.toml. */}}
 {{ if site.Params.webamp_dock.on }}<script src="{{ "js/webamp-dock.js" | relURL }}" defer></script>{{ end }}
+{{/* Visitor counts: Cloudflare Web Analytics' beacon (no cookies), [params.analytics] in config.toml. */}}
+{{ with site.Params.analytics }}{{ if and .on .cloudflare_token }}<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ .cloudflare_token }}"}'></script>{{ end }}{{ end }}
 {{ partialCached "terms-gate.html" . }}
