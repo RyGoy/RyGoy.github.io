@@ -1,0 +1,58 @@
+{{ define "main" }}
+{{/* Visitor statistics (content/stats.md), reached from the footer's shield. The numbers come live from the ttfl-stats
+     Worker (stats-worker/, [params.stats] in config.toml): Web Analytics totals for a period, and /me, the visitor's
+     own IP address and what Cloudflare reads from it, sent back to them alone. static/js/stats.js fills the page. */}}
+<header class="page-heading">
+  <h1>{{ .Title }}</h1>
+  <p class="stats-lede">How many people read the archive and where they come from, counted without cookies.</p>
+</header>
+<div class="stats reading-column" data-worker="{{ site.Params.stats.worker }}">
+  <noscript><p class="stats-note">The statistics need JavaScript.</p></noscript>
+  <section class="stats-counts" aria-labelledby="stats-counts">
+    <div class="section-heading"><h2 id="stats-counts">Visitors</h2><span class="rule" aria-hidden="true"></span></div>
+    <div class="stats-ranges" role="group" aria-label="Period">
+      <button type="button" data-range="1d" aria-pressed="false">24 hours</button>
+      <button type="button" data-range="7d" aria-pressed="true">7 days</button>
+      <button type="button" data-range="30d" aria-pressed="false">30 days</button>
+    </div>
+    <p class="stats-note" data-status>Loading…</p>
+    <div class="stats-body" hidden>
+      <dl class="stats-totals">
+        <div><dt>Visits</dt><dd data-total="visits"></dd></div>
+        <div><dt>Page views</dt><dd data-total="views"></dd></div>
+      </dl>
+      <figure class="stats-chart">
+        <div class="stats-columns" data-series></div>
+        <figcaption><span class="stats-key stats-key-visits"></span> Visits <span class="stats-key stats-key-views"></span> Page views <span data-axis></span></figcaption>
+      </figure>
+      <div class="stats-lists">
+        <section><h3>Pages</h3><ol data-list="paths"></ol></section>
+        <section><h3>Came from</h3><ol data-list="referrers"></ol></section>
+        <section><h3>Countries</h3><ol data-list="countries"></ol></section>
+        <section><h3>Browsers</h3><ol data-list="browsers"></ol></section>
+        <section><h3>Systems</h3><ol data-list="systems"></ol></section>
+        <section><h3>Devices</h3><ol data-list="devices"></ol></section>
+      </div>
+      <p class="stats-note stats-updated" data-updated></p>
+    </div>
+  </section>
+  <section class="stats-you" aria-labelledby="stats-you">
+    <div class="section-heading"><h2 id="stats-you">This is your IP</h2><span class="rule" aria-hidden="true"></span></div>
+    <p class="stats-ip" data-me="ip">…</p>
+    <dl class="stats-me">
+      <div><dt>Country</dt><dd data-me="country"></dd></div>
+      <div><dt>Region</dt><dd data-me="region"></dd></div>
+      <div><dt>City</dt><dd data-me="city"></dd></div>
+      <div><dt>Postal code</dt><dd data-me="postalCode"></dd></div>
+      <div><dt>Approximate position</dt><dd data-me="position"></dd></div>
+      <div><dt>Time zone</dt><dd data-me="timezone"></dd></div>
+      <div><dt>Network</dt><dd data-me="network"></dd></div>
+      <div><dt>Cloudflare data centre</dt><dd data-me="datacentre"></dd></div>
+      <div><dt>Languages</dt><dd data-me="languages"></dd></div>
+      <div><dt>Browser</dt><dd data-me="browser"></dd></div>
+    </dl>
+    <div class="prose">{{ .Content }}</div>
+  </section>
+</div>
+<script src="{{ "js/stats.js" | relURL }}" defer></script>
+{{ end }}

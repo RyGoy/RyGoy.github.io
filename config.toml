@@ -66,6 +66,11 @@ website = ""
 on = true
 cloudflare_token = "61cac0fcf395456db40abe04b363fb3b"
 
+# The visitor statistics page (/stats/, linked from the footer's shield): the ttfl-stats Worker (stats-worker/) that
+# hands it the Web Analytics totals and the visitor's own IP details. Empty: the page says it is not set up.
+[params.stats]
+worker = "https://ttfl-stats.commentaryttfl.workers.dev"
+
 # Link previews when a page is shared (Open Graph and Twitter tags in layouts/partials/head.html, and the articles'
 # structured data): the one picture for every page, a 1200 by 630 card of the Grand Fluff Auto cover
 # (images/grand-fluff-auto.jpg, made with ImageMagick: the cover at full height over a blurred, darkened copy of itself).

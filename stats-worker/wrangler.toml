@@ -1,0 +1,12 @@
+# The site's visitor statistics (/stats/) as a Worker (README.md): it asks Cloudflare's GraphQL Analytics API for the
+# Web Analytics totals and hands them to the page. Its one secret, CF_API_TOKEN (read-only: Account Analytics Read),
+# is set with `npx wrangler secret put CF_API_TOKEN`, not here.
+name = "ttfl-stats"
+main = "worker.js"
+compatibility_date = "2026-10-01"
+
+[vars]
+# The Cloudflare account that holds the Web Analytics site, and the site's tag (in the dashboard's address when the
+# site is open: ...?siteTag~in=<tag>). Neither is secret.
+ACCOUNT_ID = "8220f0a21af59622cc2a67dec38b6180"
+SITE_TAG = "51a92530ee084bccac7f3b75afa8354a"

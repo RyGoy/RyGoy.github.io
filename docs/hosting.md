@@ -25,6 +25,8 @@ flowchart LR
   visitor -->|sign-in, progress| bot
   visitor -->|d3 on /commentary/| cdnjs[cdnjs, run by Cloudflare]
   visitor -->|beacon on every page| cfwa[Cloudflare Web Analytics]
+  visitor -->|/stats/: totals, own IP| stats[Worker ttfl-stats]
+  stats -->|GraphQL Analytics API| cfwa
   telegram -->|webhook: notes, questions, /stop, /delete| bot
   bot -->|messages, reminders| telegram
   bot -->|commits approved notes| repo
@@ -41,11 +43,12 @@ flowchart LR
 | **The bot's four secrets** | **In use** | Set with `npx wrangler secret put`; held by Cloudflare, not readable back | `TELEGRAM_TOKEN`, `WEBHOOK_SECRET`, `MOD_CHAT_ID`, `GITHUB_TOKEN`. Moving hosts means supplying them again (below). |
 | **cdnjs** (`cdnjs.cloudflare.com`) | **In use** | `layouts/commentary/list.html`, the `d3` script | Serves the d3 library for the connections map on `/commentary/`. Cloudflare runs cdnjs as a free public file server; no account is involved. |
 | **Web Analytics** | **In use** | `[params.analytics]` in `config.toml` (the site's token), loaded by `layouts/partials/head.html` | Counts the site's visitors (pages, referrers, countries, devices, load times) without cookies: every page loads Cloudflare's beacon (`static.cloudflareinsights.com/beacon.min.js`). The numbers are in the Cloudflare dashboard under Analytics & Logs, Web Analytics. It counts by domain, so it carries over from GitHub Pages to the self-hosted copy. `on = false` in `config.toml` removes it. |
+| **Worker `ttfl-stats`** | **In use**: first deployed 11 Dec 2026 | `stats-worker/` (`wrangler.toml`, `worker.js`, `README.md`); `[params.stats]` in `config.toml` | Feeds `/stats/` (linked from the footer's shield) at `https://ttfl-stats.commentaryttfl.workers.dev`: the Web Analytics totals, read from Cloudflare's GraphQL Analytics API with its one secret, `CF_API_TOKEN` (read-only: Account Analytics Read), and `/me`, the visitor's own IP address and what Cloudflare reads from it, sent back to them alone and kept nowhere. |
 | **`wrangler` login on this computer** | **In use** | `~/.config/.wrangler/` | Lets `npx wrangler …` act on your Cloudflare account. `npx wrangler logout` removes it. |
 | **Daily schedule** (cron trigger) | **Planned**: in `wrangler.toml` since PR #148, but not on Cloudflare yet | `[triggers]` in `telegram-bot/wrangler.toml` | Sends flash card reminders once a day at 15:07 UTC. It reaches Cloudflare with the next `npx wrangler deploy`, and does nothing until the accounts database exists. |
 | **D1 database `ttfl-accounts`** | **Planned**: not created | `[[d1_databases]]` in `telegram-bot/wrangler.toml` (commented out) | Would keep flash card accounts: each player's Telegram ID, first name, progress and reminder choice (`telegram-bot/schema.sql`). |
 
-**Not on Cloudflare:** the site itself (GitHub Pages, built by GitHub Actions) and the domain's DNS (register.com: `dns101.register.com`, `dns102.register.com`, pointing `thetenderforlaw.com` at GitHub Pages). Visitors reach Cloudflare only for the d3 file on `/commentary/` and the Web Analytics beacon on every page.
+**Not on Cloudflare:** the site itself (GitHub Pages, built by GitHub Actions) and the domain's DNS (register.com: `dns101.register.com`, `dns102.register.com`, pointing `thetenderforlaw.com` at GitHub Pages). Visitors reach Cloudflare only for the d3 file on `/commentary/`, the Web Analytics beacon on every page and the `ttfl-stats` Worker on `/stats/`.
 
 Nothing else in the plan needs Cloudflare. Step 2 of the Telegram integration (flash card accounts) needs exactly three things from whatever host runs the bot: somewhere to run `bot.js`, a database, and a daily schedule. Both hosts below provide all three.
 

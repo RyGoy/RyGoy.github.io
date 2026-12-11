@@ -1129,8 +1129,9 @@ iframe.video-embed { border: 1px solid var(--line); }
 /* The shield of Canada's 1921 arms closes the licence line, half again the CC button's height, dimmed like the footer
    seal until pointed at. */
 .copyright > span { flex: 1 1 18rem; }
-.footer-shield { flex: none; margin-left: auto; width: 36px; height: 47px; opacity: .7; transition: opacity .2s; }
-.footer-shield:hover { opacity: 1; }
+.footer-shield-link { flex: none; margin-left: auto; line-height: 0; }
+.footer-shield { width: 36px; height: 47px; opacity: .7; transition: opacity .2s; }
+.footer-shield-link:is(:hover, :focus-visible) .footer-shield { opacity: 1; }
 .error-page { padding-bottom: 6rem; }
 @media (min-width: 100rem) {
   .site-shell { margin-right: auto; }
@@ -2048,3 +2049,42 @@ a.book-cobra:focus-visible { outline: 2px solid var(--accent); outline-offset: 4
 .musical-recap-button::after { box-shadow: inset 0 0 0 1px #0006, inset 0 0 0 .32rem #0000, inset 0 0 0 calc(.32rem + 1px) #0003; }
 .musical-recap-button span { filter: drop-shadow(0 1px 0 #fff3); }
 :root:not([data-theme="light"]) .musical-recap-button:hover { box-shadow: 0 0 0 1.5px var(--accent-pale-75-accent), 0 0 18px #b89a6330, 0 4px 10px var(--shadow-a65), inset 0 0 0 2px #0008; }
+
+/* Visitor statistics (/stats/, layouts/_default/stats.html, static/js/stats.js): the period buttons, the two totals,
+   visits and page views over time as columns (page views pale behind, visits in front), the top lists with a bar for
+   each row's share, and the visitor's own IP address and what Cloudflare reads from it. Theme roles only. */
+.stats-lede { color: var(--text-dim); font-size: 1.2rem; margin: 0; }
+.stats-note { color: var(--text-dim); }
+.stats-ranges { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.25rem; }
+.stats-ranges button { font: inherit; padding: .4rem .9rem; color: var(--text); background: var(--bg-raised); border: 1px solid var(--line); cursor: pointer; }
+.stats-ranges button:hover { border-color: var(--accent-deep); }
+.stats-ranges button[aria-pressed="true"] { color: var(--text-bright); border-color: var(--accent); background: color-mix(in srgb, var(--accent) 18%, var(--bg-raised)); }
+.stats-totals { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: 1rem; margin: 0 0 1.5rem; }
+.stats-totals div { padding: 1rem 1.25rem; background: var(--bg-raised); border: 1px solid var(--line); }
+.stats-totals dt, .stats-me dt { color: var(--text-dim); font-size: .85rem; letter-spacing: .06em; text-transform: uppercase; }
+.stats-totals dd { margin: 0; font-size: 2.4rem; line-height: 1.2; color: var(--text-bright); font-variant-numeric: tabular-nums; }
+.stats-chart { margin: 0 0 2rem; }
+.stats-columns { display: flex; align-items: flex-end; gap: 2px; height: 10rem; padding: .5rem; background: var(--bg-raised); border: 1px solid var(--line); }
+.stats-column { position: relative; flex: 1; height: 100%; }
+.stats-column::before, .stats-column::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; }
+.stats-column::before { height: calc(var(--views, 0) * 100%); background: color-mix(in srgb, var(--accent) 35%, transparent); }
+.stats-column::after { height: calc(var(--visits, 0) * 100%); background: var(--accent); }
+.stats-column:hover::after { background: var(--accent-bright); }
+.stats-chart figcaption { margin-top: .5rem; color: var(--text-dim); font-size: .9rem; }
+.stats-key { display: inline-block; width: .8em; height: .8em; margin-left: .4em; vertical-align: -.05em; }
+.stats-key:first-child { margin-left: 0; }
+.stats-key-visits { background: var(--accent); }
+.stats-key-views { background: color-mix(in srgb, var(--accent) 35%, transparent); }
+.stats-lists { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1.5rem 2rem; }
+.stats-lists h3 { margin: 0 0 .5rem; font-size: 1.1rem; color: var(--accent); }
+.stats-lists ol { list-style: none; margin: 0; padding: 0; }
+.stats-lists li { position: relative; isolation: isolate; display: flex; justify-content: space-between; gap: 1rem; padding: .3rem .5rem; margin-bottom: 2px; }
+.stats-lists li::before { content: ""; position: absolute; z-index: -1; inset: 0 auto 0 0; width: calc(var(--share, 0) * 100%); background: color-mix(in srgb, var(--accent) 16%, transparent); }
+.stats-name { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.stats-count, .stats-empty { color: var(--text-dim); font-variant-numeric: tabular-nums; }
+.stats-updated { font-size: .9rem; margin-top: 1.5rem; }
+.stats-you { margin-top: 3rem; }
+.stats-ip { margin: 0 0 1rem; font-size: clamp(1.8rem, 5vw, 2.8rem); color: var(--text-bright); overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+.stats-me { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: .75rem 1.5rem; margin: 0 0 2rem; padding: 1rem 1.25rem; background: var(--bg-raised); border: 1px solid var(--line); }
+.stats-me dd { margin: 0; overflow-wrap: anywhere; }
+.stats-me div:last-child { grid-column: 1 / -1; }
