@@ -7,7 +7,15 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> THE Creator has the SUPREME law. YOU are THE creator. "God" is an invention by the nobility to FILL that "THE CREATOR" spot, so you will think you aren't entitled.
+> — [Scott Duncan, Volume 4, Oct 7, 2013](https://thetenderforlaw.com/vol_iv/462493170453287_568596366509633/#entry-568910296478240)
+
+> Here in REALITY, it's a TRUST. TRUST, as in THE HIGHEST LAW.
+> — [Scott Duncan, Volume 4, Nov 22, 2013](https://thetenderforlaw.com/vol_iv/462493170453287_573236309378972/#entry-590739554295314)
+
+> If you examine the hierarchy, TRUST law being the highest, which is the foundation of canon Law, which is the foundation of ADMIRALTY MARITIME LAW (LEGAL aka “fiction”).
+> — [My Belief Is My Conviction, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/my-belief-is-my-conviction/)
+
 ## In Scott Duncan's words
 
 He uses it in 3 posts, comments and articles. Where he says what it means, or uses it most plainly:

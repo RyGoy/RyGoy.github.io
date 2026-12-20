@@ -7,7 +7,9 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> That’s why a FIRST CLASS CITIZEN (I was here first.) cannot get a groovy “official citizenship” card, like a SECOND CLASS CITIZEN can.
+> — [Oh Say Can't You See?, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/a-primer-on-citizenship/)
+
 ## In Scott Duncan's words
 
 He doesn't use it in the archive.

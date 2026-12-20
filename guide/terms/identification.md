@@ -8,7 +8,18 @@ aliases: ["Identify", "Identified"]
 
 ## Definitions
 
-No definition yet.
+> There is NO law that compels you to "identify" yourself. I mention this as a BULLSHIT ALARM.
+> — [Scott Duncan, Volume 3, Oct 2, 2013](https://thetenderforlaw.com/vol_iii/462493170453287_561411003894836/#entry-567206296648640)
+
+> As of 1982, WE'RE ALL "Criminals". Identifying yourself makes you one.
+> — [Scott Duncan, Volume 4, Oct 24, 2013](https://thetenderforlaw.com/vol_iv/462493170453287_577724215596848/#entry-577727088929894)
+
+> They always want to see YOUR driver's licence. Do NOT consent to that being used to IDENTIFY you.
+> — [Scott Duncan, Volume 8, Dec 20, 2014](https://thetenderforlaw.com/vol_viii/462493170453287_761396463896288/#entry-762672017102066)
+
+> They need an INFORMANT to IDENTIFY you. AGENCY at its worst.
+> — [Scott Duncan, Volume 12, Oct 27, 2015](https://thetenderforlaw.com/vol_xii/462493170453287_895483923820874/#entry-896535233715743)
+
 ## In Scott Duncan's words
 
 He uses it in 53 posts, comments and articles. Where he says what it means, or uses it most plainly:

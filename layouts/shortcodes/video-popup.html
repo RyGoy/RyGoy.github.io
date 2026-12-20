@@ -1,0 +1,32 @@
+{{- /* A picture that plays a video in a pop-up when it is clicked (the pop-up is the one the cobra emblem and the blade's hilt use). Without JavaScript the link opens the video file itself.
+       {{< video-popup image="/images/better-than-jesus.jpg" alt="What the picture shows" video="/videos/you-made-it.mp4" poster="/videos/you-made-it.webp" title="You Made It" width="638" height="360" >}}
+       image, video and poster are paths in static/ (the picture's size is read from the file, as in the picture render hook; poster is optional);
+       width and height are the video's, and give the pop-up its shape (--video-ratio, .popup-video in archive.css). */ -}}
+{{- $image := .Get "image" -}}
+{{- $video := .Get "video" -}}
+{{- $title := .Get "title" -}}
+{{- $w := 0 -}}{{- $h := 0 -}}
+{{- $file := path.Join "static" $image -}}
+{{- if fileExists $file }}{{ with imageConfig $file }}{{ $w = .Width }}{{ $h = .Height }}{{ end }}{{ end -}}
+{{- $id := printf "video-popup-%d" .Ordinal -}}
+<a class="video-popup-link" href="{{ $video | relURL }}" aria-haspopup="dialog" aria-label="Play the video {{ $title }}" title="Play {{ $title }}" data-pagefind-ignore>
+  <img src="{{ $image | relURL }}" alt="{{ .Get "alt" }}"{{ if $w }} width="{{ $w }}" height="{{ $h }}"{{ end }} loading="lazy">
+</a>
+<dialog class="image-viewer video-viewer popup-video" id="{{ $id }}" aria-label="{{ $title }} (video)" style="--video-ratio: {{ div (float (.Get "width")) (float (.Get "height")) }}" data-pagefind-ignore>
+  <video src="{{ $video | relURL }}"{{ with .Get "poster" }} poster="{{ . | relURL }}"{{ end }} width="{{ .Get "width" }}" height="{{ .Get "height" }}" controls playsinline preload="none"></video>
+  <form method="dialog"><button class="image-viewer-close">Close</button></form>
+</dialog>
+<script>
+  {
+    const player = document.getElementById({{ $id }});
+    const link = player.previousElementSibling;
+    if (typeof player.showModal === 'function') {
+      const video = player.querySelector('video');
+      link.addEventListener('click', (event) => { event.preventDefault(); player.showModal(); video.play().catch(() => {}); });
+      // A click on the backdrop lands on the dialog itself; clicks on the video or Close do not.
+      player.addEventListener('click', (event) => { if (event.target === player) player.close(); });
+      // Close, Esc or a click outside: stop the video with the pop-up.
+      player.addEventListener('close', () => video.pause());
+    }
+  }
+</script>

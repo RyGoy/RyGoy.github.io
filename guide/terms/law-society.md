@@ -7,7 +7,15 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> INDIVIDUAL = NATURAL PERSON. THEREFORE: THE LAW SOCIETY OF UPPER CANADA CLAIMS JURISDICTION over ALL NATURAL PERSONS. (that’s you)
+> — [PERSONS FOR IDIOTS, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/persons-for-idiots/)
+
+> Your parents gave you your name, but the LAW SOCIETY “SECURED” it. The GOVERNMENT is not providing the REGISTRATION SERVICE for your BENEFIT. They are doing it for the BENEFIT of the LAW SOCIETY. LEGALLY you are cattle. The LAW SOCIETY owns that cattle, LEGALLY.
+> — [LIES AND THE LYING LIARS WHO LIE ABOUT THE LIES THEY TELL, Jan 1, 2016](https://thetenderforlaw.com/articles/scott-duncan/lies-and-lying-liars-who-lie-about-the-liaes-they-tell/)
+
+> GOVERNMENT is always ACTING as an AGENT for the LAW SOCIETY. Picture it as the LAW SOCIETY is the same as the Mafia, and the GOVERNMENT are the kneecap-smashing enforcers.
+> — [LIES AND THE LYING LIARS WHO LIE ABOUT THE LIES THEY TELL, Jan 1, 2016](https://thetenderforlaw.com/articles/scott-duncan/lies-and-lying-liars-who-lie-about-the-liaes-they-tell/)
+
 ## In Scott Duncan's words
 
 He uses it in 143 posts, comments and articles. Where he says what it means, or uses it most plainly:

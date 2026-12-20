@@ -7,7 +7,9 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> Those of you who UNDERSTAND THE TENDER FOR LAW know that all laws have the following things in common: There is always a MONETARY VALUE attached to the REMEDY (LEGAL). All LAWS are PROHIBITIVE. A LICENSE is permission to perform an ILLEGAL/UNLAWFUL act.
+> — [DEFAMATORY LIBEL FOR IDIOTS, Jan 1, 2015](https://thetenderforlaw.com/articles/scott-duncan/defamatory-libel-for-odiots/)
+
 ## In Scott Duncan's words
 
 He uses it in 21 posts, comments and articles. Where he says what it means, or uses it most plainly:

@@ -7,7 +7,15 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> A TRUST IS NOT A PERSON. A GOVERNMENT IS NOT A PERSON, AND A JUDICIARY IS NOT A PERSON. A human that is registered with the NON-PERSON GOVERNMENT IS A PERSON.
+> — [ONE PEOPLE’S PUBLIC FRAUD (OPPF) Part TWO: The UCC For Idiots, Feb 24, 2013](https://thetenderforlaw.com/articles/scott-duncan/oppf-p2-ucc-for-idiots/)
+
+> ALL FARMERS ARE HUMAN, BUT NOT ALL HUMANS ARE FARMERS… And you semi-evolved chimps, are simply CATTLE, legally. (everybody get that?)
+> — [PERSONS FOR IDIOTS, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/persons-for-idiots/)
+
+> It is ILLEGAL for a MAN to PERFORM an ACT in COMMERCE. A BIRTH CERTIFIcate. is a LICENCE to PERFORM for/as HUMAN BEINGS.
+> — [Scott Duncan, Volume 8, Oct 10, 2014](https://thetenderforlaw.com/vol_viii/462493170453287_731125973590004/#entry-731157373586864)
+
 ## In Scott Duncan's words
 
 He uses it in 71 posts, comments and articles. Where he says what it means, or uses it most plainly:

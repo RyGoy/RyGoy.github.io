@@ -7,7 +7,12 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> Repeat after me, “I DO NOT UNDERSTAND THE NATURE AND CAUSE OF THESE PROCEEDINGS”. If they ignore your question, then your next response should be, “OBJECTION. If the court cannot answer my question, then I do not understand the nature and cause of these proceedings.” Keep repeating that, and repeating that, and repeating that…
+> — [ALL THE SHIT THAT DEAN KORY IS DOING WRONG!, May 30, 2013](https://thetenderforlaw.com/articles/scott-duncan/all-the-shit-that-dean-kory-is-doing-wrong/)
+
+> my LEGAL ADVICE is to CONFIRM BY QUESTIONING; “What is the purpose of this HEARING”? This is no different than asking “What is the NATURE and CAUSE of this PROCEEDING?”, which is the proper way to ask.
+> — [Obiter Dictum: MEADS V. MEADS FOR IDIOTS, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/obiter-dictum-meades-v-meads-for-idiots/)
+
 ## In Scott Duncan's words
 
 He uses it in 9 posts, comments and articles. Where he says what it means, or uses it most plainly:

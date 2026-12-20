@@ -7,7 +7,15 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> Dean Clifford is free to lie all he wishes. I am the only one prohibited from doing that. It's why I'm the keeper of the trust.
+> — [Scott Duncan, Volume 4, Nov 14, 2013](https://thetenderforlaw.com/vol_iv/462493170453287_587662961269640/#entry-587669677935635)
+
+> As KEEPER of THE AQUILAE TRUST, I can say without OMISSION, DISTORTION, or CONCEALMENT, that there are a myriad of NON-CONFLICTING, BILATERAL AGREEMENTS with ASSOCIATE TRUSTS worldwide, and intimately connected to AQUILAE. I live and die by those AGREEMENTS, and so does everyone else sworn to the TRUST.
+> — [Obiter Dictum: MEADS V. MEADS FOR IDIOTS, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/obiter-dictum-meades-v-meads-for-idiots/)
+
+> We are ROGUESUPPORT INC., Keepers of the AQUILAE TRUST, and EXECUTORS of its WILL. We do not exist for profit, but do exist for the benefit of the PUBLIC, specifically the BENEFIT of knowledge.
+> — [LIES AND THE LYING LIARS WHO LIE ABOUT THE LIES THEY TELL, Jan 1, 2016](https://thetenderforlaw.com/articles/scott-duncan/lies-and-lying-liars-who-lie-about-the-liaes-they-tell/)
+
 ## In Scott Duncan's words
 
 He uses it in 8 posts, comments and articles. Where he says what it means, or uses it most plainly:

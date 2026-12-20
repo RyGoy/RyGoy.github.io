@@ -8,7 +8,18 @@ aliases: ["Legal Fiction"]
 
 ## Definitions
 
-No definition yet.
+> The term LEGAL FICTION should be at the forefront of your mind when examining ADMIRALTY MARITIME LAW. In fact I’m going to type it differently here just to drive the point home; legal FICTION. Get it? It’s fucking fiction.
+> — [My Belief Is My Conviction, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/my-belief-is-my-conviction/)
+
+> Ethically bankrupt, just like all that is “legal”. …but that’s all LEGAL FICTION is, isn’t it?
+> — [My Belief Is My Conviction, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/my-belief-is-my-conviction/)
+
+> HER MAJESTY AND AN ORGANIZATION ARE TWO PARTIES IN A TRUST FOR WHICH YOU ARE AGENT AND TRUSTEE. … BOTH ARE LEGAL FICTIONS.
+> — [Scott Duncan, Volume 8, Oct 31, 2014](https://thetenderforlaw.com/vol_viii/462493170453287_740119249357343/#entry-740380609331207)
+
+> Black's 10th has decided it's OK. They aren't even bothering to hide it anymore; they just make shit up. IT'S ALL FICTION.
+> — [Scott Duncan, Volume 8, Dec 18, 2014](https://thetenderforlaw.com/vol_viii/462493170453287_741344919234776/#entry-761838660518735)
+
 ## In Scott Duncan's words
 
 He uses it in 16 posts, comments and articles. Where he says what it means, or uses it most plainly:

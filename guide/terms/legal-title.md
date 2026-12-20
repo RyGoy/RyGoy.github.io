@@ -7,7 +7,9 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> Title is all that is sold.
+> — [Scott Duncan, Volume 1, Feb 15, 2013](https://thetenderforlaw.com/vol_i/462493170453287_481479325221338/#entry-481489625220308)
+
 ## In Scott Duncan's words
 
 He uses it in 2 posts, comments and articles. Where he says what it means, or uses it most plainly:

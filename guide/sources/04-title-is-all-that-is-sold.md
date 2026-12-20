@@ -48,7 +48,7 @@ Uses: own, owner, register
 >
 > When you say "...register myself in full name as a corporation", you reveal a PROFOUND ignorance as to what a CORPORATION IS! You have no CLUE. Stop pulling answers out of your ass, and RESEARCH THESE WORDS, because, as I countless times, have said, YOU DON'T KNOW WHAT THESE WORDS MEAN. Pretending you DO help…
 
-## 4. Scott Duncan: [Article: ALL THE SHIT THAT DEAN KORY IS DOING WRONG!](https://thetenderforlaw.com/articles/scott-duncan/all-the-shit-that-dean-kory-is-doing-wrong/) · article · 29383 characters
+## 4. Scott Duncan: [Article: ALL THE SHIT THAT DEAN KORY IS DOING WRONG!](https://thetenderforlaw.com/articles/scott-duncan/all-the-shit-that-dean-kory-is-doing-wrong/) · article · 29293 characters
 
 Uses: own, property, title
 

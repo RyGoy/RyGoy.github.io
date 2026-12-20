@@ -13,7 +13,7 @@ aliases: ["License", "Licensed"]
 
 ## In Scott Duncan's words
 
-He uses it in 92 posts, comments and articles. Where he says what it means, or uses it most plainly:
+He uses it in 85 posts, comments and articles. Where he says what it means, or uses it most plainly:
 
 > Do not bring the license. State for and on the record that the license is NOT YOURS, and is in fact the PROPERTY OF THE GOVERNMENT, and it is merely IN YOUR CUSTODY. If they feel you should not have CUSTODY of THEIR LICENSE, then they are welcome to ask that it be returned to their custody, and you'll thank them for not attempting to induce/compel you to commit fraud, henceforth :D
 > — [Scott Duncan, Volume 8, 21 October 2014](https://thetenderforlaw.com/vol_viii/462493170453287_734033383299263/#entry-736330029736265)

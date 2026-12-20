@@ -7,7 +7,18 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> TYCHO BRAHE is a VESSEL. It is its OWN ENTITY.
+> — [Scott Duncan, Volume 4, Dec 26, 2013](https://thetenderforlaw.com/vol_iv/462493170453287_603734939662442/#entry-604495942919675)
+
+> PROPERTY. YOU are a "vessel".
+> — [Scott Duncan, Volume 2, Jun 28, 2013](https://thetenderforlaw.com/vol_ii/462493170453287_530449856990951/#entry-530507886985148)
+
+> I OWN every vessel in the AQUILAE Navy. The Captains have the benefit of self-determination under the CONDITIONS of the Admiralty. I own the vessels. I own their value. I GIVE that value in exchange for their RIGHTS, which are SECURED.
+> — [LIEN YOUR NAME, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/lien-your-name/)
+
+> JOHN SCOTT DUNCAN = LEGAL NAME, LEGAL ENTITY, REGISTERED CROWN ORGANIZATION.  This is where all the ACCOUNTING and SURETY happens. … Under ADMIRALTY JURISDICTION this would be a “VESSEL”.
+> — [JOINDER FOR IDIOTS, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/joinder-for-idiots/)
+
 ## In Scott Duncan's words
 
 He uses it in 38 posts, comments and articles. Where he says what it means, or uses it most plainly:

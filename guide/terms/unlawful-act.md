@@ -7,7 +7,9 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> Remember the basics: 1: ALL LAW IS PROHIBITIVE 2: A LICENCE IS PERMISSION TO PERFORM AN ILLEGAL/UNLAWFUL ACT 3: A SECURITY IN WHICH YOU ARE THE BENEFICIARY PRESUMES JOINDER Liening removes JOINDER and any presumption of such joinder.
+> — [Scott Duncan, Volume 10, May 6, 2015](https://thetenderforlaw.com/vol_x/462493170453287_826126064089994/#entry-826591847376749)
+
 ## In Scott Duncan's words
 
 He uses it in 2 posts, comments and articles. Where he says what it means, or uses it most plainly:

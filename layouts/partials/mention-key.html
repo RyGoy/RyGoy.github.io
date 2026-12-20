@@ -1,0 +1,3 @@
+{{- /* A name as partials/mention-names.html and mention-links.html look it up: lower case, apostrophes straight, commas
+       and spacing between its words made one space ("Dean, CLIFFORD" → "dean clifford"). */ -}}
+{{- return (lower (replaceRE `[,\s]+` " " (replaceRE `’|&#39;|&#x27;` "'" .))) -}}

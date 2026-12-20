@@ -7,7 +7,9 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> Since this is a PUBLIC NOTICE there are no PARTIES to list. Therefore PUBLIC NOTICE meets all LEGAL obligation. After this point in the document, all UNDERTAKINGS must be listed. So if I posted a PUBLIC NOTICE, I am, in fact, POSTING A BILL. A BILL is also a TENDER FOR LAW.
+> — [PROPER NOTICE FOR IDIOTS, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/proper-notice-for-idiots/)
+
 ## In Scott Duncan's words
 
 He uses it in 4 posts, comments and articles. Where he says what it means, or uses it most plainly:

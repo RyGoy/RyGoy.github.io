@@ -7,7 +7,12 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> LEGAL TENDER is just CONDITIONS being OFFERED UNCONDITIONALLY. It has NOTHING to do with CURRENCY.
+> — [Scott Duncan, Volume 5, Feb 9, 2014](https://thetenderforlaw.com/vol_v/462493170453287_622715734431029/#entry-622726161096653)
+
+> If you actually read those words, you see that it is NOTICE that the use of THIS NOTE is an unconditional TENDER FOR LAW. It’s where JOINDER first occurs, and all the good GRAMMAR in the world won’t save you.
+> — [My Belief Is My Conviction, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/my-belief-is-my-conviction/)
+
 ## In Scott Duncan's words
 
 He uses it in 12 posts, comments and articles. Where he says what it means, or uses it most plainly:

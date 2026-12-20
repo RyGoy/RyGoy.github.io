@@ -7,7 +7,12 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> TO RECAP: 1: Hospitals NOTIFY. Registrars CERTIFY. 2: THERE ARE NO STANDARDIZED BIRTH CERTIFICATES IN THE UNITED STATES, so there are no "elite" birth certificates!
+> — [Scott Duncan, Volume 8, Dec 7, 2014](https://thetenderforlaw.com/vol_viii/462493170453287_756661624369772/#entry-756922371010364)
+
+> Legally this has nothing to do with “life”. I cannot go to the Registrar General and find a “STATEMENT OF CONCEPTION”. I can, however, find a STATEMENT OF LIVE BIRTH.
+> — [JOINDER FOR IDIOTS, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/joinder-for-idiots/)
+
 ## In Scott Duncan's words
 
 He uses it in 3 posts, comments and articles. Where he says what it means, or uses it most plainly:

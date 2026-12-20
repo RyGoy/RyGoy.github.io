@@ -1,0 +1,76 @@
+<aside class="sidebar">
+  <a class="brand" href="{{ site.Home.RelPermalink }}" aria-label="The Tender For Law">
+    <span class="seal" aria-hidden="true"></span>
+    <span>TTFL</span>
+  </a>
+  <details class="navigation" id="navigation">
+    <summary>Open sidebar</summary>
+    <nav aria-label="Sidebar">
+      <form class="site-search" action="{{ "search/" | relURL }}" role="search">
+        <label class="sr-only" for="site-search-query">Search articles and volumes</label>
+        <input id="site-search-query" type="search" name="q" placeholder="Search the archive" required>
+      </form>
+      {{/* The sidebar's Webamp player (its script is loaded in partials/head.html): [params.webamp_dock] in config.toml. */}}
+      {{ if site.Params.webamp_dock.on }}{{ with site.Data.webamp.tracks }}
+        {{ $tracks := slice }}
+        {{ range . }}{{ $tracks = $tracks | append (dict "title" .title "artist" (.artist | default "") "url" (.url | relURL)) }}{{ end }}
+        <button class="webamp-open" id="webamp-open" type="button" data-tracks="{{ $tracks | jsonify }}">Open Webamp</button>
+      {{ end }}{{ end }}
+      <div class="commentary-controls">
+        <a class="nav-heading" href="{{ "commentary/" | relURL }}"{{ if eq $.Section "commentary" }} aria-current="page"{{ end }}>Commentary</a>
+        <button class="commentary-toggle" id="commentary-toggle" type="button" aria-pressed="false">
+          <span class="sr-only">Show commentary</span><span class="commentary-state" aria-hidden="true">Off</span>
+        </button>
+      </div>
+      {{/* Colour theme, renamed for the Star Wars design (themes/starwars/static/css/starwars.css): Hunter (the site's Sepia), Trooper (Light) or Force (Dark). static/js/navigation.js shows it and keeps the choice;
+           partials/head.html applies it before the page paints. */}}
+      <div class="theme-controls" role="group" aria-labelledby="theme-heading" hidden>
+        <span class="nav-heading" id="theme-heading">Allegiance</span>
+        <span class="theme-switch">
+          <button type="button" data-theme-choice="sepia" aria-pressed="true">Hunter</button>
+          <button type="button" data-theme-choice="light" aria-pressed="false">Trooper</button>
+          <button type="button" data-theme-choice="dark" aria-pressed="false">Force</button>
+        </span>
+      </div>
+      {{ with site.GetPage "/articles" }}
+      <details class="nav-group article-nav"{{ if eq $.Section "articles" }} open{{ end }}>
+        <summary>Articles</summary>
+        <ul>
+          <li><a href="{{ .RelPermalink }}"{{ if eq $.RelPermalink .RelPermalink }} aria-current="page"{{ end }}>{{ .Title }}</a></li>
+          {{ range .Sections.ByWeight }}<li><a href="{{ .RelPermalink }}"{{ if eq $.CurrentSection.RelPermalink .RelPermalink }} aria-current="page"{{ end }}>{{ .Title }}</a></li>{{ end }}
+        </ul>
+      </details>
+      {{ end }}
+      {{/* Library: the subject pages listed in content/library/_index.md. */}}
+      {{ with site.GetPage "/library" }}
+      {{/* A subject is current when this page is the subject page or inside it (the subject's page, or a page in its section). */}}
+      {{ $open := eq $.Section "library" }}
+      {{ range .Params.subjects }}{{ with site.GetPage . }}{{ if hasPrefix $.RelPermalink .RelPermalink }}{{ $open = true }}{{ end }}{{ end }}{{ end }}
+      <details class="nav-group article-nav library-nav"{{ if $open }} open{{ end }}>
+        <summary>Library</summary>
+        <ul>
+          <li><a href="{{ .RelPermalink }}"{{ if eq $.Section "library" }} aria-current="page"{{ end }}>{{ .Title }}</a></li>
+          {{ range .Params.subjects }}{{ with site.GetPage . }}<li><a href="{{ .RelPermalink }}"{{ if hasPrefix $.RelPermalink .RelPermalink }} aria-current="page"{{ end }}>{{ .Title }}</a></li>{{ end }}{{ end }}
+        </ul>
+      </details>
+      {{ end }}
+      {{/* Volumes: last of the links, open by default; a reader can fold it away. */}}
+      <details class="nav-group article-nav volume-group" open>
+        <summary>Volumes</summary>
+        <ol class="volume-nav">
+        {{ range partialCached "volumes.html" . }}
+          <li><a href="{{ .RelPermalink }}"{{ if eq $.FirstSection.RelPermalink .RelPermalink }} aria-current="page"{{ end }}><span class="volume-number" aria-hidden="true">{{ .Params.symbol | default (upper (strings.TrimPrefix "vol_" .Section)) }}</span>{{ .Title }}</a></li>
+        {{ end }}
+        </ol>
+      </details>
+      {{/* Musical Recap: play/pause for static/audio/the-sound-of-violence.mp3, which keeps playing from page to page
+           (static/js/musical-recap.js, which shows it; hidden without JavaScript). The words round it are decoration: the
+           button's own name says the same. Its lyrics, if static/audio/the-sound-of-violence.lrc exists, show in a floating
+           card while it plays (built by the script). */}}
+      <div class="musical-recap" hidden>
+        <svg class="musical-recap-ring" viewBox="0 0 120 120" aria-hidden="true"><path id="musical-recap-circle" fill="none" d="M60 113a53 53 0 1 1 0-106a53 53 0 1 1 0 106"/><text textLength="326" lengthAdjust="spacing"><textPath href="#musical-recap-circle">✦ MUSICAL RECAP FOR THE KIDS</textPath></text></svg>
+        <button class="musical-recap-button" id="musical-recap" type="button" data-audio="{{ "audio/the-sound-of-violence.mp3" | relURL }}"{{ if fileExists "static/audio/the-sound-of-violence.lrc" }} data-lyrics="{{ "audio/the-sound-of-violence.lrc" | relURL }}"{{ end }} aria-label="Play musical recap for the kids" title="Play musical recap for the kids"><span></span></button>
+      </div>
+    </nav>
+  </details>
+</aside>

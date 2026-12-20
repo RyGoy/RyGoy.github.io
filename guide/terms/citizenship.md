@@ -7,7 +7,18 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> When you APPLY for CITIZENSHIP it’s not disclosed to you that you are APPLYING to be an AGENT OF THE GOVERNMENT.
+> — [Oh Say Can't You See?, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/a-primer-on-citizenship/)
+
+> the GOVERNMENT TENDERS CITIZENSHIP and you CONTRACT to become a CITIZEN (JOINDER).
+> — [Oh Say Can't You See?, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/a-primer-on-citizenship/)
+
+> When you APPLY for CITIZENSHIP, you are begging for JOINDER. If you APPLY for CITIZENSHIP, and it’s a LEGAL TITLE, then by default you are literally APPLYING to pay PUBLIC DEBT.
+> — [Oh Say Can't You See?, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/a-primer-on-citizenship/)
+
+> To summarize: If you are BORN IN CANADA, a RECORD of a CROWN ORGANIZATION BEING ORGANIZED is created, and a CITIZENSHIP IS AUTOMATICALLY GRANTED. If you COME to CANADA and APPLY for CITIZENSHIP, you are JOINING an EXISTING CROWN ORGANIZATION.
+> — [Oh Say Can't You See?, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/a-primer-on-citizenship/)
+
 ## In Scott Duncan's words
 
 He uses it in 7 posts, comments and articles. Where he says what it means, or uses it most plainly:

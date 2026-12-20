@@ -7,7 +7,12 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> LAW always comes from “HIGHER AUTHORITY”. Those of us who exist in reality will very quickly see that it doesn’t matter if that “HIGHER AUTHORITY” even exists. That’s never a question in LAW. This is why obedience to authority is instilled as a “virtue” at a very early age. That is the mechanism of the Noble Lie.
+> — [JOINDER FOR IDIOTS, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/joinder-for-idiots/)
+
+> HIGHER AUTHORITY: This is how government works. Every single constitution in the world (With the notable exception of The United States) cites an imaginary sky-daddy with “higher authority” (“God”). They then claim the constitution IS the higher authority; and everyone from that point forward has the “I’m just following orders from a higher authority; I’m just doing my job” cop-out available.
+> — [THE TENDER FOR LAW: The Looming Threat Of FreeDumb – ADDENDUM, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/the-looming-threat-of-freedumb-addendum/)
+
 ## In Scott Duncan's words
 
 He uses it in 4 posts, comments and articles. Where he says what it means, or uses it most plainly:

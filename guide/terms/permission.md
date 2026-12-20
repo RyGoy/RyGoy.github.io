@@ -7,7 +7,15 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> Licences give permission to perform AN ILLEGAL ACT. Let that sink in.
+> — [Scott Duncan, Volume 8, Oct 3, 2014](https://thetenderforlaw.com/vol_viii/462493170453287_727424350626833/#entry-727479170621351)
+
+> Creative Commons GAVE ME PERMISSION TO PERFORM AN ILLEGAL ACT. ...let that sink in.
+> — [Scott Duncan, Volume 8, Nov 1, 2014](https://thetenderforlaw.com/vol_viii/462493170453287_740119249357343/#entry-741322359237032)
+
+> FOR THE RECORD: ANY STRANGER WHO ATTEMPTS TO IMPOSE COMMERCE ON ME, DOES SO WITH THE UNDERSTANDING THAT THEY HAVE GRANTED ME EXPLICIT PERMISSION TO LIEN THE LIVING SHIT OUT OF THEM.
+> — [Scott Duncan, Volume 13, Feb 24, 2016](https://thetenderforlaw.com/vol_xiii/462493170453287_948042318565034/#entry-949097011792898)
+
 ## In Scott Duncan's words
 
 He uses it in 51 posts, comments and articles. Where he says what it means, or uses it most plainly:

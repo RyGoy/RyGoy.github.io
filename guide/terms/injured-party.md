@@ -7,7 +7,15 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> There has to be an injured party for a "breach of the peace".
+> — [Scott Duncan, Volume 1, Apr 21, 2013](https://thetenderforlaw.com/vol_i/462493170453287_497402933628977/#entry-505084262860844)
+
+> It's NOT fraud if YOU do it to things that are YOURS. For FRAUD there MUST BE AN INJURED PARTY, and the burden is on THE CROWN to demonstrate fraudulent intent.
+> — [Scott Duncan, Volume 7, Jul 23, 2014](https://thetenderforlaw.com/vol_vii/462493170453287_695326923836576/#entry-697564183612850)
+
+> Who's the injured party again? You CAN'T have an ACCUSED without an injured party.
+> — [Scott Duncan, Volume 12, Oct 24, 2015](https://thetenderforlaw.com/vol_xii/462493170453287_895483923820874/#entry-895518873817379)
+
 ## In Scott Duncan's words
 
 He uses it in 26 posts, comments and articles. Where he says what it means, or uses it most plainly:

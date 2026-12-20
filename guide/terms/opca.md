@@ -7,7 +7,9 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> I have become a bit of a problem in the past decade, and the LAW SOCIETY’s “Empire Strikes Back” (I’m A New Hope…get it?) is Meads v Meads, declaring a FREE-DUMBER’s arguments nonsensical and literally MAKING UP A NAME/LABEL out of thin air (“OPCA Litigant”), and declaring Mr Meads was “one of those”.
+> — [Obiter Dictum: MEADS V. MEADS FOR IDIOTS, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/obiter-dictum-meades-v-meads-for-idiots/)
+
 ## In Scott Duncan's words
 
 He uses it in 2 posts, comments and articles. Where he says what it means, or uses it most plainly:

@@ -7,7 +7,12 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> That's LEGAL ADVICE. I never say what "YOU" should do. Ever. I know what I would do, but YOU are not me.
+> — [Scott Duncan, Volume 6, Jun 4, 2014](https://thetenderforlaw.com/vol_vi/462493170453287_676606149041987/#entry-676618395707429)
+
+> I do not give LEGAL ADVICE. I give TRUE ANSWERS. Advice is something you may choose to ignore. TRUE ANSWERS aren't.
+> — [Scott Duncan, Volume 14, Jun 19, 2016](https://thetenderforlaw.com/vol_xiv/462493170453287_1016918935010705/#entry-1016920831677182)
+
 ## In Scott Duncan's words
 
 He uses it in 10 posts, comments and articles. Where he says what it means, or uses it most plainly:

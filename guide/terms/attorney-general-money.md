@@ -7,7 +7,24 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> This ATTORNEY GENERAL MONEY makes up the bulk of a lawyer’s fee, and it comes directly out of your share of the CONSOLIDATED RESERVE FUND.
+> — [Attorney General Money, May 5, 2014](https://thetenderforlaw.com/articles/various-authors/attorney-general-money/)
+
+> ATTORNEY GENERAL MONEY is literally open betting with your lives. It’s all happening right in front of you, and you didn’t even see the money.
+> — [Attorney General Money, May 5, 2014](https://thetenderforlaw.com/articles/various-authors/attorney-general-money/)
+
+> Their client may pay them a million dollars, but from that they’ll get another nine million in ATTORNEY GENERAL MONEY.
+> — [Attorney General Money, May 5, 2014](https://thetenderforlaw.com/articles/various-authors/attorney-general-money/)
+
+> The bill you get from a lawyer gets multiplied the second you pay it. Because a lawyer can cash that paid invoice in for all the ATTORNEY GENERAL MONEY he generated.
+> — [Attorney General Money, May 5, 2014](https://thetenderforlaw.com/articles/various-authors/attorney-general-money/)
+
+> I'm targeting MONEY. The part that hurts the most. ALL money. ESPECIALLY ATTORNEY GENERAL Money. The money you use to exchange cattle with. Those magic parchments that have two signatures and a trustee.
+> — [Scott Duncan, Volume 13, Feb 24, 2016](https://thetenderforlaw.com/vol_xiii/462493170453287_948042318565034/#entry-949133588455907)
+
+> The only cost is the Attorney General money these cases make. … It’s just a fight over who gets the lion’s share of the Attorney General money.
+> — [Irish Rocco, Apr 16, 2020](https://thetenderforlaw.com/articles/scott-duncan/irish-rocco/)
+
 ## In Scott Duncan's words
 
 He uses it in 3 posts, comments and articles. Where he says what it means, or uses it most plainly:

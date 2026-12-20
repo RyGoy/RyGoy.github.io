@@ -7,7 +7,15 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> Knowing that you are running a PROGRAM put there by STRANGERS to serve the interests of OTHERS, is the MOST POWERFUL weapon you have.
+> — [Scott Duncan, Volume 2, May 20, 2013](https://thetenderforlaw.com/vol_ii/462493170453287_515017328534204/#entry-515031451866125)
+
+> OF COURSE you are at fault! Ignorance is the greatest weapon of tyranny.
+> — [Scott Duncan, Volume 2, May 23, 2013](https://thetenderforlaw.com/vol_ii/462493170453287_516156828420254/#entry-516219411747329)
+
+> Unmarried women are not PERSONS under the law in either jurisdiction. Marriage can be a VERY powerful legal weapon if used properly.
+> — [Scott Duncan, Volume 6, Jun 11, 2014](https://thetenderforlaw.com/vol_vi/462493170453287_679159442119991/#entry-679561815413087)
+
 ## In Scott Duncan's words
 
 He uses it in 28 posts, comments and articles. Where he says what it means, or uses it most plainly:

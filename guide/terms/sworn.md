@@ -8,7 +8,15 @@ aliases: ["Swear"]
 
 ## Definitions
 
-No definition yet.
+> If you SWEAR though, whatever writing you swear on, is also admissible, and you'd better know it..
+> — [Scott Duncan, Volume 1, Jul 6, 2013](https://thetenderforlaw.com/vol_i/462493170453287_483058458396758/#entry-533436300025640)
+
+> Only a JUSTICE takes an oath of office. A JUDGE ACCEPTS OFFICE and SWEARS FEALTY
+> — [Scott Duncan, Volume 6, Jun 30, 2014](https://thetenderforlaw.com/vol_vi/462493170453287_685745608128041/#entry-688073291228606)
+
+> I am an ADMIRAL. I APPOINT Captains, and they take a trust OATH. I was ELECTED to hold the POST of ADMIRAL, BY the captains. I SWEAR FEALTY to THEM. See the difference?
+> — [Scott Duncan, Volume 6, Jun 30, 2014](https://thetenderforlaw.com/vol_vi/462493170453287_685745608128041/#entry-688074214561847)
+
 ## In Scott Duncan's words
 
 He uses it in 48 posts, comments and articles. Where he says what it means, or uses it most plainly:

@@ -12,4 +12,4 @@
     {{ $text = replace $text $match $label }}
   {{ end }}
 {{ end }}
-{{ return $.page.RenderString (dict "display" "block") $text }}
+{{ return (partial "mention-links.html" (string ($.page.RenderString (dict "display" "block") $text)) | safeHTML) }}

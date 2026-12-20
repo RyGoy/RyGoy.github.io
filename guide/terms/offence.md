@@ -8,7 +8,15 @@ aliases: ["Offense"]
 
 ## Definitions
 
-No definition yet.
+> When you accept JOINDER by IDENTIFYING yourself with your first name, last name, address, and date of birth, you become HER MAJESTY AND AN ORGANIZATION. You are now SURETY, and you must follow the rules of the organization. Otherwise, you have committed an OFFENCE.
+> — [AGENCY (ARTIFICIAL PERSONS) FOR IDIOTS, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/agency-for-idiots/)
+
+> Many of you are “offended” by what I say … When they cry about how offended they are, they seem to think that this “offence” give them some higher “victim” status. Here in reality the declaration, “I’m offended!” is simply whining.
+> — [AGENCY (ARTIFICIAL PERSONS) FOR IDIOTS, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/agency-for-idiots/)
+
+> As you can see from the above quotation, CASE LAW, and OFFENCE is essentially a codeified process for specific conduct. Its initial intent was for actual crimes where there was an INJURED PARTY. In LEGAL PROCESS if someone states they are OFFENDED, they are CLAIMING a crime has occurred. This made the original intent of codified OFFENCES vulnerable to ever-broadening definitions of what constituted “OFFENCE”, and therefore a crime.
+> — [Hate Speech, Feb 8, 2017](https://thetenderforlaw.com/articles/scott-duncan/hate-speech/)
+
 ## In Scott Duncan's words
 
 He uses it in 20 posts, comments and articles. Where he says what it means, or uses it most plainly:

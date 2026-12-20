@@ -8,7 +8,9 @@ aliases: ["Ceded"]
 
 ## Definitions
 
-No definition yet.
+> If you claim you are “SOVEREIGN” then you should know how to PROPERLY EXECUTE your AUTHORITY, OR CEDE THAT AUTHORITY TO THE MOST QUALIFIED PARTY.
+> — [Obiter Dictum: MEADS V. MEADS FOR IDIOTS, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/obiter-dictum-meades-v-meads-for-idiots/)
+
 ## In Scott Duncan's words
 
 He uses it in 1 posts, comments and articles. Where he says what it means, or uses it most plainly:

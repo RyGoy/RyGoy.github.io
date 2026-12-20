@@ -7,7 +7,9 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> Supernumeraries are there by presumed consent. Asking the supernumerary to recuse himself, removes that presumption.
+> — [Scott Duncan, Volume 2, May 19, 2013](https://thetenderforlaw.com/vol_ii/462493170453287_513799788655958/#entry-514593135243290)
+
 ## In Scott Duncan's words
 
 He uses it in 25 posts, comments and articles. Where he says what it means, or uses it most plainly:

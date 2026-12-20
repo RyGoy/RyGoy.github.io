@@ -303,7 +303,7 @@ Uses: agents, trust
 >
 > EVERYTHING IN GOVERNMENT IS ENGINEERED TO MAINTAIN THAT “JUST…
 
-## 20. Scott Duncan: [Article: ALL THE SHIT THAT DEAN KORY IS DOING WRONG!](https://thetenderforlaw.com/articles/scott-duncan/all-the-shit-that-dean-kory-is-doing-wrong/) · article · 29383 characters
+## 20. Scott Duncan: [Article: ALL THE SHIT THAT DEAN KORY IS DOING WRONG!](https://thetenderforlaw.com/articles/scott-duncan/all-the-shit-that-dean-kory-is-doing-wrong/) · article · 29293 characters
 
 Uses: trust, trustees
 
@@ -331,7 +331,7 @@ Uses: trust, trustees
 >
 > I'm not a super-genius, and I don't possess any mental po…
 
-## 22. Scott Duncan: [Article: I'm Closing Up the Group](https://thetenderforlaw.com/articles/scott-duncan/im-closing-up-the-group/) · article · 5194 characters
+## 22. Scott Duncan: [Article: I'm Closing Up the Group](https://thetenderforlaw.com/articles/scott-duncan/im-closing-up-the-group/) · article · 5104 characters
 
 Uses: agents, beneficiaries, trust
 
@@ -365,7 +365,7 @@ Uses: agents, beneficiaries, trust
 >
 > In the meantime... The Narc hunt begins! ;)…
 
-## 24. Scott Duncan: [Article: Irish Rocco](https://thetenderforlaw.com/articles/scott-duncan/irish-rocco/) · article · 17153 characters
+## 24. Scott Duncan: [Article: Irish Rocco](https://thetenderforlaw.com/articles/scott-duncan/irish-rocco/) · article · 17063 characters
 
 Uses: trust, trustee
 

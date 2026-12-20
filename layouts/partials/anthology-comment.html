@@ -7,7 +7,7 @@
 {{- $names := partial "anthology-names.html" (dict "export" "" "printed" ($c.name | default "")) -}}
 <article class="archive-entry comment-entry anthology-entry" id="entry-{{ $c.id }}" data-author="{{ $names.main }}">
   <header class="entry-header">
-    {{ with $names.main }}<h2{{ if $names.mainBlue }} class="anthology-name"{{ end }}><span data-pagefind-filter="Commenter">{{ . }}</span>{{ with $names.blue }}<span class="name-sep" aria-hidden="true"> · </span><span class="anthology-name" title="The name printed in the Anthology">{{ . }}</span>{{ end }}</h2>{{ end }}
+    {{ with $names.main }}<h2{{ if $names.mainBlue }} class="anthology-name"{{ end }}><span data-pagefind-filter="Commenter">{{ . }}</span>{{ with $names.blue }}<span class="name-sep" aria-hidden="true"> · </span><span class="anthology-name" title="The name printed in the Anthology">{{ . }}</span>{{ end }}{{ with index (site.Data.facebook_profiles | default dict) . }}<span class="name-sep" aria-hidden="true"> · </span><a class="profile-link" href="{{ . }}" rel="nofollow noopener noreferrer" data-pagefind-ignore>Facebook</a>{{ end }}</h2>{{ end }}
     {{ with $c.time }}<span class="entry-date"><time datetime="{{ . }}">{{ (time.AsTime .).Format (cond ($c.time_approx | default false) "Jan 02, 2006" "Jan 02, 2006 3:04 PM") }}</time></span>{{ end }}
   </header>
   <figure class="anthology-copy is-shown">

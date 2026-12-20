@@ -2,36 +2,35 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
 {{/* Title and description (partials/seo-meta.html), the page's one address (canonical), and search engines kept off
-     single-comment pages, which repeat their post's page, and the 404 page (noindex; links on them are still followed).
+     single-comment pages, which repeat their post's page, the 404 page and pages marked noindex in their front matter
+     (noindex; links on them are still followed).
      Structured data: partials/structured-data.html. */}}
 {{ $meta := partial "seo-meta.html" . }}
 {{ $title := $meta.title }}
 <title>{{ $title }}</title>
 {{ with $meta.description }}<meta name="description" content="{{ . }}">{{ end }}
 <link rel="canonical" href="{{ .Permalink }}">
-{{ if or (isset .Params "post_id") (eq .Kind "404") }}<meta name="robots" content="noindex, follow">{{ end }}
+{{ if or (isset .Params "post_id") (eq .Kind "404") .Params.noindex }}<meta name="robots" content="noindex, follow">{{ end }}
 {{ partial "structured-data.html" . }}
-{{/* Link previews when the page is shared: on every page, whatever the page, Grand Fluff Auto's title, description
-     and card (content/library/grand-fluff-auto.md; the picture is params.link_preview in config.toml, 1200 by 630, the
-     size Facebook and X show full width, so a "summary_large_image" card). The link itself (og:url) stays the page's
-     own, and the page's <title> and meta description, which search engines read, are its own. */}}
-{{ $gfa := site.GetPage "/library/grand-fluff-auto" }}
-{{ $shareTitle := $gfa.Title }}
-{{ $shareDesc := $gfa.Description }}
+{{/* Link previews when the page is shared: the page's own title and description (the same as its <title> and meta
+     description), with Grand Fluff Auto's card on every page (params.link_preview in config.toml, 1200 by 630, the
+     size Facebook and X show full width, so a "summary_large_image" card). A design can give the home page its own card
+     (params.link_preview_home, same fields: the Star Wars design's overlay.toml); the site's config sets none. */}}
 {{ $share := site.Params.link_preview }}
+{{ with and .IsHome site.Params.link_preview_home }}{{ $share = . }}{{ end }}
 {{ $img := dict "src" $share.image "w" $share.image_width "h" $share.image_height "alt" $share.image_alt }}
 <meta property="og:site_name" content="The Tender For Law">
 <meta property="og:type" content="{{ if $.IsPage }}article{{ else }}website{{ end }}">
-<meta property="og:title" content="{{ $shareTitle }}">
-<meta property="og:description" content="{{ $shareDesc }}">
+<meta property="og:title" content="{{ $title }}">
+<meta property="og:description" content="{{ $meta.description }}">
 <meta property="og:url" content="{{ $.Permalink }}">
 <meta property="og:image" content="{{ $img.src | absURL }}">
 <meta property="og:image:width" content="{{ $img.w }}">
 <meta property="og:image:height" content="{{ $img.h }}">
 <meta property="og:image:alt" content="{{ $img.alt }}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="{{ $shareTitle }}">
-<meta name="twitter:description" content="{{ $shareDesc }}">
+<meta name="twitter:title" content="{{ $title }}">
+<meta name="twitter:description" content="{{ $meta.description }}">
 <meta name="twitter:image" content="{{ $img.src | absURL }}">
 <meta name="twitter:image:alt" content="{{ $img.alt }}">
 <link rel="icon" href="{{ "images/favicon-shield.svg" | relURL }}" type="image/svg+xml">
@@ -41,8 +40,10 @@
 {{/* The visitor's theme (static/js/navigation.js): their choice if they made one, else Light on a device set to light mode, else Sepia. */}}
 <script>try{var t=localStorage.getItem('ttfl-theme');if(!t&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 <link rel="stylesheet" href="{{ "css/archive.css" | relURL }}">
+{{ partial "design-head.html" . }}
 <script src="{{ "js/navigation.js" | relURL }}" defer></script>
 <script src="{{ "js/share.js" | relURL }}" defer></script>
+<script src="{{ "js/listen.js" | relURL }}" defer></script>
 <script src="{{ "js/youtube-embed.js" | relURL }}" defer></script>
 <script src="{{ "js/ripple.js" | relURL }}" defer></script>
 <script src="{{ "js/musical-recap.js" | relURL }}" defer></script>

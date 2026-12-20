@@ -102,7 +102,17 @@ Uses: debt in transit, money
 >
 > The ONLY thing MONEY OF ACCOUNT can buy, is MORE MONEY OF ACCOUNT.
 
-## 8. Scott Duncan: [Volume 1, 25 February 2013](https://thetenderforlaw.com/vol_i/462493170453287_484745448228059/) · post · 8929 characters
+## 8. Chris Schulte: [Article: 'Robbing a bank'](https://thetenderforlaw.com/articles/chris-schulte/robbing-a-bank/) · article · 2913 characters
+
+Uses: bank, money, promised
+
+> …incurs a liability and has an asset. The net transaction is zero. This gets you money of exchange in the future (I'd presume you'd set up a payment plan if you trust this entity). This money of exchange is non taxable presuming that you have paid taxes on the money used to purchase the assets originally. This is a stupid way to do it, but legal.
+>
+> Way 2. You EXCHANGE the assets for 1 share of the corporation. This gets the assets deposited onto the balance sheet with an Equity to Assets entry. This creates book value of the corporation from nothing. (see: creating money out of thin air...or whatever the majority thinks the Federal Reserve does)
+>
+> Way 3. You lien the legal name and seize all th…
+
+## 9. Scott Duncan: [Volume 1, 25 February 2013](https://thetenderforlaw.com/vol_i/462493170453287_484745448228059/) · post · 8929 characters
 
 Uses: banking, currency, money, promised, promises
 
@@ -116,7 +126,7 @@ Uses: banking, currency, money, promised, promises
 >
 > The UCC provides this very same function by being the very LAW you TENDERED when you used the US DOLLAR.  This effectively means the UCC covers the UNITED STATES and any JURISDICTIONS, real or implied, which can and/or…
 
-## 9. Chris Schulte: [Article: As Dumbed Down as I Can Make It](https://thetenderforlaw.com/articles/chris-schulte/as-dumbed-down-as-i-can-make-it/) · article · 2504 characters
+## 10. Chris Schulte: [Article: As Dumbed Down as I Can Make It](https://thetenderforlaw.com/articles/chris-schulte/as-dumbed-down-as-i-can-make-it/) · article · 2378 characters
 
 Uses: bank, money
 
@@ -128,7 +138,7 @@ Uses: bank, money
 >
 > All money that you get for   gets deposited into the corporation's bank account. FOR DEPOSIT ONLY (is there anyone who doesn't get this at…
 
-## 10. Scott Duncan: [Volume 1, 5 March 2013](https://thetenderforlaw.com/vol_i/462493170453287_486919824677288/#entry-488416887860915) · comment · 308 characters
+## 11. Scott Duncan: [Volume 1, 5 March 2013](https://thetenderforlaw.com/vol_i/462493170453287_486919824677288/#entry-488416887860915) · comment · 308 characters
 
 Uses: bank, money
 
@@ -142,7 +152,7 @@ Uses: bank, money
 >
 > ...get it?
 
-## 11. Scott Duncan: [Volume 3, 3 July 2013](https://thetenderforlaw.com/vol_iii/462493170453287_532427420126528/#entry-532446013458002) · comment · 1671 characters
+## 12. Scott Duncan: [Volume 3, 3 July 2013](https://thetenderforlaw.com/vol_iii/462493170453287_532427420126528/#entry-532446013458002) · comment · 1671 characters
 
 Uses: currency, money, promise
 
@@ -156,7 +166,7 @@ Uses: currency, money, promise
 >
 > Plus, as I said, I am keeping a promise. No amount of money is wor…
 
-## 12. Scott Duncan: [Volume 3, 3 September 2013](https://thetenderforlaw.com/vol_iii/462493170453287_555874271115176/#entry-556109361091667) · comment · 217 characters
+## 13. Scott Duncan: [Volume 3, 3 September 2013](https://thetenderforlaw.com/vol_iii/462493170453287_555874271115176/#entry-556109361091667) · comment · 217 characters
 
 Uses: bank, banks, money
 
@@ -168,7 +178,7 @@ Uses: bank, banks, money
 >
 > Private banks, borrow from the BANK OF CANADA (Your Money), thus having a claim on your VALUE and therefore the buying power of your money.
 
-## 13. Scott Duncan: [Volume 12, 28 October 2015](https://thetenderforlaw.com/vol_xii/462493170453287_896931020342831/#entry-896934537009146) · comment · 479 characters
+## 14. Scott Duncan: [Volume 12, 28 October 2015](https://thetenderforlaw.com/vol_xii/462493170453287_896931020342831/#entry-896934537009146) · comment · 479 characters
 
 Uses: banker, promise, promises
 
@@ -180,7 +190,7 @@ Uses: banker, promise, promises
 >
 > ...but above all, you KEEP YOUR PROMISES! If you have a promise to a banker, YOU KEEP IT. You KEEP IT AS IF YOUR LIFE DEPENDS ON IT... because, make no mistake, it surely does.
 
-## 14. Scott Duncan: [Volume 3, 11 July 2013](https://thetenderforlaw.com/vol_iii/462493170453287_535384496497487/) · post · 20001 characters
+## 15. Scott Duncan: [Volume 3, 11 July 2013](https://thetenderforlaw.com/vol_iii/462493170453287_535384496497487/) · post · 20001 characters
 
 Uses: bank, bankrupt, currency, money
 
@@ -188,25 +198,25 @@ Uses: bank, bankrupt, currency, money
 >
 > I hear lots of extremely ac…
 
-## 15. Scott Duncan: [Article: A Few Words on Gratitude](https://thetenderforlaw.com/articles/scott-duncan/a-few-words-on-gratitude/) · article · 20799 characters
+## 16. Scott Duncan: [Article: A Few Words on Gratitude](https://thetenderforlaw.com/articles/scott-duncan/a-few-words-on-gratitude/) · article · 20709 characters
 
 Uses: bank, currency, money, promise
 
 > …no humans have ever had.  I made the grandiose claim that you could be your own bank, and make your own money, and that it would be better than any bank or money that exists today.  It's all new to you.  Everything new to you, is at least five years old to me.  It's just the way it has always been.  I don't know life without it.  I never will.  So you have something I will never have - an experience that I can never have.  Think about it.  Whenever I show you something "new" it's suddenly everywhere, and there's a shitload of information about it too.  Even if you joined this group when I started it, Bitcoin was almost three year's old at the time.  I told you that the blockchain was the poi…
 
-## 16. Scott Duncan: [Volume 13, 7 March 2016](https://thetenderforlaw.com/vol_xiii/462493170453287_955376827831583/) · post · 20611 characters
+## 17. Scott Duncan: [Volume 13, 7 March 2016](https://thetenderforlaw.com/vol_xiii/462493170453287_955376827831583/) · post · 20611 characters
 
 Uses: bank, currency, money, promise
 
 > …no humans have ever had.  I made the grandiose claim that you could be your own bank, and make your own money, and that it would be better than any bank or money that exists today.  It's all new to you.  Everything new to you, is at least five years old to me.  It's just the way it has always been.  I don't know life without it.  I never will.  So you have something I will never have - an experience that I can never have.  Think about it.  Whenever I show you something "new" it's suddenly everywhere, and there's a shitload of information about it too.  Even if you joined this group when I started it, Bitcoin was almost three year's old at the time.  I told you that the blockchain was the poi…
 
-## 17. Chris Schulte: [Article: Who Does The World Owe 53 Trillion Dollars To?](https://thetenderforlaw.com/articles/chris-schulte/who-does-the-world-owe-53-trillion-dollars-to/) · article · 5684 characters
+## 18. Chris Schulte: [Article: Who Does The World Owe 53 Trillion Dollars To?](https://thetenderforlaw.com/articles/chris-schulte/who-does-the-world-owe-53-trillion-dollars-to/) · article · 5520 characters
 
 Uses: banking, banks, debt in transit, money
 
 > …p is called Legal = Accounting and Surety. The accounting is how you follow the money. In the banking part of the legal matrix, money flows through debits and credits. When the government needs more money, they insert a new stopping point to hold credits. The debits are stolen from you. Remember, these people ALREADY have a principal that they administrate. Lets examine one of these stopping points at random. IRS Witholding. 😃 This is something that didn't exist before the 50s. All of a sudden, every American needs to deposit a certain portion of their earnings up front onto a strangers Balance Sheet. The stranger registers the Money of Exchange as Money of Account and a credit on the books.…
 
-## 18. Scott Duncan: [Article: Irish Rocco](https://thetenderforlaw.com/articles/scott-duncan/irish-rocco/) · article · 17153 characters
+## 19. Scott Duncan: [Article: Irish Rocco](https://thetenderforlaw.com/articles/scott-duncan/irish-rocco/) · article · 17063 characters
 
 Uses: bank, bankrupt, money, promises
 
@@ -216,7 +226,7 @@ Uses: bank, bankrupt, money, promises
 >
 > Here's another fun fact: Every single country that has an IMF presence also has LEGAL Facilitations for "Special" corporations which can only be held by lawyers AND accountants. In Canada it is the "LLP or Limited Liability Partnership". You can only form one if you are a lawyer, or an accountan…
 
-## 19. Scott Duncan: [Volume 1, 26 June 2013](https://thetenderforlaw.com/vol_i/462493170453287_462528253783112/#entry-529636943738909) · comment · 349 characters
+## 20. Scott Duncan: [Volume 1, 26 June 2013](https://thetenderforlaw.com/vol_i/462493170453287_462528253783112/#entry-529636943738909) · comment · 349 characters
 
 Uses: bank, currency
 
@@ -228,7 +238,7 @@ Uses: bank, currency
 >
 > Ok, once you have a crypto-currency, you set up exchanges. Accept ONLY the crypto-currency as payment. Bank currency is something you need when you want to buy anything... no other reason.
 
-## 20. Scott Duncan: [Volume 3, 5 July 2013](https://thetenderforlaw.com/vol_iii/462493170453287_532494196786517/#entry-533249336711003) · comment · 308 characters
+## 21. Scott Duncan: [Volume 3, 5 July 2013](https://thetenderforlaw.com/vol_iii/462493170453287_532494196786517/#entry-533249336711003) · comment · 308 characters
 
 Uses: bankers, currency, money
 
@@ -242,7 +252,7 @@ Uses: bankers, currency, money
 >
 > You just don't understand what gets stolen when you exchange currency with the IMF ;)
 
-## 21. Scott Duncan: [Volume 3, 28 July 2013](https://thetenderforlaw.com/vol_iii/462493170453287_542030959166174/#entry-542060652496538) · comment · 158 characters
+## 22. Scott Duncan: [Volume 3, 28 July 2013](https://thetenderforlaw.com/vol_iii/462493170453287_542030959166174/#entry-542060652496538) · comment · 158 characters
 
 Uses: bank, banking, banks
 
@@ -252,7 +262,7 @@ Uses: bank, banking, banks
 >
 > MY solution involves REMOVING banks from currencies, and reducing banking services to the masses. MATH will be your bank.
 
-## 22. Scott Duncan: [Volume 3, 29 July 2013](https://thetenderforlaw.com/vol_iii/462493170453287_542067755829161/#entry-542393182463285) · comment · 661 characters
+## 23. Scott Duncan: [Volume 3, 29 July 2013](https://thetenderforlaw.com/vol_iii/462493170453287_542067755829161/#entry-542393182463285) · comment · 661 characters
 
 Uses: bank, banks, money
 
@@ -269,7 +279,7 @@ Uses: bank, banks, money
 >
 > Please stop talking out of your ass. I have to clean up the misinformation that sort of thing spreads.
 
-## 23. Scott Duncan: [Volume 4, 19 October 2013](https://thetenderforlaw.com/vol_iv/462493170453287_575169965852273/#entry-575187195850550) · comment · 315 characters
+## 24. Scott Duncan: [Volume 4, 19 October 2013](https://thetenderforlaw.com/vol_iv/462493170453287_575169965852273/#entry-575187195850550) · comment · 315 characters
 
 Uses: bank, banks, money
 
@@ -281,7 +291,7 @@ Uses: bank, banks, money
 >
 > And it will be automated and self-maintaining system. It's CEO will be math.
 
-## 24. Scott Duncan: [Volume 6, 3 July 2014](https://thetenderforlaw.com/vol_vi/462493170453287_688084364560832/#entry-689199111116024) · comment · 613 characters
+## 25. Scott Duncan: [Volume 6, 3 July 2014](https://thetenderforlaw.com/vol_vi/462493170453287_688084364560832/#entry-689199111116024) · comment · 613 characters
 
 Uses: banking, currency, money
 
@@ -300,15 +310,3 @@ Uses: banking, currency, money
 > ...but first I must collapse the banking system and start a war.
 >
 > So while I'm busy with THAT, you should be studying :D
-
-## 25. Scott Duncan: [Volume 7, 29 September 2014](https://thetenderforlaw.com/vol_vii/462493170453287_725851277450807/#entry-725963367439598) · comment · 300 characters
-
-Uses: bank, currency, money
-
-*Answering The post: What do you think of this situation? Have you heard of her?*
-
-> Yes. She circle-jerks with Derek Moran to clubhouse rules to a club she's not a member of.
->
-> The bank acted as a CURRENCY EXCHANGE. They used HER CREDIT and converted it to MONEY (that can be fractionally reserved).
->
-> NOWHERE on a Mortgage/Loan does it say they are LOANING YOU MONEY. NOWHERE! READ IT.

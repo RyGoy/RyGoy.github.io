@@ -8,7 +8,9 @@ aliases: ["Dishonor"]
 
 ## Definitions
 
-No definition yet.
+> NOTICE was given to the House of Windsor that the TRUSTEES have unanimously declared that we DO NOT CONSENT TO, nor do we ACKNOWLEDGE THE BENEFIT of the UK Canada Act (1982), and we WAIVE ALL BENEFITS therein. To show that we have no DISHONOUR for the House of Windsor or Her Majesty’s wishes we commissioned the Royal Trust of AQUILAE, and thus our RESIGNATION FROM GOVERNMENT SERVICE would still be HONOURABLE.
+> — [THE TENDER FOR LAW: The Looming Threat Of FreeDumb, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/the-looming-threat-of-freedumb/)
+
 ## In Scott Duncan's words
 
 He uses it in 2 posts, comments and articles. Where he says what it means, or uses it most plainly:

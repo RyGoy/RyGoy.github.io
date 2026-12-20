@@ -7,7 +7,21 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> If you are the Captain of more than one vessel, then you are an ADMIRAL. Nothing more.
+> — [Scott Duncan, Volume 4, Oct 17, 2013](https://thetenderforlaw.com/vol_iv/462493170453287_573582276011042/#entry-574054139297189)
+
+> Being a Captain gives you autonomy, but there is safety in numbers. An Admiral manages those numbers and enables them to function collectively.
+> — [Scott Duncan, Volume 4, Nov 20, 2013](https://thetenderforlaw.com/vol_iv/462493170453287_589928301043106/#entry-589952624374007)
+
+> TRUSTEES do not serve an ADMIRAL; an ADMIRAL SERVES HIS TRUSTEES.
+> — [THE TENDER FOR LAW – CHILDREN’S AID SOCIETY [C.A.S] FOR IDIOTS, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/childrens-aid-society-for-idiots/)
+
+> I am an ADMIRAL. I APPOINT Captains, and they take a trust OATH. I was ELECTED to hold the POST of ADMIRAL, BY the captains. I SWEAR FEALTY to THEM.
+> — [Scott Duncan, Volume 6, Jun 30, 2014](https://thetenderforlaw.com/vol_vi/462493170453287_685745608128041/#entry-688074214561847)
+
+> If you’re holding the role of ADMIRAL you are literally holding LEGAL TITLE to every real-world item in the TRUST.
+> — [DEFAMATORY LIBEL FOR IDIOTS, Jan 1, 2015](https://thetenderforlaw.com/articles/scott-duncan/defamatory-libel-for-odiots/)
+
 ## In Scott Duncan's words
 
 He uses it in 143 posts, comments and articles. Where he says what it means, or uses it most plainly:

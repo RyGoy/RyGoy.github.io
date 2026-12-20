@@ -8,7 +8,15 @@ aliases: ["Bind", "Bound"]
 
 ## Definitions
 
-No definition yet.
+> He is the SOLE AUTHORIZED ADMINISTRATOR for that LEGAL ENTITY. When he SIGNS, he is BINDING THE PRINCIPAL, who is THE GOVERNMENT OF QUEBEC, an AGENT of the GOVERNMENT OF CANADA.
+> — [Scott Duncan, Volume 8, Nov 24, 2014](https://thetenderforlaw.com/vol_viii/462493170453287_751252864910648/#entry-751480774887857)
+
+> These ares AGENTS of the PLAINTIFF (Justice=AGENT of the plaintiff. Prosecutor=AGENT) and has AUTHORITY to BIND YOU (Joinder) ON BEHALF OF THE PLAINTIFF.
+> — [Scott Duncan, Volume 4, Dec 6, 2014](https://thetenderforlaw.com/vol_iv/462493170453287_604456696256933/#entry-756516531050948)
+
+> Your LAW SOCIETY quite literally CLAIMS OWNERSHIP of you. They CLAIM the RIGHT to ATTORN you to JURISDICTIONS that BIND you to CONTRACTS to which you did not CONSENT.
+> — [The Truth About The Illuminati Or Why Piece-Of-Shit Christians Are Such Pieces-Of-Shit, Oct 15, 2015](https://thetenderforlaw.com/articles/scott-duncan/or-why-piece-of-shit-chistiansare-such-pieces-of-shit/)
+
 ## In Scott Duncan's words
 
 He uses it in 49 posts, comments and articles. Where he says what it means, or uses it most plainly:

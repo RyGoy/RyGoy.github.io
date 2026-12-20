@@ -7,7 +7,12 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> I don’t mean to imply and/or infer that GOVERNMENT AGENTS are “slaves”, I mean to implicitly and/or explicitly say that GOVERNMENT AGENTS are pieces of garbage who PRESUME they are superior because a piece of paper says so.
+> — [Oh Say Can't You See?, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/a-primer-on-citizenship/)
+
+> There are still charges. This means BAIL. JOINDER. DEAN CLIFFORD is now a GOVERNMENT AGENT... it says so in the bail papers.
+> — [Scott Duncan, Volume 9, Mar 20, 2015](https://thetenderforlaw.com/vol_ix/462493170453287_805693146133286/#entry-805992209436713)
+
 ## In Scott Duncan's words
 
 He uses it in 5 posts, comments and articles. Where he says what it means, or uses it most plainly:

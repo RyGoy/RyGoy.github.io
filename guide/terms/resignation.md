@@ -8,7 +8,9 @@ aliases: ["Resign", "Resigned"]
 
 ## Definitions
 
-No definition yet.
+> I will do absolutely nothing in commerce, especially for government, in exchange for FIAT currency. I simply do not accept the creation of that debt and/or contract as I have as a matter of PUBIC RECORD RESIGNED from government service.
+> — [AGENCY (ARTIFICIAL PERSONS) FOR IDIOTS, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/agency-for-idiots/)
+
 ## In Scott Duncan's words
 
 He uses it in 37 posts, comments and articles. Where he says what it means, or uses it most plainly:

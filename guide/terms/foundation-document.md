@@ -7,7 +7,12 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> A CHARTER/CONSTITUTION is the FOUNDATION DOCUMENT for an ORGANIZATION, just like your BIRTH CERTIFICATE is the FOUNDATION DOCUMENT for your LEGAL NAME (Crown Organization).
+> — [Oh Say Can't You See?, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/a-primer-on-citizenship/)
+
+> Somewhere on these new pseudo-certificates with one signature, there is universally a DECLARATION, usually at the bottom. It DECLARES that it is a “FOUNDATION DOCUMENT“. It really is that simple. Use of the birth certificate is acceptance of that fact, just as use of a $10 bill is acceptance of a TENDER FOR LAW.
+> — [AGENCY (ARTIFICIAL PERSONS) FOR IDIOTS, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/agency-for-idiots/)
+
 ## In Scott Duncan's words
 
 He uses it in 3 posts, comments and articles. Where he says what it means, or uses it most plainly:

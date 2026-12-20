@@ -7,7 +7,18 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> John Scott Duncan = REGISTERED AGENT for the CROWN ORGANIZATION. In order to ACT as AGENT in this CAPACITY you MUST be ACTING AS HER MAJESTY. JOHN SCOTT DUNCAN = LEGAL NAME, LEGAL ENTITY, REGISTERED CROWN ORGANIZATION. This is where all the ACCOUNTING and SURETY happens.
+> — [JOINDER FOR IDIOTS, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/joinder-for-idiots/)
+
+> "The Legal Person = A CROWN ORGANIZATION". HER MAJESTY AND AN ORGANIZATION ARE TWO PARTIES IN A TRUST FOR WHICH YOU ARE AGENT AND TRUSTEE.
+> — [Scott Duncan, Volume 8, Oct 31, 2014](https://thetenderforlaw.com/vol_viii/462493170453287_740119249357343/#entry-740380609331207)
+
+> No, they think you are a CROWN ORGANIZATION. They have since 1933.
+> — [Scott Duncan, Volume 9, Jan 25, 2015](https://thetenderforlaw.com/vol_ix/462493170453287_780917308610870/#entry-781128975256370)
+
+> In 1982 they decided you were AGENT of a CROWN ORGANIZATION.
+> — [Scott Duncan, Volume 9, Jan 25, 2015](https://thetenderforlaw.com/vol_ix/462493170453287_780917308610870/#entry-781129941922940)
+
 ## In Scott Duncan's words
 
 He uses it in 16 posts, comments and articles. Where he says what it means, or uses it most plainly:

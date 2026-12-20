@@ -8,7 +8,15 @@ aliases: ["Slavery"]
 
 ## Definitions
 
-No definition yet.
+> NOBODY OWNS A FUCKING PERSON! THAT IS ILLEGAL! IT'S CALLED SLAVERY!
+> — [Scott Duncan, Volume 2, Apr 26, 2013](https://thetenderforlaw.com/vol_ii/462493170453287_506522062717064/#entry-506552506047353)
+
+> You thought the name was YOURS, didn't you? Seriously, there's no shortage of info on the subject. A DEBT was attached to you. DEBT=SLAVERY
+> — [Scott Duncan, Volume 3, Aug 5, 2013](https://thetenderforlaw.com/vol_iii/462493170453287_543250709044199/#entry-545230732179530)
+
+> You now know the accounting mechanics of LEGAL SLAVERY.
+> — [Scott Duncan, Volume 3, Sep 3, 2013](https://thetenderforlaw.com/vol_iii/462493170453287_555874271115176/#entry-556109547758315)
+
 ## In Scott Duncan's words
 
 He uses it in 68 posts, comments and articles. Where he says what it means, or uses it most plainly:

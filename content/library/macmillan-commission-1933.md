@@ -49,8 +49,8 @@ emblem = "cobra"
 src = "/videos/truth-and-the-record.mp4"
 poster = "/videos/truth-and-the-record.webp"
 title = "Truth & the Record"
-width = 1920
-height = 1080
+width = 640
+height = 360
 
 [[links]]
 label = "French edition (PDF)"

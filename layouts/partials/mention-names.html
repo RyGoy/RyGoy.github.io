@@ -1,0 +1,24 @@
+{{- /* The names in data/facebook_profiles.json as patterns for partials/mention-links.html (called through
+       partialCached, so built once), all in lower case, for lower-cased text (much faster in Go than (?i)). Returns:
+       "gate": every name as written, whole words, for text whose commas and spacing between words are made one space
+       and whose apostrophes are straight (a quick test of whether there is anything to link);
+       "re": every name, longest first, whole words, with a comma or any spacing between its words and any form of
+       apostrophe ("dean, clifford", "paul o’shea", "paul o&#39;shea");
+       "urls": each name's key (partials/mention-key.html) to its profile. */ -}}
+{{- $profiles := site.Data.facebook_profiles | default dict -}}
+{{- $names := slice -}}{{- $urls := dict -}}
+{{- range $name, $url := $profiles -}}
+  {{- $names = $names | append (dict "name" (lower $name) "len" (len $name)) -}}
+  {{- $urls = merge $urls (dict (partial "mention-key.html" $name) $url) -}}
+{{- end -}}
+{{- $plain := slice -}}{{- $flexible := slice -}}
+{{- range sort $names "len" "desc" -}}
+  {{- $plain = $plain | append (replaceRE `([\\.+*?()|\[\]{}^$])` `\${1}` (replace .name "’" "'")) -}}
+  {{- $words := slice -}}
+  {{- range split .name " " -}}
+    {{- $word := replaceRE `([\\.+*?()|\[\]{}^$])` `\${1}` . -}}
+    {{- $words = $words | append (replaceRE `['’]` `(?:'|’|&#39;|&#x27;)` $word) -}}
+  {{- end -}}
+  {{- $flexible = $flexible | append (delimit $words `,?\s+`) -}}
+{{- end -}}
+{{- return (dict "gate" (printf `\b(?:%s)\b` (delimit $plain "|")) "re" (printf `\b(?:%s)\b` (delimit $flexible "|")) "urls" $urls) -}}

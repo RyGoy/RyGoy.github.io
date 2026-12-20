@@ -7,7 +7,15 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> To hold the PUBLIC TRUST was once an honour, not an occupation. You were expected to make a living on your own. The end of World War II brought an end to that as well.
+> — [THE TENDER FOR LAW: The Looming Threat Of FreeDumb, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/the-looming-threat-of-freedumb/)
+
+> The Canada section just PRESUMES the title of "judge" on a Justice. THEY ARE NOT THE SAME THING! A JUDGE IS NOMINATED AND ELECTED BY COMMUNITY CONSENSUS TO HOLD THE PUBLIC TRUST. A JUSTICE IS APPOINTED.
+> — [Scott Duncan, Volume 10, May 21, 2015](https://thetenderforlaw.com/vol_x/462493170453287_831091613593439/#entry-831715546864379)
+
+> The difference between a judge and a justice is that a JUDGE is a position of TRUST, and the position is held for the benefit of the public. It's a concept that every government worker has forgotten called, "Holding the PUBLIC TRUST".
+> — [Irish Rocco, Apr 16, 2020](https://thetenderforlaw.com/articles/scott-duncan/irish-rocco/)
+
 ## In Scott Duncan's words
 
 He uses it in 12 posts, comments and articles. Where he says what it means, or uses it most plainly:

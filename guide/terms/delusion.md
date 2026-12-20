@@ -8,7 +8,18 @@ aliases: ["Delusional"]
 
 ## Definitions
 
-No definition yet.
+> There's a REASON you are supposed to respect delusion... it's so you'll also ACCEPT delusion.
+> — [Scott Duncan, Volume 4, Oct 7, 2013](https://thetenderforlaw.com/vol_iv/462493170453287_568591413176795/#entry-568664543169482)
+
+> Your delusion does not equal my knowledge. It just doesn't.
+> — [Scott Duncan, Volume 6, May 3, 2014](https://thetenderforlaw.com/vol_vi/462493170453287_661595987209670/#entry-661703583865577)
+
+> Someone explain why I must tolerate delusion. Why do you delusional fuckwits think your delusion has the same standing as my knowledge?
+> — [Scott Duncan, Volume 6, Jun 2, 2014](https://thetenderforlaw.com/vol_vi/462493170453287_675346945834574/#entry-675610592474876)
+
+> Delusion and calling fairy tales a fact is not "opinion". It's mental illness.
+> — [Scott Duncan, Volume 15, Aug 11, 2016](https://thetenderforlaw.com/vol_xv/462493170453287_1047484005287531/#entry-1047500905285841)
+
 ## In Scott Duncan's words
 
 He uses it in 78 posts, comments and articles. Where he says what it means, or uses it most plainly:

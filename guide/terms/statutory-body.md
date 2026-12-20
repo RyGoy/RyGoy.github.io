@@ -7,7 +7,9 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> FORGIVE ME: If I, AND/OR PERSONS AND/OR FRIENDS OF THE COURT AND/OR SUCH OTHER PARTIES ACTING IN MY INTERESTS, have led A COURT and/or STATUTORY BODY and/or A GOVERNMENT SERVICE and/or AGENTS and/or OFFICERS of such bodies, to believe … that I am the PARTY WITH SURETY in this matter, then that would be a MISTAKE
+> — [NOTICE OF MISTAKE, May 30, 2015](https://thetenderforlaw.com/articles/scott-duncan/notice-of-mistake/)
+
 ## In Scott Duncan's words
 
 He uses it in 1 posts, comments and articles. Where he says what it means, or uses it most plainly:

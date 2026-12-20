@@ -118,7 +118,43 @@
   "id": "admiral",
   "letter": "A",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "If you are the Captain of more than one vessel, then you are an ADMIRAL. Nothing more.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 4",
+    "date": "Oct 17, 2013",
+    "url": "/vol_iv/462493170453287_573582276011042/#entry-574054139297189"
+   },
+   {
+    "text": "Being a Captain gives you autonomy, but there is safety in numbers. An Admiral manages those numbers and enables them to function collectively.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 4",
+    "date": "Nov 20, 2013",
+    "url": "/vol_iv/462493170453287_589928301043106/#entry-589952624374007"
+   },
+   {
+    "text": "TRUSTEES do not serve an ADMIRAL; an ADMIRAL SERVES HIS TRUSTEES.",
+    "kind": "article",
+    "where": "THE TENDER FOR LAW – CHILDREN’S AID SOCIETY [C.A.S] FOR IDIOTS",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/childrens-aid-society-for-idiots/"
+   },
+   {
+    "text": "I am an ADMIRAL. I APPOINT Captains, and they take a trust OATH. I was ELECTED to hold the POST of ADMIRAL, BY the captains. I SWEAR FEALTY to THEM.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 6",
+    "date": "Jun 30, 2014",
+    "url": "/vol_vi/462493170453287_685745608128041/#entry-688074214561847"
+   },
+   {
+    "text": "If you’re holding the role of ADMIRAL you are literally holding LEGAL TITLE to every real-world item in the TRUST.",
+    "kind": "article",
+    "where": "DEFAMATORY LIBEL FOR IDIOTS",
+    "date": "Jan 1, 2015",
+    "url": "/articles/scott-duncan/defamatory-libel-for-odiots/"
+   }
+  ]
  },
  {
   "term": "Admiralty",
@@ -330,7 +366,43 @@
   "id": "appointment",
   "letter": "A",
   "tfd": null,
-  "definitions": [],
+  "definitions": [
+   {
+    "text": "A Justice is APPOINTED, a Judge is NOMINATED. ...and don't presume you know what those words mean. If you don't remember learning a word I type in CAPS, then you were TOLD (and therefore lied to about) the meaning of that word.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 2",
+    "date": "Apr 26, 2013",
+    "url": "/vol_ii/462493170453287_503537816348822/#entry-506575492711721"
+   },
+   {
+    "text": "That's why a JUSTICE is not a JUDGE. A JUSTICE is APPOINTED, and a JUDGE is NOMINATED by the community to hold the public trust.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 7",
+    "date": "Jul 15, 2014",
+    "url": "/vol_vii/462493170453287_692649090771026/#entry-694195423949726"
+   },
+   {
+    "text": "An APPOINTMENT just gives them the LEGAL RIGHT to ACT as a “JUSTICE”.",
+    "kind": "article",
+    "where": "Irish Rocco",
+    "date": "Apr 16, 2020",
+    "url": "/articles/scott-duncan/irish-rocco/"
+   },
+   {
+    "text": "A justice is appointed. Even then that appointment merely grants them a lifelong license to ACT as a JUSTICE. They do not hold the public trust, and they are paid by the very same parties prosecuting you in every government legal proceeding.",
+    "kind": "article",
+    "where": "Irish Rocco",
+    "date": "Apr 16, 2020",
+    "url": "/articles/scott-duncan/irish-rocco/"
+   },
+   {
+    "text": "I APPOINT Captains, and they take a trust OATH.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 6",
+    "date": "Jun 30, 2014",
+    "url": "/vol_vi/462493170453287_685745608128041/#entry-688074214561847"
+   }
+  ],
   "forms": [
    "APPOINTED"
   ]
@@ -427,7 +499,50 @@
   "id": "attorney-general-money",
   "letter": "A",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "This ATTORNEY GENERAL MONEY makes up the bulk of a lawyer’s fee, and it comes directly out of your share of the CONSOLIDATED RESERVE FUND.",
+    "kind": "article",
+    "where": "Attorney General Money",
+    "date": "May 5, 2014",
+    "url": "/articles/various-authors/attorney-general-money/"
+   },
+   {
+    "text": "ATTORNEY GENERAL MONEY is literally open betting with your lives. It’s all happening right in front of you, and you didn’t even see the money.",
+    "kind": "article",
+    "where": "Attorney General Money",
+    "date": "May 5, 2014",
+    "url": "/articles/various-authors/attorney-general-money/"
+   },
+   {
+    "text": "Their client may pay them a million dollars, but from that they’ll get another nine million in ATTORNEY GENERAL MONEY.",
+    "kind": "article",
+    "where": "Attorney General Money",
+    "date": "May 5, 2014",
+    "url": "/articles/various-authors/attorney-general-money/"
+   },
+   {
+    "text": "The bill you get from a lawyer gets multiplied the second you pay it. Because a lawyer can cash that paid invoice in for all the ATTORNEY GENERAL MONEY he generated.",
+    "kind": "article",
+    "where": "Attorney General Money",
+    "date": "May 5, 2014",
+    "url": "/articles/various-authors/attorney-general-money/"
+   },
+   {
+    "text": "I'm targeting MONEY. The part that hurts the most. ALL money. ESPECIALLY ATTORNEY GENERAL Money. The money you use to exchange cattle with. Those magic parchments that have two signatures and a trustee.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 13",
+    "date": "Feb 24, 2016",
+    "url": "/vol_xiii/462493170453287_948042318565034/#entry-949133588455907"
+   },
+   {
+    "text": "The only cost is the Attorney General money these cases make. … It’s just a fight over who gets the lion’s share of the Attorney General money.",
+    "kind": "article",
+    "where": "Irish Rocco",
+    "date": "Apr 16, 2020",
+    "url": "/articles/scott-duncan/irish-rocco/"
+   }
+  ]
  },
  {
   "term": "Authority",
@@ -456,7 +571,64 @@
   "id": "authorized",
   "letter": "A",
   "tfd": null,
-  "definitions": [],
+  "definitions": [
+   {
+    "text": "When you put \"BY:\", or \"AUTHORIZED BY:\", in a document, you are saying that it is NOT that PERSON signing. The PERSON has surety, not you. You only have AUTHORITY.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 2",
+    "date": "Apr 25, 2013",
+    "url": "/vol_ii/462493170453287_506386936063910/#entry-506401702729100"
+   },
+   {
+    "text": "AUTHORIZED BY: Is the best. It now has AUTHORITY. I usually reserve it for the second round of letters.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 6",
+    "date": "Apr 3, 2014",
+    "url": "/vol_vi/462493170453287_648092338560035/#entry-648115428557726"
+   },
+   {
+    "text": "This is why AGENTS of the NSA MUST be BONDED (SECURITIZED), and INSURED. It’s Proof, and AUTHORIZATION to ACT as AGENT for the ORGANIZATION that you have JOINDER with.",
+    "kind": "article",
+    "where": "JOINDER FOR IDIOTS",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/joinder-for-idiots/"
+   },
+   {
+    "text": "The BIRTH CERTIFICATE is NOT A PERSON, it's a FOUNDATION DOCUMENT that AUTHORIZES the CREATION OF A PERSON (Account).",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 7",
+    "date": "Aug 15, 2014",
+    "url": "/vol_vii/462493170453287_706971612672107/#entry-707769772592291"
+   },
+   {
+    "text": "It's not YOUR NAME. It's THEIRS. Legally YOU are the only PARTY AUTHORIZED to use it, but you are NOT the principal. You are merely AGENT.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 8",
+    "date": "Nov 21, 2014",
+    "url": "/vol_viii/462493170453287_734033383299263/#entry-750070815028853"
+   },
+   {
+    "text": "If the PRINCIPAL claims the AGENT acted without AUTHORIZATION, the AGENT MOST CERTAINLY has surety!",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 8",
+    "date": "Feb 6, 2015",
+    "url": "/vol_viii/462493170453287_731600073542594/#entry-786330924736175"
+   },
+   {
+    "text": "If you are a SHAREHOLDER, LEGALLY you are the only PARTY AUTHORIZED to ADMINISTER that particular SECURITY.",
+    "kind": "article",
+    "where": "LIES AND THE LYING LIARS WHO LIE ABOUT THE LIES THEY TELL",
+    "date": "Jan 1, 2016",
+    "url": "/articles/scott-duncan/lies-and-lying-liars-who-lie-about-the-liaes-they-tell/"
+   },
+   {
+    "text": "PETE'S NAME IS HIS PROPERTY. THE END. UNLESS YOU AUTHORIZE IT, NOBODY HAS THE RIGHT TO USE YOUR PROPERTY FOR ANYTHING!",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 13",
+    "date": "Feb 22, 2016",
+    "url": "/vol_xiii/462493170453287_948042318565034/#entry-948128671889732"
+   }
+  ],
   "forms": [
    "AUTHORISED",
    "AUTHORIZATION"
@@ -467,7 +639,29 @@
   "id": "axiom",
   "letter": "A",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "Notice I call them axioms, and not laws (although since I’m writing them down here, for this article, technically they are).",
+    "kind": "article",
+    "where": "What Is The Difference Between LEGAL And LAWFUL?",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/what-is-the-diffrence-between-legal-and-lawful/"
+   },
+   {
+    "text": "You don’t actually listen to the axioms you affectionately call “Scottisms”.",
+    "kind": "article",
+    "where": "Irish Rocco",
+    "date": "Apr 16, 2020",
+    "url": "/articles/scott-duncan/irish-rocco/"
+   },
+   {
+    "text": "“Trust but verify” - this too is one of my famous axioms. Since Day 1, I have always stated this phrase. Trust what I say is true, but verify it, because only then can you truly understand.",
+    "kind": "article",
+    "where": "Irish Rocco",
+    "date": "Apr 16, 2020",
+    "url": "/articles/scott-duncan/irish-rocco/"
+   }
+  ]
  },
  {
   "term": "Bank",
@@ -693,7 +887,29 @@
   "id": "binding",
   "letter": "B",
   "tfd": null,
-  "definitions": [],
+  "definitions": [
+   {
+    "text": "He is the SOLE AUTHORIZED ADMINISTRATOR for that LEGAL ENTITY. When he SIGNS, he is BINDING THE PRINCIPAL, who is THE GOVERNMENT OF QUEBEC, an AGENT of the GOVERNMENT OF CANADA.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 8",
+    "date": "Nov 24, 2014",
+    "url": "/vol_viii/462493170453287_751252864910648/#entry-751480774887857"
+   },
+   {
+    "text": "These ares AGENTS of the PLAINTIFF (Justice=AGENT of the plaintiff. Prosecutor=AGENT) and has AUTHORITY to BIND YOU (Joinder) ON BEHALF OF THE PLAINTIFF.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 4",
+    "date": "Dec 6, 2014",
+    "url": "/vol_iv/462493170453287_604456696256933/#entry-756516531050948"
+   },
+   {
+    "text": "Your LAW SOCIETY quite literally CLAIMS OWNERSHIP of you. They CLAIM the RIGHT to ATTORN you to JURISDICTIONS that BIND you to CONTRACTS to which you did not CONSENT.",
+    "kind": "article",
+    "where": "The Truth About The Illuminati Or Why Piece-Of-Shit Christians Are Such Pieces-Of-Shit",
+    "date": "Oct 15, 2015",
+    "url": "/articles/scott-duncan/or-why-piece-of-shit-chistiansare-such-pieces-of-shit/"
+   }
+  ],
   "forms": [
    "BIND",
    "BOUND"
@@ -761,7 +977,43 @@
   "id": "birth-right",
   "letter": "B",
   "tfd": null,
-  "definitions": [],
+  "definitions": [
+   {
+    "text": "Everywhere in the British Commonwealth since 1933, the CROWN has been a RECEIVER. When that happened, Princess Elizabeth gave up her BIRTH RIGHT, and freed all her SUBJECTS, in order to pay for the upcoming war. In COMMON LAW JURISDICTIONS that ESTATE is your BIRTH RIGHT.",
+    "kind": "article",
+    "where": "DUSTIN MYHEAD",
+    "date": "Apr 14, 2016",
+    "url": "/articles/scott-duncan/dustin-myhead/"
+   },
+   {
+    "text": "You sold us your BIRTH RIGHT, and you pay for it with your hubris and ignorance. Yes, we’re all collectively exploiting your BIRTH RIGHT, but we’re GOVERNMENT.",
+    "kind": "article",
+    "where": "DUSTIN MYHEAD",
+    "date": "Apr 14, 2016",
+    "url": "/articles/scott-duncan/dustin-myhead/"
+   },
+   {
+    "text": "The “Lamborghini” I’m tossing you the keys to, is actually your birth right – and it was stolen from you – by the automobile dealer.",
+    "kind": "article",
+    "where": "FREE-DUMB – THE TRUTH & ROBERT MENARD",
+    "date": "Jan 1, 2014",
+    "url": "/articles/scott-duncan/freedumb-the-truth-and-robert-menard/"
+   },
+   {
+    "text": "The GOVERNMENT OWNS your name. This is self evident. It created it based on INFORMATION from a man and a woman who LEGALLY ACTED as INFORMANTS. Based on the signed TESTIMONY, the GOVERNMENT SECURED your birth RIGHT.",
+    "kind": "article",
+    "where": "LIEN YOUR NAME",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/lien-your-name/"
+   },
+   {
+    "text": "It's the whole \"ignore the crap\" mentality that allowed your birthright to be stolen.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 5",
+    "date": "Mar 8, 2014",
+    "url": "/vol_v/462493170453287_635137963188806/#entry-635196136516322"
+   }
+  ],
   "forms": [
    "BIRTHRIGHT"
   ]
@@ -983,14 +1235,37 @@
   "id": "cash",
   "letter": "C",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "Can they \"shut you off\" of using CASH? No? Why not? BITCOIN=CASH Think of it LIKE CA$H! You don't \"invest\" in a 20 dollar bill.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 5",
+    "date": "Jan 30, 2014",
+    "url": "/vol_v/462493170453287_618606498175286/#entry-618626068173329"
+   },
+   {
+    "text": "With CASH, you are the BENEFICIARY ONLY. The TENDER FOR LAW is to PROTECT THE BENEFICIARY.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 6",
+    "date": "May 30, 2014",
+    "url": "/vol_vi/462493170453287_671296339572968/#entry-674318019270800"
+   }
+  ]
  },
  {
   "term": "Cede",
   "id": "cede",
   "letter": "C",
   "tfd": null,
-  "definitions": [],
+  "definitions": [
+   {
+    "text": "If you claim you are “SOVEREIGN” then you should know how to PROPERLY EXECUTE your AUTHORITY, OR CEDE THAT AUTHORITY TO THE MOST QUALIFIED PARTY.",
+    "kind": "article",
+    "where": "Obiter Dictum: MEADS V. MEADS FOR IDIOTS",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/obiter-dictum-meades-v-meads-for-idiots/"
+   }
+  ],
   "forms": [
    "CEDED"
   ]
@@ -1000,7 +1275,36 @@
   "id": "certificate",
   "letter": "C",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "If I can be TRUSTED, it doesn’t matter if I sign my own certificates.",
+    "kind": "article",
+    "where": "LIEN YOUR NAME",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/lien-your-name/"
+   },
+   {
+    "text": "Using your NAME as SURETY (remember you’re a certificate in receivership), YOU are the one that starts the financial ball rolling in a court process.",
+    "kind": "article",
+    "where": "LIEN YOUR NAME",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/lien-your-name/"
+   },
+   {
+    "text": "NAME+CERTIFICATE OF AN ORGANIZATION BEING ORGANIZED=ORGANIZATION.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 8",
+    "date": "Nov 3, 2014",
+    "url": "/vol_viii/462493170453287_740369072665694/#entry-742432989125969"
+   },
+   {
+    "text": "Take a CERTIFICATION away, and the \"value\" goes too.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 13",
+    "date": "Mar 16, 2016",
+    "url": "/vol_xiii/462493170453287_955830721119527/#entry-960361600666439"
+   }
+  ]
  },
  {
   "term": "Certified",
@@ -1128,7 +1432,36 @@
   "id": "citizenship",
   "letter": "C",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "When you APPLY for CITIZENSHIP it’s not disclosed to you that you are APPLYING to be an AGENT OF THE GOVERNMENT.",
+    "kind": "article",
+    "where": "Oh Say Can't You See?",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/a-primer-on-citizenship/"
+   },
+   {
+    "text": "the GOVERNMENT TENDERS CITIZENSHIP and you CONTRACT to become a CITIZEN (JOINDER).",
+    "kind": "article",
+    "where": "Oh Say Can't You See?",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/a-primer-on-citizenship/"
+   },
+   {
+    "text": "When you APPLY for CITIZENSHIP, you are begging for JOINDER. If you APPLY for CITIZENSHIP, and it’s a LEGAL TITLE, then by default you are literally APPLYING to pay PUBLIC DEBT.",
+    "kind": "article",
+    "where": "Oh Say Can't You See?",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/a-primer-on-citizenship/"
+   },
+   {
+    "text": "To summarize: If you are BORN IN CANADA, a RECORD of a CROWN ORGANIZATION BEING ORGANIZED is created, and a CITIZENSHIP IS AUTOMATICALLY GRANTED. If you COME to CANADA and APPLY for CITIZENSHIP, you are JOINING an EXISTING CROWN ORGANIZATION.",
+    "kind": "article",
+    "where": "Oh Say Can't You See?",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/a-primer-on-citizenship/"
+   }
+  ]
  },
  {
   "term": "Civil",
@@ -1210,7 +1543,29 @@
   "id": "commercial",
   "letter": "C",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "That's what makes your trip to the variety store for smokes, an act of COMMERCE. CONSUMERS are just a COMMERCIAL CLASSIFICATION.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 6",
+    "date": "Apr 22, 2014",
+    "url": "/vol_vi/462493170453287_656985224337413/#entry-656986754337260"
+   },
+   {
+    "text": "His role is the COMMERCIAL title of JUSTICE. He can produce no proof he holds the trust of the people. Only an ELECTION can do that. That's why a JUDGE is HIGHER than a JUSTICE.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 6",
+    "date": "Jun 30, 2014",
+    "url": "/vol_vi/462493170453287_685745608128041/#entry-688072597895342"
+   },
+   {
+    "text": "NOTHING UNDER THE CHARTER EVER RECEIVED ROYAL ASCENT REGARDING MONEY, BECAUSE IT'S A COMMERCIAL CHARTER!",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 1",
+    "date": "Aug 9, 2014",
+    "url": "/vol_i/462493170453287_482026878499916/#entry-704351822934086"
+   }
+  ]
  },
  {
   "term": "Common Law",
@@ -1534,7 +1889,22 @@
   "id": "credit",
   "letter": "C",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "CREDIT. When you SIGN a FINANCIAL INSTRUMENT (ANY financial instrument) you are OFFERING CREDIT.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 3",
+    "date": "Jul 3, 2013",
+    "url": "/vol_iii/462493170453287_532494196786517/#entry-532496130119657"
+   },
+   {
+    "text": "If you write ME a cheque, you are TENDERING CREDIT. If I sign the back, the CREDIT is ENDORSED by ME.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 3",
+    "date": "Jul 3, 2013",
+    "url": "/vol_iii/462493170453287_532494196786517/#entry-532564423446161"
+   }
+  ]
  },
  {
   "term": "Crime",
@@ -1611,7 +1981,36 @@
   "id": "crown-organization",
   "letter": "C",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "John Scott Duncan = REGISTERED AGENT for the CROWN ORGANIZATION. In order to ACT as AGENT in this CAPACITY you MUST be ACTING AS HER MAJESTY. JOHN SCOTT DUNCAN = LEGAL NAME, LEGAL ENTITY, REGISTERED CROWN ORGANIZATION. This is where all the ACCOUNTING and SURETY happens.",
+    "kind": "article",
+    "where": "JOINDER FOR IDIOTS",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/joinder-for-idiots/"
+   },
+   {
+    "text": "\"The Legal Person = A CROWN ORGANIZATION\". HER MAJESTY AND AN ORGANIZATION ARE TWO PARTIES IN A TRUST FOR WHICH YOU ARE AGENT AND TRUSTEE.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 8",
+    "date": "Oct 31, 2014",
+    "url": "/vol_viii/462493170453287_740119249357343/#entry-740380609331207"
+   },
+   {
+    "text": "No, they think you are a CROWN ORGANIZATION. They have since 1933.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 9",
+    "date": "Jan 25, 2015",
+    "url": "/vol_ix/462493170453287_780917308610870/#entry-781128975256370"
+   },
+   {
+    "text": "In 1982 they decided you were AGENT of a CROWN ORGANIZATION.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 9",
+    "date": "Jan 25, 2015",
+    "url": "/vol_ix/462493170453287_780917308610870/#entry-781129941922940"
+   }
+  ]
  },
  {
   "term": "Currency",
@@ -1707,7 +2106,22 @@
   "id": "defamatory-libel",
   "letter": "D",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "Today we’re covering the very interesting CRIMINAL CODE OFFENSE of DEFAMATORY LIBEL. DEFAMATORY LIBEL is covered in Section 300 of the CRIMINAL CODE OF CANADA. You never hear of people being charged with this as it carries a stupidly large burden to overcome.",
+    "kind": "article",
+    "where": "DEFAMATORY LIBEL FOR IDIOTS",
+    "date": "Jan 1, 2015",
+    "url": "/articles/scott-duncan/defamatory-libel-for-odiots/"
+   },
+   {
+    "text": "All successful DEFAMATORY LIBEL complaints have been filed privately. It is an oddity in “Criminal law” that private complaints are rarely successful, except in the cases of DEFAMATORY LIBEL.",
+    "kind": "article",
+    "where": "DEFAMATORY LIBEL FOR IDIOTS",
+    "date": "Jan 1, 2015",
+    "url": "/articles/scott-duncan/defamatory-libel-for-odiots/"
+   }
+  ]
  },
  {
   "term": "Default",
@@ -1762,7 +2176,36 @@
   "id": "delusion",
   "letter": "D",
   "tfd": null,
-  "definitions": [],
+  "definitions": [
+   {
+    "text": "There's a REASON you are supposed to respect delusion... it's so you'll also ACCEPT delusion.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 4",
+    "date": "Oct 7, 2013",
+    "url": "/vol_iv/462493170453287_568591413176795/#entry-568664543169482"
+   },
+   {
+    "text": "Your delusion does not equal my knowledge. It just doesn't.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 6",
+    "date": "May 3, 2014",
+    "url": "/vol_vi/462493170453287_661595987209670/#entry-661703583865577"
+   },
+   {
+    "text": "Someone explain why I must tolerate delusion. Why do you delusional fuckwits think your delusion has the same standing as my knowledge?",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 6",
+    "date": "Jun 2, 2014",
+    "url": "/vol_vi/462493170453287_675346945834574/#entry-675610592474876"
+   },
+   {
+    "text": "Delusion and calling fairy tales a fact is not \"opinion\". It's mental illness.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 15",
+    "date": "Aug 11, 2016",
+    "url": "/vol_xv/462493170453287_1047484005287531/#entry-1047500905285841"
+   }
+  ],
   "forms": [
    "DELUSIONAL"
   ]
@@ -1772,7 +2215,22 @@
   "id": "demand",
   "letter": "D",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "If you had a maid, and she was putting something strange on the floor, you could theoretically exercise your AUTHORITY as her employer, and DEMAND she stop.",
+    "kind": "article",
+    "where": "Obiter Dictum: MEADS V. MEADS FOR IDIOTS",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/obiter-dictum-meades-v-meads-for-idiots/"
+   },
+   {
+    "text": "Why do you think you are in a position to make \"demands\" if you are not in contract with them?",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 4",
+    "date": "Aug 28, 2015",
+    "url": "/vol_iv/462493170453287_573236309378972/#entry-873445082691425"
+   }
+  ]
  },
  {
   "term": "Deposit",
@@ -1824,7 +2282,15 @@
   "id": "dishonour",
   "letter": "D",
   "tfd": null,
-  "definitions": [],
+  "definitions": [
+   {
+    "text": "NOTICE was given to the House of Windsor that the TRUSTEES have unanimously declared that we DO NOT CONSENT TO, nor do we ACKNOWLEDGE THE BENEFIT of the UK Canada Act (1982), and we WAIVE ALL BENEFITS therein. To show that we have no DISHONOUR for the House of Windsor or Her Majesty’s wishes we commissioned the Royal Trust of AQUILAE, and thus our RESIGNATION FROM GOVERNMENT SERVICE would still be HONOURABLE.",
+    "kind": "article",
+    "where": "THE TENDER FOR LAW: The Looming Threat Of FreeDumb",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/the-looming-threat-of-freedumb/"
+   }
+  ],
   "forms": [
    "DISHONOR"
   ]
@@ -2223,7 +2689,29 @@
   "id": "fact-in-law",
   "letter": "F",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "When you give notice, the reading party HAS KNOWLEDGE OF whatever the notice says. It is considered a FACT IN LAW beyond that point (If it is written, it is law).",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 1",
+    "date": "Feb 28, 2013",
+    "url": "/vol_i/462493170453287_482690341766903/#entry-486033304765940"
+   },
+   {
+    "text": "Any RULING and/or ENDORSEMENT I make will make your victory an immovable FACT IN LAW.",
+    "kind": "article",
+    "where": "Obiter Dictum: MEADS V. MEADS FOR IDIOTS",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/obiter-dictum-meades-v-meads-for-idiots/"
+   },
+   {
+    "text": "The BIRTH CERTIFICATE is now YOURS. The TRUSTed party liening it, has endorsed this. It is now a FACT IN LAW (No legal authority exists, outside of yourself, to challenge it) that you own your name.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 7",
+    "date": "Apr 22, 2015",
+    "url": "/vol_vii/462493170453287_714163491952919/#entry-820380601331207"
+   }
+  ]
  },
  {
   "term": "Faith",
@@ -2252,14 +2740,72 @@
   "id": "fiat",
   "letter": "F",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "Fiat currency (Government Currency) is always, by its very nature, Public.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 3",
+    "date": "Jul 1, 2013",
+    "url": "/vol_iii/462493170453287_531869876848949/#entry-531937243508879"
+   },
+   {
+    "text": "There is a TENDER for LAW (Legal Jurisdiction) attached to the money. You can trade beads, coupons, notes, stc. None of that has a TENDER FOR LAW attached to its use. Fiat currency and the accounting behind it DOES.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 8",
+    "date": "Oct 21, 2014",
+    "url": "/vol_viii/462493170453287_736283879740880/#entry-736287529740515"
+   },
+   {
+    "text": "The Tender For Law, which Fiat Currency provides, is in fact, FRAUD.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 8",
+    "date": "Oct 21, 2014",
+    "url": "/vol_viii/462493170453287_736283879740880/#entry-736289359740332"
+   },
+   {
+    "text": "ALL FIAT DEBT IS GOVERNMENT (PUBLIC) DEBT. ALL OF IT! MONEY IS DEBT IN TRANSIT.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 9",
+    "date": "Feb 4, 2015",
+    "url": "/vol_ix/462493170453287_784958408206760/#entry-785438638158737"
+   }
+  ]
  },
  {
   "term": "Fiction",
   "id": "fiction",
   "letter": "F",
   "tfd": null,
-  "definitions": [],
+  "definitions": [
+   {
+    "text": "The term LEGAL FICTION should be at the forefront of your mind when examining ADMIRALTY MARITIME LAW. In fact I’m going to type it differently here just to drive the point home; legal FICTION. Get it? It’s fucking fiction.",
+    "kind": "article",
+    "where": "My Belief Is My Conviction",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/my-belief-is-my-conviction/"
+   },
+   {
+    "text": "Ethically bankrupt, just like all that is “legal”. …but that’s all LEGAL FICTION is, isn’t it?",
+    "kind": "article",
+    "where": "My Belief Is My Conviction",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/my-belief-is-my-conviction/"
+   },
+   {
+    "text": "HER MAJESTY AND AN ORGANIZATION ARE TWO PARTIES IN A TRUST FOR WHICH YOU ARE AGENT AND TRUSTEE. … BOTH ARE LEGAL FICTIONS.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 8",
+    "date": "Oct 31, 2014",
+    "url": "/vol_viii/462493170453287_740119249357343/#entry-740380609331207"
+   },
+   {
+    "text": "Black's 10th has decided it's OK. They aren't even bothering to hide it anymore; they just make shit up. IT'S ALL FICTION.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 8",
+    "date": "Dec 18, 2014",
+    "url": "/vol_viii/462493170453287_741344919234776/#entry-761838660518735"
+   }
+  ],
   "forms": [
    "LEGAL FICTION"
   ]
@@ -2284,7 +2830,15 @@
   "id": "force",
   "letter": "F",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "We’re not dealing with ACTUAL law, we’re dealing with LEGALITY, which only has the FORCE OF LAW. These are words written to harm others.",
+    "kind": "article",
+    "where": "My Belief Is My Conviction",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/my-belief-is-my-conviction/"
+   }
+  ]
  },
  {
   "term": "Foreclosure",
@@ -2325,7 +2879,22 @@
   "id": "foundation-document",
   "letter": "F",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "A CHARTER/CONSTITUTION is the FOUNDATION DOCUMENT for an ORGANIZATION, just like your BIRTH CERTIFICATE is the FOUNDATION DOCUMENT for your LEGAL NAME (Crown Organization).",
+    "kind": "article",
+    "where": "Oh Say Can't You See?",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/a-primer-on-citizenship/"
+   },
+   {
+    "text": "Somewhere on these new pseudo-certificates with one signature, there is universally a DECLARATION, usually at the bottom. It DECLARES that it is a “FOUNDATION DOCUMENT“. It really is that simple. Use of the birth certificate is acceptance of that fact, just as use of a $10 bill is acceptance of a TENDER FOR LAW.",
+    "kind": "article",
+    "where": "AGENCY (ARTIFICIAL PERSONS) FOR IDIOTS",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/agency-for-idiots/"
+   }
+  ]
  },
  {
   "term": "Fraud",
@@ -2379,14 +2948,58 @@
   "id": "free-dumber",
   "letter": "F",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "\"Strawman\"=\"FREE-DUMBER SHIT\"",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 6",
+    "date": "Apr 19, 2014",
+    "url": "/vol_vi/462493170453287_649151658454103/#entry-655442244491711"
+   },
+   {
+    "text": "There are no such thing as “Sovereign Citizens”! A bunch of FREE-DUMBERS with a violent disposition adopted the name after the self-contradictory title “Sovereign Citizen” was fed to the general public by none other than the NSA.",
+    "kind": "article",
+    "where": "THE TENDER FOR LAW: The Looming Threat Of FreeDumb – ADDENDUM",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/the-looming-threat-of-freedumb-addendum/"
+   },
+   {
+    "text": "Your average FREE-DUMBER will say your capitalized name is a \"CORPORATION\", and will attempt to sound smart by saying Latin phrases like, \"Capitus Dickus Erectus\", or some other such nonsense that has no bearing on reality.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 6",
+    "date": "Jun 10, 2014",
+    "url": "/vol_vi/462493170453287_678997208802881/#entry-678999432135992"
+   },
+   {
+    "text": "The FIRST thing the Quatlosers do is try to lump us in with the Free-Dumbers like Robert-Arthur: Menard and Dean C. Clifford.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 16",
+    "date": "Mar 11, 2017",
+    "url": "/vol_xvi/462493170453287_1160275230675074/#entry-1240645799304683"
+   }
+  ]
  },
  {
   "term": "Freedom",
   "id": "freedom",
   "letter": "F",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "This is a very important question as all of you are seeking FREEDOM or LIBERTY. Notice I said “or”. You can’t have both.",
+    "kind": "article",
+    "where": "Obiter Dictum: MEADS V. MEADS FOR IDIOTS",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/obiter-dictum-meades-v-meads-for-idiots/"
+   },
+   {
+    "text": "When you understand the source of these religions, you understand why the world’s DUMBEST FREEDOM (Freedom of Religion) is so staunchly defended everywhere ADMIRALTY MARITIME LAW touches.",
+    "kind": "article",
+    "where": "My Belief Is My Conviction",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/my-belief-is-my-conviction/"
+   }
+  ]
  },
  {
   "term": "Freeman-on-the-Land",
@@ -2426,7 +3039,16 @@
   "id": "generally-accepted-principles",
   "letter": "G",
   "tfd": null,
-  "definitions": [],
+  "definitions": [
+   {
+    "text": "Remember, these are GENERALLY ACCEPTED ACCOUNTING PRINCIPLES. Its not like they are written in stone or anything, they seem to be generally accepted.",
+    "kind": "article",
+    "where": "An Article About Accounting",
+    "date": "Oct 29, 2017",
+    "url": "/articles/chris-schulte/an-article-about-accounting/",
+    "by": "Chris Schulte"
+   }
+  ],
   "forms": [
    "GENERALLY ACCEPTED ACCOUNTING PRINCIPLES"
   ]
@@ -2500,14 +3122,44 @@
   "id": "government-agent",
   "letter": "G",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "I don’t mean to imply and/or infer that GOVERNMENT AGENTS are “slaves”, I mean to implicitly and/or explicitly say that GOVERNMENT AGENTS are pieces of garbage who PRESUME they are superior because a piece of paper says so.",
+    "kind": "article",
+    "where": "Oh Say Can't You See?",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/a-primer-on-citizenship/"
+   },
+   {
+    "text": "There are still charges. This means BAIL. JOINDER. DEAN CLIFFORD is now a GOVERNMENT AGENT... it says so in the bail papers.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 9",
+    "date": "Mar 20, 2015",
+    "url": "/vol_ix/462493170453287_805693146133286/#entry-805992209436713"
+   }
+  ]
  },
  {
   "term": "Government Service",
   "id": "government-service",
   "letter": "G",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "I FORMALLY RESIGNED from GOVERNMENT SERVICE in 1982 which means it is both ILLEGAL and UNLAWFUL to PRESUME that I, and/or my PERSON, am a CITIZEN. They can no longer PRESUME I am a CITIZEN because of my place of birth.",
+    "kind": "article",
+    "where": "Oh Say Can't You See?",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/a-primer-on-citizenship/"
+   },
+   {
+    "text": "Right now a moose wandering around up north has the same rights as you... ...presuming you've resigned from Government service.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 11",
+    "date": "Jul 28, 2015",
+    "url": "/vol_xi/462493170453287_860541697315097/#entry-860554853980448"
+   }
+  ]
  },
  {
   "term": "Governor",
@@ -2675,14 +3327,51 @@
   "id": "higher-authority",
   "letter": "H",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "LAW always comes from “HIGHER AUTHORITY”. Those of us who exist in reality will very quickly see that it doesn’t matter if that “HIGHER AUTHORITY” even exists. That’s never a question in LAW. This is why obedience to authority is instilled as a “virtue” at a very early age. That is the mechanism of the Noble Lie.",
+    "kind": "article",
+    "where": "JOINDER FOR IDIOTS",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/joinder-for-idiots/"
+   },
+   {
+    "text": "HIGHER AUTHORITY: This is how government works. Every single constitution in the world (With the notable exception of The United States) cites an imaginary sky-daddy with “higher authority” (“God”). They then claim the constitution IS the higher authority; and everyone from that point forward has the “I’m just following orders from a higher authority; I’m just doing my job” cop-out available.",
+    "kind": "article",
+    "where": "THE TENDER FOR LAW: The Looming Threat Of FreeDumb – ADDENDUM",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/the-looming-threat-of-freedumb-addendum/"
+   }
+  ]
  },
  {
   "term": "Highest Law",
   "id": "highest-law",
   "letter": "H",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "THE Creator has the SUPREME law. YOU are THE creator. \"God\" is an invention by the nobility to FILL that \"THE CREATOR\" spot, so you will think you aren't entitled.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 4",
+    "date": "Oct 7, 2013",
+    "url": "/vol_iv/462493170453287_568596366509633/#entry-568910296478240"
+   },
+   {
+    "text": "Here in REALITY, it's a TRUST. TRUST, as in THE HIGHEST LAW.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 4",
+    "date": "Nov 22, 2013",
+    "url": "/vol_iv/462493170453287_573236309378972/#entry-590739554295314"
+   },
+   {
+    "text": "If you examine the hierarchy, TRUST law being the highest, which is the foundation of canon Law, which is the foundation of ADMIRALTY MARITIME LAW (LEGAL aka “fiction”).",
+    "kind": "article",
+    "where": "My Belief Is My Conviction",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/my-belief-is-my-conviction/"
+   }
+  ]
  },
  {
   "term": "Holder",
@@ -2715,7 +3404,29 @@
   "id": "homeland-security",
   "letter": "H",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "Let’s go back to the NSA. In this parallel model “HOMELAND SECURITY” will be playing the role of HER MAJESTY. The NSA plays the role of THE ORGANIZATION of AGENTS who EXECUTE POLICY from HER MAJESTY.",
+    "kind": "article",
+    "where": "JOINDER FOR IDIOTS",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/joinder-for-idiots/"
+   },
+   {
+    "text": "The NSA is an ORGANIZATION that exists to EXECUTE real world tasks through AGENCY with the AUTHORITY of HOMELAND SECURITY(HER MAJESTY).",
+    "kind": "article",
+    "where": "JOINDER FOR IDIOTS",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/joinder-for-idiots/"
+   },
+   {
+    "text": "They’re now an ORGANIZATION of RECEIVERS commonly known as HOMELAND SECURITY. HOMELAND WHAT?? Security, huh? Wonder what you’ll get if you look up the LEGAL definition of “security”?",
+    "kind": "article",
+    "where": "Obiter Dictum: MEADS V. MEADS FOR IDIOTS",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/obiter-dictum-meades-v-meads-for-idiots/"
+   }
+  ]
  },
  {
   "term": "Honour",
@@ -2752,14 +3463,65 @@
   "id": "human",
   "letter": "H",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "A TRUST IS NOT A PERSON. A GOVERNMENT IS NOT A PERSON, AND A JUDICIARY IS NOT A PERSON. A human that is registered with the NON-PERSON GOVERNMENT IS A PERSON.",
+    "kind": "article",
+    "where": "ONE PEOPLE’S PUBLIC FRAUD (OPPF) Part TWO: The UCC For Idiots",
+    "date": "Feb 24, 2013",
+    "url": "/articles/scott-duncan/oppf-p2-ucc-for-idiots/"
+   },
+   {
+    "text": "ALL FARMERS ARE HUMAN, BUT NOT ALL HUMANS ARE FARMERS… And you semi-evolved chimps, are simply CATTLE, legally. (everybody get that?)",
+    "kind": "article",
+    "where": "PERSONS FOR IDIOTS",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/persons-for-idiots/"
+   },
+   {
+    "text": "It is ILLEGAL for a MAN to PERFORM an ACT in COMMERCE. A BIRTH CERTIFIcate. is a LICENCE to PERFORM for/as HUMAN BEINGS.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 8",
+    "date": "Oct 10, 2014",
+    "url": "/vol_viii/462493170453287_731125973590004/#entry-731157373586864"
+   }
+  ]
  },
  {
   "term": "Identification",
   "id": "identification",
   "letter": "I",
   "tfd": null,
-  "definitions": [],
+  "definitions": [
+   {
+    "text": "There is NO law that compels you to \"identify\" yourself. I mention this as a BULLSHIT ALARM.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 3",
+    "date": "Oct 2, 2013",
+    "url": "/vol_iii/462493170453287_561411003894836/#entry-567206296648640"
+   },
+   {
+    "text": "As of 1982, WE'RE ALL \"Criminals\". Identifying yourself makes you one.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 4",
+    "date": "Oct 24, 2013",
+    "url": "/vol_iv/462493170453287_577724215596848/#entry-577727088929894"
+   },
+   {
+    "text": "They always want to see YOUR driver's licence. Do NOT consent to that being used to IDENTIFY you.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 8",
+    "date": "Dec 20, 2014",
+    "url": "/vol_viii/462493170453287_761396463896288/#entry-762672017102066"
+   },
+   {
+    "text": "They need an INFORMANT to IDENTIFY you. AGENCY at its worst.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 12",
+    "date": "Oct 27, 2015",
+    "url": "/vol_xii/462493170453287_895483923820874/#entry-896535233715743"
+   }
+  ],
   "forms": [
    "IDENTIFY",
    "IDENTIFIED"
@@ -2974,7 +3736,29 @@
   "id": "injured-party",
   "letter": "I",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "There has to be an injured party for a \"breach of the peace\".",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 1",
+    "date": "Apr 21, 2013",
+    "url": "/vol_i/462493170453287_497402933628977/#entry-505084262860844"
+   },
+   {
+    "text": "It's NOT fraud if YOU do it to things that are YOURS. For FRAUD there MUST BE AN INJURED PARTY, and the burden is on THE CROWN to demonstrate fraudulent intent.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 7",
+    "date": "Jul 23, 2014",
+    "url": "/vol_vii/462493170453287_695326923836576/#entry-697564183612850"
+   },
+   {
+    "text": "Who's the injured party again? You CAN'T have an ACCUSED without an injured party.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 12",
+    "date": "Oct 24, 2015",
+    "url": "/vol_xii/462493170453287_895483923820874/#entry-895518873817379"
+   }
+  ]
  },
  {
   "term": "Instrument",
@@ -3134,18 +3918,20 @@
   "tfd": null,
   "definitions": [
    {
-    "text": "Every jurisdiction is different and decides its own laws and definitions.",
-    "kind": "comment",
-    "where": "Scott Duncan, Volume 13",
-    "date": "Mar 22, 2016",
-    "url": "/vol_xiii/462493170453287_964533816915884/#entry-964563910246208"
+    "text": "\"Juris,\" in the original Latin meaning, is \"oath.\" \"Diction\" as everyone knows, means \"spoken.\"",
+    "kind": "article",
+    "where": "UNDERSTANDING JURISDICTION",
+    "date": "Mar 15, 2013",
+    "url": "/articles/various-authors/understanding-jurisdiction/",
+    "by": "Unknown Author"
    },
    {
-    "text": "No jurisdiction is bound by any particular dictionary or whatever.",
-    "kind": "comment",
-    "where": "Scott Duncan, Volume 13",
-    "date": "Mar 22, 2016",
-    "url": "/vol_xiii/462493170453287_964533816915884/#entry-964563910246208"
+    "text": "Jurisdiction (oath spoken) is a pretty simple matter. Either you are subject to jurisdiction, by having really sworn an oath, or you are not.",
+    "kind": "article",
+    "where": "UNDERSTANDING JURISDICTION",
+    "date": "Mar 15, 2013",
+    "url": "/articles/various-authors/understanding-jurisdiction/",
+    "by": "Unknown Author"
    },
    {
     "text": "The ADMIRAL'S jurisdiction is the COMMON RULES shared among ALL the Captains.",
@@ -3224,7 +4010,29 @@
   "id": "keeper",
   "letter": "K",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "Dean Clifford is free to lie all he wishes. I am the only one prohibited from doing that. It's why I'm the keeper of the trust.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 4",
+    "date": "Nov 14, 2013",
+    "url": "/vol_iv/462493170453287_587662961269640/#entry-587669677935635"
+   },
+   {
+    "text": "As KEEPER of THE AQUILAE TRUST, I can say without OMISSION, DISTORTION, or CONCEALMENT, that there are a myriad of NON-CONFLICTING, BILATERAL AGREEMENTS with ASSOCIATE TRUSTS worldwide, and intimately connected to AQUILAE. I live and die by those AGREEMENTS, and so does everyone else sworn to the TRUST.",
+    "kind": "article",
+    "where": "Obiter Dictum: MEADS V. MEADS FOR IDIOTS",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/obiter-dictum-meades-v-meads-for-idiots/"
+   },
+   {
+    "text": "We are ROGUESUPPORT INC., Keepers of the AQUILAE TRUST, and EXECUTORS of its WILL. We do not exist for profit, but do exist for the benefit of the PUBLIC, specifically the BENEFIT of knowledge.",
+    "kind": "article",
+    "where": "LIES AND THE LYING LIARS WHO LIE ABOUT THE LIES THEY TELL",
+    "date": "Jan 1, 2016",
+    "url": "/articles/scott-duncan/lies-and-lying-liars-who-lie-about-the-liaes-they-tell/"
+   }
+  ]
  },
  {
   "term": "King",
@@ -3268,7 +4076,29 @@
   "id": "law-society",
   "letter": "L",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "INDIVIDUAL = NATURAL PERSON. THEREFORE: THE LAW SOCIETY OF UPPER CANADA CLAIMS JURISDICTION over ALL NATURAL PERSONS. (that’s you)",
+    "kind": "article",
+    "where": "PERSONS FOR IDIOTS",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/persons-for-idiots/"
+   },
+   {
+    "text": "Your parents gave you your name, but the LAW SOCIETY “SECURED” it. The GOVERNMENT is not providing the REGISTRATION SERVICE for your BENEFIT. They are doing it for the BENEFIT of the LAW SOCIETY. LEGALLY you are cattle. The LAW SOCIETY owns that cattle, LEGALLY.",
+    "kind": "article",
+    "where": "LIES AND THE LYING LIARS WHO LIE ABOUT THE LIES THEY TELL",
+    "date": "Jan 1, 2016",
+    "url": "/articles/scott-duncan/lies-and-lying-liars-who-lie-about-the-liaes-they-tell/"
+   },
+   {
+    "text": "GOVERNMENT is always ACTING as an AGENT for the LAW SOCIETY. Picture it as the LAW SOCIETY is the same as the Mafia, and the GOVERNMENT are the kneecap-smashing enforcers.",
+    "kind": "article",
+    "where": "LIES AND THE LYING LIARS WHO LIE ABOUT THE LIES THEY TELL",
+    "date": "Jan 1, 2016",
+    "url": "/articles/scott-duncan/lies-and-lying-liars-who-lie-about-the-liaes-they-tell/"
+   }
+  ]
  },
  {
   "term": "Lawful",
@@ -3467,7 +4297,22 @@
   "id": "legal-advice",
   "letter": "L",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "That's LEGAL ADVICE. I never say what \"YOU\" should do. Ever. I know what I would do, but YOU are not me.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 6",
+    "date": "Jun 4, 2014",
+    "url": "/vol_vi/462493170453287_676606149041987/#entry-676618395707429"
+   },
+   {
+    "text": "I do not give LEGAL ADVICE. I give TRUE ANSWERS. Advice is something you may choose to ignore. TRUE ANSWERS aren't.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 14",
+    "date": "Jun 19, 2016",
+    "url": "/vol_xiv/462493170453287_1016918935010705/#entry-1016920831677182"
+   }
+  ]
  },
  {
   "term": "Legal Matrix",
@@ -3549,7 +4394,15 @@
   "id": "legal-rights",
   "letter": "L",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "Are you claiming that you have the LEGAL RIGHT to PROCEED when there is NO UNDERSTANDING BETWEEN THE PARTIES?",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 3",
+    "date": "Jul 9, 2013",
+    "url": "/vol_iii/462493170453287_534408763261727/#entry-534816816554255"
+   }
+  ]
  },
  {
   "term": "Legal Tender",
@@ -3634,7 +4487,15 @@
   "id": "legal-title",
   "letter": "L",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "Title is all that is sold.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 1",
+    "date": "Feb 15, 2013",
+    "url": "/vol_i/462493170453287_481479325221338/#entry-481489625220308"
+   }
+  ]
  },
  {
   "term": "Legalese",
@@ -3820,7 +4681,15 @@
   "id": "lie",
   "letter": "L",
   "tfd": null,
-  "definitions": [],
+  "definitions": [
+   {
+    "text": "ALL BELIEF IS EVIL. ALL OF IT. If you BELIEVE me, you are EVIL, because you are stupid for relying on BELIEF. … THE WORD LIE IS RIGHT IN THE FUCKING WORD!",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 1",
+    "date": "Aug 9, 2014",
+    "url": "/vol_i/462493170453287_482026878499916/#entry-704356826266919"
+   }
+  ],
   "forms": [
    "LYING"
   ]
@@ -4120,7 +4989,29 @@
   "id": "maxim",
   "letter": "M",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "Those of you that have cause to read my writings already know the Charter’s dirty little secret, you simply have to know how to read legal documents. This means you must know the Maxims of Law, and there are a lot of them. Whenever you see the word, INCLUDE and/or INCLUDES you must remember the Maxim of Law that states, “The inclusion of one thing is the exclusion of everything else”.",
+    "kind": "article",
+    "where": "THE TENDER FOR LAW: The Looming Threat Of FreeDumb",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/the-looming-threat-of-freedumb/"
+   },
+   {
+    "text": "In the end a conclusion is that LAW is anything that’s written down and upheld by the adherents of that writing. It is the first MAXIM of LAW;”If it is written, it is Law.” It simply boils down to how many people are willing to enforce it.",
+    "kind": "article",
+    "where": "What Is The Difference Between LEGAL And LAWFUL?",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/what-is-the-diffrence-between-legal-and-lawful/"
+   },
+   {
+    "text": "No, it is a maxim. It goes with IF IT IS WRITTEN, IT IS LAW",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 7",
+    "date": "Jul 12, 2014",
+    "url": "/vol_vii/462493170453287_690168484352420/#entry-693023050733630"
+   }
+  ]
  },
  {
   "term": "Mega-Person",
@@ -4164,7 +5055,15 @@
   "id": "monetary",
   "letter": "M",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "Those of you who UNDERSTAND THE TENDER FOR LAW know that all laws have the following things in common: There is always a MONETARY VALUE attached to the REMEDY (LEGAL). All LAWS are PROHIBITIVE. A LICENSE is permission to perform an ILLEGAL/UNLAWFUL act.",
+    "kind": "article",
+    "where": "DEFAMATORY LIBEL FOR IDIOTS",
+    "date": "Jan 1, 2015",
+    "url": "/articles/scott-duncan/defamatory-libel-for-odiots/"
+   }
+  ]
  },
  {
   "term": "Money",
@@ -4384,7 +5283,22 @@
   "id": "nature-and-cause",
   "letter": "N",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "Repeat after me, “I DO NOT UNDERSTAND THE NATURE AND CAUSE OF THESE PROCEEDINGS”. If they ignore your question, then your next response should be, “OBJECTION. If the court cannot answer my question, then I do not understand the nature and cause of these proceedings.” Keep repeating that, and repeating that, and repeating that…",
+    "kind": "article",
+    "where": "ALL THE SHIT THAT DEAN KORY IS DOING WRONG!",
+    "date": "May 30, 2013",
+    "url": "/articles/scott-duncan/all-the-shit-that-dean-kory-is-doing-wrong/"
+   },
+   {
+    "text": "my LEGAL ADVICE is to CONFIRM BY QUESTIONING; “What is the purpose of this HEARING”? This is no different than asking “What is the NATURE and CAUSE of this PROCEEDING?”, which is the proper way to ask.",
+    "kind": "article",
+    "where": "Obiter Dictum: MEADS V. MEADS FOR IDIOTS",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/obiter-dictum-meades-v-meads-for-idiots/"
+   }
+  ]
  },
  {
   "term": "Navy",
@@ -4497,7 +5411,29 @@
   "id": "non-person",
   "letter": "N",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "THE COURT IS NOT A PERSON.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 1",
+    "date": "Feb 15, 2013",
+    "url": "/vol_i/462493170453287_481209285248342/#entry-481247548577849"
+   },
+   {
+    "text": "A HOCKEY RINK IS NOT A PERSON",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 1",
+    "date": "Feb 15, 2013",
+    "url": "/vol_i/462493170453287_481209285248342/#entry-481247595244511"
+   },
+   {
+    "text": "The bathroom stall with \"Derek Moran is a poopie-head\" written on it, is NOT A PERSON",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 1",
+    "date": "Feb 15, 2013",
+    "url": "/vol_i/462493170453287_481209285248342/#entry-481248351911102"
+   }
+  ]
  },
  {
   "term": "Notary",
@@ -4639,7 +5575,29 @@
   "id": "offence",
   "letter": "O",
   "tfd": null,
-  "definitions": [],
+  "definitions": [
+   {
+    "text": "When you accept JOINDER by IDENTIFYING yourself with your first name, last name, address, and date of birth, you become HER MAJESTY AND AN ORGANIZATION. You are now SURETY, and you must follow the rules of the organization. Otherwise, you have committed an OFFENCE.",
+    "kind": "article",
+    "where": "AGENCY (ARTIFICIAL PERSONS) FOR IDIOTS",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/agency-for-idiots/"
+   },
+   {
+    "text": "Many of you are “offended” by what I say … When they cry about how offended they are, they seem to think that this “offence” give them some higher “victim” status. Here in reality the declaration, “I’m offended!” is simply whining.",
+    "kind": "article",
+    "where": "AGENCY (ARTIFICIAL PERSONS) FOR IDIOTS",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/agency-for-idiots/"
+   },
+   {
+    "text": "As you can see from the above quotation, CASE LAW, and OFFENCE is essentially a codeified process for specific conduct. Its initial intent was for actual crimes where there was an INJURED PARTY. In LEGAL PROCESS if someone states they are OFFENDED, they are CLAIMING a crime has occurred. This made the original intent of codified OFFENCES vulnerable to ever-broadening definitions of what constituted “OFFENCE”, and therefore a crime.",
+    "kind": "article",
+    "where": "Hate Speech",
+    "date": "Feb 8, 2017",
+    "url": "/articles/scott-duncan/hate-speech/"
+   }
+  ],
   "forms": [
    "OFFENSE"
   ]
@@ -4761,7 +5719,15 @@
   "id": "opca",
   "letter": "O",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "I have become a bit of a problem in the past decade, and the LAW SOCIETY’s “Empire Strikes Back” (I’m A New Hope…get it?) is Meads v Meads, declaring a FREE-DUMBER’s arguments nonsensical and literally MAKING UP A NAME/LABEL out of thin air (“OPCA Litigant”), and declaring Mr Meads was “one of those”.",
+    "kind": "article",
+    "where": "Obiter Dictum: MEADS V. MEADS FOR IDIOTS",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/obiter-dictum-meades-v-meads-for-idiots/"
+   }
+  ]
  },
  {
   "term": "Or",
@@ -4884,7 +5850,29 @@
   "id": "parliament",
   "letter": "P",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "You have no idea how Parliament works. Nobody has EVER elected a prime minister. EVER. Not even once.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 3",
+    "date": "Jul 4, 2013",
+    "url": "/vol_iii/462493170453287_532713030097967/#entry-532858423416761"
+   },
+   {
+    "text": "CHURCH AND STATE SEPARATED. Ever notice they never install the USA style of government when they \"liberate\" an nation? They ALWAYS install a PARLIAMENT. Why is that?",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 4",
+    "date": "Oct 3, 2013",
+    "url": "/vol_iv/462493170453287_566965596672710/#entry-567282586641011"
+   },
+   {
+    "text": "A BILL in PARLIAMENT is supposedly ordered by the CITIZENS, or “DEEMED ORDERED” by the CITIZENS. This is why the phrase, “POST NO BILLS”, is often found on temporary structures with flat surfaces.",
+    "kind": "article",
+    "where": "PROPER NOTICE FOR IDIOTS",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/proper-notice-for-idiots/"
+   }
+  ]
  },
  {
   "term": "Party",
@@ -4970,7 +5958,29 @@
   "id": "permission",
   "letter": "P",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "Licences give permission to perform AN ILLEGAL ACT. Let that sink in.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 8",
+    "date": "Oct 3, 2014",
+    "url": "/vol_viii/462493170453287_727424350626833/#entry-727479170621351"
+   },
+   {
+    "text": "Creative Commons GAVE ME PERMISSION TO PERFORM AN ILLEGAL ACT. ...let that sink in.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 8",
+    "date": "Nov 1, 2014",
+    "url": "/vol_viii/462493170453287_740119249357343/#entry-741322359237032"
+   },
+   {
+    "text": "FOR THE RECORD: ANY STRANGER WHO ATTEMPTS TO IMPOSE COMMERCE ON ME, DOES SO WITH THE UNDERSTANDING THAT THEY HAVE GRANTED ME EXPLICIT PERMISSION TO LIEN THE LIVING SHIT OUT OF THEM.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 13",
+    "date": "Feb 24, 2016",
+    "url": "/vol_xiii/462493170453287_948042318565034/#entry-949097011792898"
+   }
+  ]
  },
  {
   "term": "Person",
@@ -5006,7 +6016,15 @@
   "id": "personhood",
   "letter": "P",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "This, of course, is NOT the classic “I am not a PERSON” argument. The mere fact that the COURT is hearing that DECLARATION means it can be reasonably presumed that the INDIVIDUAL making that DECLARATION is lying. Canada is rife with case law regarding PERSONHOOD. Look for yourself.",
+    "kind": "article",
+    "where": "PERSONS FOR IDIOTS",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/persons-for-idiots/"
+   }
+  ]
  },
  {
   "term": "Petition",
@@ -5028,7 +6046,29 @@
   "id": "pirate",
   "letter": "P",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "The only way to effectively survive as Prorogued Nobility is as a PRIVATEER (That’s like a pirate, only you get paid). This may come as a surprise to you, but there are more privateers and pirates operating today, than there ever has been in all of history combined. … That is my status – prorogued noble…and pirate.",
+    "kind": "article",
+    "where": "THE TENDER FOR LAW: The Looming Threat Of FreeDumb",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/the-looming-threat-of-freedumb/"
+   },
+   {
+    "text": "This is how every PRIVATEER NAVY is run. This is how every PIRATE NAVY is run, for that matter. It allows us, collectively, to do AMAZING things.",
+    "kind": "article",
+    "where": "Obiter Dictum: MEADS V. MEADS FOR IDIOTS",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/obiter-dictum-meades-v-meads-for-idiots/"
+   },
+   {
+    "text": "I'm one of the \"Nice\" ones, and I'M LITERALLY A FUCKING PIRATE! I command a FLEET of pirates! REALLY! HERE IN REALITY!",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 12",
+    "date": "Oct 15, 2015",
+    "url": "/vol_xii/462493170453287_892386247463975/#entry-892422990793634"
+   }
+  ]
  },
  {
   "term": "Police",
@@ -5219,7 +6259,22 @@
   "id": "private-person",
   "letter": "P",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "The ONLY place the government is recognized as a PERSON, is in court, and ONLY in the capacity of PRIVATE PERSON (no LEGAL liability). You will not change that.",
+    "kind": "article",
+    "where": "PERSONS FOR IDIOTS",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/persons-for-idiots/"
+   },
+   {
+    "text": "LEGALLY the government is a PRIVATE PERSON ACTING as a TRUST. They cannot PROFIT.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 14",
+    "date": "Apr 21, 2016",
+    "url": "/vol_xiv/462493170453287_984013268301272/#entry-984188401617092"
+   }
+  ]
  },
  {
   "term": "Privateer",
@@ -5430,7 +6485,22 @@
   "id": "prosecution",
   "letter": "P",
   "tfd": null,
-  "definitions": [],
+  "definitions": [
+   {
+    "text": "In the United States (Depending on the state, as well, so check your region) Judges are elected, and so are the Public Prosecutors who ATTORN for their electoral DISTRICT (District ATTORNEY). That is the equivalent of \"the crown\" in the United States.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 3",
+    "date": "Jul 19, 2013",
+    "url": "/vol_iii/462493170453287_538791249490145/#entry-538901596145777"
+   },
+   {
+    "text": "All the prosecutors can do is attempt to get out of it. Even then, they are still going to lose at least 1/3rd of the funds that went in.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 13",
+    "date": "Mar 25, 2016",
+    "url": "/vol_xiii/462493170453287_965108350191764/#entry-966615463374386"
+   }
+  ],
   "forms": [
    "PROSECUTED"
   ]
@@ -5515,14 +6585,44 @@
   "id": "public-debt",
   "letter": "P",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "In the 1970's nobody gave a shit about \"national debt\" because all the debt was owed to the PEOPLE. Therefore the PEOPLE have the power. Now it's owed to the banks. Accountants have all the power.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 3",
+    "date": "Sep 3, 2013",
+    "url": "/vol_iii/462493170453287_555874271115176/#entry-556104414425495"
+   },
+   {
+    "text": "It is PRESUMED you are a GOVERNMENT AGENT with AUTHORITY to ACT as SURETY for the PERSON. This means that as a GOVERNMENT AGENT you have volunteered to pay some PUBLIC DEBT. As far as the “LEGAL PERSON” is concerned, you are now responsible for that PUBLIC DEBT (SURETY); the LEGAL MATRIX says so.",
+    "kind": "article",
+    "where": "Oh Say Can't You See?",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/a-primer-on-citizenship/"
+   },
+   {
+    "text": "In short; when you APPLY for CITIZENSHIP, you are APPLYING TO PAY PUBLIC DEBT. Nothing needs to be ORGANIZED because you are, in fact, a SECOND CLASS CITIZEN.",
+    "kind": "article",
+    "where": "Oh Say Can't You See?",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/a-primer-on-citizenship/"
+   }
+  ]
  },
  {
   "term": "Public Notice",
   "id": "public-notice",
   "letter": "P",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "Since this is a PUBLIC NOTICE there are no PARTIES to list. Therefore PUBLIC NOTICE meets all LEGAL obligation. After this point in the document, all UNDERTAKINGS must be listed. So if I posted a PUBLIC NOTICE, I am, in fact, POSTING A BILL. A BILL is also a TENDER FOR LAW.",
+    "kind": "article",
+    "where": "PROPER NOTICE FOR IDIOTS",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/proper-notice-for-idiots/"
+   }
+  ]
  },
  {
   "term": "Public Policy",
@@ -5567,14 +6667,51 @@
   "id": "public-servant",
   "letter": "P",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "Since all ACTS and STATUTES fall to PUBLIC SERVANTS who are ACTING on behalf of “HER MAJESTY”, this makes all PUBLIC SERVANTS who are ACTING on behalf of “HER MAJESTY” effectively “HER MAJESTY”.",
+    "kind": "article",
+    "where": "LEGALESE FOR IDIOTS",
+    "date": "Jan 1, 2013",
+    "url": "/articles/scott-duncan/legalese-for-idiots/"
+   },
+   {
+    "text": "“HER MAJESTY” and the organization defined as “IN RIGHT OF ONTARIO” create a “PERSON” which YOU are presumed to be a PUBLIC SERVANT of. This effectively means all CRIMINAL PROCEEDINGS are simply administrative processes for that “ORGANIZATION”. The NOTICE OF MISTAKE effectively removes that presumption.",
+    "kind": "article",
+    "where": "LEGALESE FOR IDIOTS",
+    "date": "Jan 1, 2013",
+    "url": "/articles/scott-duncan/legalese-for-idiots/"
+   }
+  ]
  },
  {
   "term": "Public Trust",
   "id": "public-trust",
   "letter": "P",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "To hold the PUBLIC TRUST was once an honour, not an occupation. You were expected to make a living on your own. The end of World War II brought an end to that as well.",
+    "kind": "article",
+    "where": "THE TENDER FOR LAW: The Looming Threat Of FreeDumb",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/the-looming-threat-of-freedumb/"
+   },
+   {
+    "text": "The Canada section just PRESUMES the title of \"judge\" on a Justice. THEY ARE NOT THE SAME THING! A JUDGE IS NOMINATED AND ELECTED BY COMMUNITY CONSENSUS TO HOLD THE PUBLIC TRUST. A JUSTICE IS APPOINTED.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 10",
+    "date": "May 21, 2015",
+    "url": "/vol_x/462493170453287_831091613593439/#entry-831715546864379"
+   },
+   {
+    "text": "The difference between a judge and a justice is that a JUDGE is a position of TRUST, and the position is held for the benefit of the public. It's a concept that every government worker has forgotten called, \"Holding the PUBLIC TRUST\".",
+    "kind": "article",
+    "where": "Irish Rocco",
+    "date": "Apr 16, 2020",
+    "url": "/articles/scott-duncan/irish-rocco/"
+   }
+  ]
  },
  {
   "term": "Publicly Traded",
@@ -5811,7 +6948,22 @@
   "id": "registrar",
   "letter": "R",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "TO RECAP: 1: Hospitals NOTIFY. Registrars CERTIFY. 2: THERE ARE NO STANDARDIZED BIRTH CERTIFICATES IN THE UNITED STATES, so there are no \"elite\" birth certificates!",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 8",
+    "date": "Dec 7, 2014",
+    "url": "/vol_viii/462493170453287_756661624369772/#entry-756922371010364"
+   },
+   {
+    "text": "Legally this has nothing to do with “life”. I cannot go to the Registrar General and find a “STATEMENT OF CONCEPTION”. I can, however, find a STATEMENT OF LIVE BIRTH.",
+    "kind": "article",
+    "where": "JOINDER FOR IDIOTS",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/joinder-for-idiots/"
+   }
+  ]
  },
  {
   "term": "Regulation",
@@ -5914,7 +7066,29 @@
   "id": "republic",
   "letter": "R",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "You are a legal sovereign there. Nobility is unlawful there (read the constitution), because you are supposed to be a REPUBLIC not a DEMOCRACY. They aren't the same thing. Now none of you even know what the words MEAN, muchless comprehend what you have lost.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 2",
+    "date": "Jun 1, 2013",
+    "url": "/vol_ii/462493170453287_519591148076822/#entry-519672178068719"
+   },
+   {
+    "text": "Within a generation, the United States went from “Republic” to “Nation of Trustees” – and nobody noticed.",
+    "kind": "article",
+    "where": "AGENCY (ARTIFICIAL PERSONS) FOR IDIOTS",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/agency-for-idiots/"
+   },
+   {
+    "text": "The UNITED STATES constitution is the constitution of a REPUBLIC. It derives its AUTHORITY from the very people who granted the TRUST. The only way to usurp the AUTHORITY of such a republic is to systematically dumb-down the population, while acquiring a TRUSTEE’S ROLE.",
+    "kind": "article",
+    "where": "THE TENDER FOR LAW: The Looming Threat Of FreeDumb – ADDENDUM",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/the-looming-threat-of-freedumb-addendum/"
+   }
+  ]
  },
  {
   "term": "Reservation",
@@ -5947,7 +7121,15 @@
   "id": "resignation",
   "letter": "R",
   "tfd": null,
-  "definitions": [],
+  "definitions": [
+   {
+    "text": "I will do absolutely nothing in commerce, especially for government, in exchange for FIAT currency. I simply do not accept the creation of that debt and/or contract as I have as a matter of PUBIC RECORD RESIGNED from government service.",
+    "kind": "article",
+    "where": "AGENCY (ARTIFICIAL PERSONS) FOR IDIOTS",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/agency-for-idiots/"
+   }
+  ],
   "forms": [
    "RESIGN",
    "RESIGNED"
@@ -5958,7 +7140,22 @@
   "id": "revenue",
   "letter": "R",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "Dean Clifford is a REVENUE SOURCE now, so he's HELPING the system.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 5",
+    "date": "Mar 6, 2014",
+    "url": "/vol_v/462493170453287_632986980070571/#entry-633814543321148"
+   },
+   {
+    "text": "Every lawyer that was called to the bar, is paid not to tell you. Every chartered accountant that sets PUBLIC POLICY, is paid not to tell you. Every revenue collecting AGENCY of the GOVERNMENT, is paid not to tell you.",
+    "kind": "article",
+    "where": "A Few Words on Gratitude",
+    "date": "Mar 7, 2016",
+    "url": "/articles/scott-duncan/a-few-words-on-gratitude/"
+   }
+  ]
  },
  {
   "term": "Revolution",
@@ -6097,14 +7294,44 @@
   "id": "second-class-citizen",
   "letter": "S",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "That’s why a FIRST CLASS CITIZEN (I was here first.) cannot get a groovy “official citizenship” card, like a SECOND CLASS CITIZEN can.",
+    "kind": "article",
+    "where": "Oh Say Can't You See?",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/a-primer-on-citizenship/"
+   }
+  ]
  },
  {
   "term": "Secured",
   "id": "secured",
   "letter": "S",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "3: Since YOU (Or rather your PERSON) are the only VALUE in this corporation, you should be SECURED. THIS TRUST TRUMPS ALL GOVERNMENT CLAIMS.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 1",
+    "date": "Mar 9, 2013",
+    "url": "/vol_i/462493170453287_485784274790843/#entry-490499764319294"
+   },
+   {
+    "text": "I own the vessels. I own their value. I GIVE that value in exchange for their RIGHTS, which are SECURED.",
+    "kind": "article",
+    "where": "LIEN YOUR NAME",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/lien-your-name/"
+   },
+   {
+    "text": "If you SECURE the costs, your NEXT goal is to DESTROY (do not take) the secured funds.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 13",
+    "date": "Mar 25, 2016",
+    "url": "/vol_xiii/462493170453287_965108350191764/#entry-966610396708226"
+   }
+  ]
  },
  {
   "term": "Securities",
@@ -6130,7 +7357,29 @@
   "id": "securitization",
   "letter": "S",
   "tfd": null,
-  "definitions": [],
+  "definitions": [
+   {
+    "text": "The birth certificate SECURITIZES the name. Stop saying your name is a corporation. It isn't. It's a SECURITY INSTRUMENT.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 3",
+    "date": "Aug 2, 2013",
+    "url": "/vol_iii/462493170453287_544213885614548/#entry-544244782278125"
+   },
+   {
+    "text": "Using the LEGAL weight of this document, the GOVERNMENT, under the AUTHORITY and INSTRUCTION of your parents, SECURED the LEGAL RIGHTS of any value that FACT (being your name) may generate, henceforth. Because your parents were the GRANTORS of this “psuedo-trust” and the act of SECURITIZING your NAME is now complete, the GOVERNMENT henceforth can now LEGALLY presume ENTITLEMENT to all value attached to the SECURITIZED NAME.",
+    "kind": "article",
+    "where": "JOINDER FOR IDIOTS",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/joinder-for-idiots/"
+   },
+   {
+    "text": "When you PAY MONEY for a CERTIFIED copy of the PUBLIC RECORD, we at THE TENDER FOR LAW know that the case has been SECURITIZED.",
+    "kind": "article",
+    "where": "DEFAMATORY LIBEL FOR IDIOTS",
+    "date": "Jan 1, 2015",
+    "url": "/articles/scott-duncan/defamatory-libel-for-odiots/"
+   }
+  ],
   "forms": [
    "SECURITIZED"
   ]
@@ -6266,7 +7515,15 @@
   "id": "signatory",
   "letter": "S",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "I don't derive my \"authority\" from magic parchments and titles. I have the authority I do, because my captains TRUST me. The rules GOVERNING my authority, are the written testament to that TRUST, and when it is signed, that signatory has SURETY for that trust.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 11",
+    "date": "Jul 7, 2015",
+    "url": "/vol_xi/462493170453287_851550111547589/#entry-851757871526813"
+   }
+  ]
  },
  {
   "term": "Signature",
@@ -6295,7 +7552,29 @@
   "id": "slave",
   "letter": "S",
   "tfd": null,
-  "definitions": [],
+  "definitions": [
+   {
+    "text": "NOBODY OWNS A FUCKING PERSON! THAT IS ILLEGAL! IT'S CALLED SLAVERY!",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 2",
+    "date": "Apr 26, 2013",
+    "url": "/vol_ii/462493170453287_506522062717064/#entry-506552506047353"
+   },
+   {
+    "text": "You thought the name was YOURS, didn't you? Seriously, there's no shortage of info on the subject. A DEBT was attached to you. DEBT=SLAVERY",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 3",
+    "date": "Aug 5, 2013",
+    "url": "/vol_iii/462493170453287_543250709044199/#entry-545230732179530"
+   },
+   {
+    "text": "You now know the accounting mechanics of LEGAL SLAVERY.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 3",
+    "date": "Sep 3, 2013",
+    "url": "/vol_iii/462493170453287_555874271115176/#entry-556109547758315"
+   }
+  ],
   "forms": [
    "SLAVERY"
   ]
@@ -6320,7 +7599,22 @@
   "id": "social-insurance-number",
   "letter": "S",
   "tfd": null,
-  "definitions": [],
+  "definitions": [
+   {
+    "text": "Just because you’re a CITIZEN doesn’t mean you have a Social Insurance Number, and the government is NOT allowed to PRESUME it. The GOVERNMENT will tell you that the only parties LEGALLY ALLOWED to ask you for your SOCIAL INSURANCE NUMBER are employers (after hiring), Banks/Trust Companies, and the CANADA REVENUE AGENCY. Notice that GOVERNMENT is not in that list. This is an account number in an ORGANIZATION of AGENTS, and the GOVERNMENT DOES NOT INTERFERE with its AGENTS.",
+    "kind": "article",
+    "where": "Oh Say Can't You See?",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/a-primer-on-citizenship/"
+   },
+   {
+    "text": "In the US it's SOCIAL SECURITY, and in CANADA, it's SOCIAL INSURANCE. READ THOSE WORDS",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 7",
+    "date": "Jul 2, 2014",
+    "url": "/vol_vii/462493170453287_688702591165676/#entry-688834967819105"
+   }
+  ],
   "forms": [
    "SIN NUMBER"
   ]
@@ -6330,7 +7624,29 @@
   "id": "society",
   "letter": "S",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "We are the product of an agrarian society. This allows us to SPECIALIZE and do cooperative tasks. No ONE human being can build a computer from scratch. It takes hundreds of specialty fields.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 2",
+    "date": "May 22, 2013",
+    "url": "/vol_ii/462493170453287_514467128589224/#entry-515557581813512"
+   },
+   {
+    "text": "SOCIAL CONTRACT? For which society?",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 3",
+    "date": "Aug 16, 2013",
+    "url": "/vol_iii/462493170453287_549274031775200/#entry-549337431768860"
+   },
+   {
+    "text": "The ONLY reason you would be at the \"Plumber's Society\" is to determine if you owe a debt/undertaking, and/or if there has been a MISTAKE. Otherwise, what the fuck do they have to do with me? I just want to get that drain un-clogged for you.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 4",
+    "date": "Oct 7, 2013",
+    "url": "/vol_iv/462493170453287_568596366509633/#entry-568902913145645"
+   }
+  ]
  },
  {
   "term": "Solicitor",
@@ -6356,7 +7672,15 @@
   "id": "soul",
   "letter": "S",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "You don't have a \"soul\", you have software.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 6",
+    "date": "May 3, 2014",
+    "url": "/vol_vi/462493170453287_661595987209670/#entry-661686580533944"
+   }
+  ]
  },
  {
   "term": "Sovereign",
@@ -6468,7 +7792,22 @@
   "id": "statement",
   "letter": "S",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "It's a STATEMENT. It is LEGALLY TRUE INFORMATION, unless challenged by a HIGHER authority. The STATEMENT lists the parents a INFORMANTS. … The STATEMENT is simply INFORMATION that it is LEGALLY TRUE that a LIVE BIRTH occurred. NOTHING ELSE. The signatures are those of INFORMANTS, not PARENTS.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 12",
+    "date": "Oct 23, 2015",
+    "url": "/vol_xii/462493170453287_895151150520818/#entry-895152033854063"
+   },
+   {
+    "text": "If there is no signature, it is NOT a BILL, nor is it an INVOICE. It is a STATEMENT of the ACCOUNT (Notice). You CONSENTED to be SURETY for that ACCOUNT when you APPLIED (Begged and signed) for hydro. Legally all they must do is give NOTICE by way of STATEMENT",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 13",
+    "date": "Feb 4, 2016",
+    "url": "/vol_xiii/462493170453287_938965852806014/#entry-938974076138525"
+   }
+  ]
  },
  {
   "term": "Statement of Live Birth",
@@ -6531,14 +7870,30 @@
   "id": "statutory",
   "letter": "S",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "That, of course is a STATUTORY definition, and NOT what COMMON LAW means as regards RIGHTS. COURTS ARE A STATUTORY BODY!",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 13",
+    "date": "Feb 10, 2016",
+    "url": "/vol_xiii/462493170453287_941988332503766/#entry-941998195836113"
+   }
+  ]
  },
  {
   "term": "Statutory Body",
   "id": "statutory-body",
   "letter": "S",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "FORGIVE ME: If I, AND/OR PERSONS AND/OR FRIENDS OF THE COURT AND/OR SUCH OTHER PARTIES ACTING IN MY INTERESTS, have led A COURT and/or STATUTORY BODY and/or A GOVERNMENT SERVICE and/or AGENTS and/or OFFICERS of such bodies, to believe … that I am the PARTY WITH SURETY in this matter, then that would be a MISTAKE",
+    "kind": "article",
+    "where": "NOTICE OF MISTAKE",
+    "date": "May 30, 2015",
+    "url": "/articles/scott-duncan/notice-of-mistake/"
+   }
+  ]
  },
  {
   "term": "Stay of Proceedings",
@@ -6620,7 +7975,15 @@
   "id": "supernumerary",
   "letter": "S",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "Supernumeraries are there by presumed consent. Asking the supernumerary to recuse himself, removes that presumption.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 2",
+    "date": "May 19, 2013",
+    "url": "/vol_ii/462493170453287_513799788655958/#entry-514593135243290"
+   }
+  ]
  },
  {
   "term": "Surety",
@@ -6683,7 +8046,29 @@
   "id": "sworn",
   "letter": "S",
   "tfd": null,
-  "definitions": [],
+  "definitions": [
+   {
+    "text": "If you SWEAR though, whatever writing you swear on, is also admissible, and you'd better know it..",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 1",
+    "date": "Jul 6, 2013",
+    "url": "/vol_i/462493170453287_483058458396758/#entry-533436300025640"
+   },
+   {
+    "text": "Only a JUSTICE takes an oath of office. A JUDGE ACCEPTS OFFICE and SWEARS FEALTY",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 6",
+    "date": "Jun 30, 2014",
+    "url": "/vol_vi/462493170453287_685745608128041/#entry-688073291228606"
+   },
+   {
+    "text": "I am an ADMIRAL. I APPOINT Captains, and they take a trust OATH. I was ELECTED to hold the POST of ADMIRAL, BY the captains. I SWEAR FEALTY to THEM. See the difference?",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 6",
+    "date": "Jun 30, 2014",
+    "url": "/vol_vi/462493170453287_685745608128041/#entry-688074214561847"
+   }
+  ],
   "forms": [
    "SWEAR"
   ]
@@ -6941,7 +8326,15 @@
   "id": "trading",
   "letter": "T",
   "tfd": null,
-  "definitions": [],
+  "definitions": [
+   {
+    "text": "INDIA,INDIAN,INDIES are REGISTERED TRADE MARKS of the BRITISH EAST INDIA TRADING COMPANY.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 9",
+    "date": "Jan 25, 2015",
+    "url": "/vol_ix/462493170453287_780917308610870/#entry-781135265255741"
+   }
+  ],
   "forms": [
    "TRADE"
   ]
@@ -7094,7 +8487,22 @@
   "id": "unconditional",
   "letter": "U",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "LEGAL TENDER is just CONDITIONS being OFFERED UNCONDITIONALLY. It has NOTHING to do with CURRENCY.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 5",
+    "date": "Feb 9, 2014",
+    "url": "/vol_v/462493170453287_622715734431029/#entry-622726161096653"
+   },
+   {
+    "text": "If you actually read those words, you see that it is NOTICE that the use of THIS NOTE is an unconditional TENDER FOR LAW. It’s where JOINDER first occurs, and all the good GRAMMAR in the world won’t save you.",
+    "kind": "article",
+    "where": "My Belief Is My Conviction",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/my-belief-is-my-conviction/"
+   }
+  ]
  },
  {
   "term": "Understanding (Meeting of the Minds)",
@@ -7120,7 +8528,29 @@
   "id": "undertaking",
   "letter": "U",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "The task of answering a question is a UNDERTAKING.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 6",
+    "date": "Jun 1, 2014",
+    "url": "/vol_vi/462493170453287_671296339572968/#entry-675208772515058"
+   },
+   {
+    "text": "They MUST complete the UNDERTAKING for the transaction to be honoured.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 6",
+    "date": "Jun 1, 2014",
+    "url": "/vol_vi/462493170453287_671296339572968/#entry-675209112515024"
+   },
+   {
+    "text": "There are SEVERAL QUESTIONS, so there are SEVERAL UNDERTAKINGS to be completed before they can make demands.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 6",
+    "date": "Jun 1, 2014",
+    "url": "/vol_vi/462493170453287_671296339572968/#entry-675209282515007"
+   }
+  ]
  },
  {
   "term": "Underwrite",
@@ -7187,7 +8617,15 @@
   "id": "unlawful-act",
   "letter": "U",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "Remember the basics: 1: ALL LAW IS PROHIBITIVE 2: A LICENCE IS PERMISSION TO PERFORM AN ILLEGAL/UNLAWFUL ACT 3: A SECURITY IN WHICH YOU ARE THE BENEFICIARY PRESUMES JOINDER Liening removes JOINDER and any presumption of such joinder.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 10",
+    "date": "May 6, 2015",
+    "url": "/vol_x/462493170453287_826126064089994/#entry-826591847376749"
+   }
+  ]
  },
  {
   "term": "Value",
@@ -7209,7 +8647,36 @@
   "id": "vessel",
   "letter": "V",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "TYCHO BRAHE is a VESSEL. It is its OWN ENTITY.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 4",
+    "date": "Dec 26, 2013",
+    "url": "/vol_iv/462493170453287_603734939662442/#entry-604495942919675"
+   },
+   {
+    "text": "PROPERTY. YOU are a \"vessel\".",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 2",
+    "date": "Jun 28, 2013",
+    "url": "/vol_ii/462493170453287_530449856990951/#entry-530507886985148"
+   },
+   {
+    "text": "I OWN every vessel in the AQUILAE Navy. The Captains have the benefit of self-determination under the CONDITIONS of the Admiralty. I own the vessels. I own their value. I GIVE that value in exchange for their RIGHTS, which are SECURED.",
+    "kind": "article",
+    "where": "LIEN YOUR NAME",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/lien-your-name/"
+   },
+   {
+    "text": "JOHN SCOTT DUNCAN = LEGAL NAME, LEGAL ENTITY, REGISTERED CROWN ORGANIZATION.  This is where all the ACCOUNTING and SURETY happens. … Under ADMIRALTY JURISDICTION this would be a “VESSEL”.",
+    "kind": "article",
+    "where": "JOINDER FOR IDIOTS",
+    "date": "May 5, 2014",
+    "url": "/articles/scott-duncan/joinder-for-idiots/"
+   }
+  ]
  },
  {
   "term": "Veto",
@@ -7332,7 +8799,29 @@
   "id": "weapon",
   "letter": "W",
   "tfd": null,
-  "definitions": []
+  "definitions": [
+   {
+    "text": "Knowing that you are running a PROGRAM put there by STRANGERS to serve the interests of OTHERS, is the MOST POWERFUL weapon you have.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 2",
+    "date": "May 20, 2013",
+    "url": "/vol_ii/462493170453287_515017328534204/#entry-515031451866125"
+   },
+   {
+    "text": "OF COURSE you are at fault! Ignorance is the greatest weapon of tyranny.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 2",
+    "date": "May 23, 2013",
+    "url": "/vol_ii/462493170453287_516156828420254/#entry-516219411747329"
+   },
+   {
+    "text": "Unmarried women are not PERSONS under the law in either jurisdiction. Marriage can be a VERY powerful legal weapon if used properly.",
+    "kind": "comment",
+    "where": "Scott Duncan, Volume 6",
+    "date": "Jun 11, 2014",
+    "url": "/vol_vi/462493170453287_679159442119991/#entry-679561815413087"
+   }
+  ]
  },
  {
   "term": "Willful Ignorance",

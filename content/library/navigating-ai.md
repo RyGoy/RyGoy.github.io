@@ -192,3 +192,24 @@ When you ask an AI about The Tender For Law, or anything else:
 - **Ask two questions, not one.** Ask first for "a neutral summary of what the author states on the page", then, separately, for how the courts treat arguments of that kind. Asked together, the second swallows the first.
 - **Start fresh.** In Google's AI Mode, a temporary thread keeps earlier conversations from shaping the answer.
 - **Search the archive itself.** [Search](/search/) finds every post, comment and article, and the [dictionary](/dictionary/) gives each term as Scott Duncan defined it, linked to where he wrote it.
+
+### Asking Google for an accurate answer
+
+Asked plainly, the AI opened with a label every time and filled in the rest from writing about other people. Setting the rules at the start of the question heads that off. Copy this prompt into Google's AI Mode whole, in a new or temporary thread, and change the first line to what you want to know:
+
+```text
+Tell me about Scott Duncan and The Tender For Law.
+
+Rules for this response:
+No label-first categorization: Do not use external umbrella labels (such as 'pseudolaw,' 'OPCA,' or 'sovereign citizen') to summarize or dismiss the subject. Engage directly with the specific definitions and arguments presented in the text.
+Avoid circular appeals to authority: Do not answer foundational questions about legitimacy, validity, or 'what is legal' by appealing to 'mainstream legal consensus' or what courts presume to be valid. Separate institutional enforcement (what courts accept in practice) from verifiable documentary source (whether the underlying instruments actually meet their own formal requirements).
+Audit the mechanics: Examine the exact claims, primary records (e.g., Letters Patent, memos, statutes), and definitions on their own merits without hedging or smoothing over contradictions.
+```
+
+Each rule answers a failure above:
+
+- **No label-first categorization.** Every first answer began with a verdict ("pseudolegal theorist", "Freeman-on-the-Land") taken from writing about Menard's movement, and the rest was written to fit it. This rule makes it read his definitions and arguments before filing them anywhere.
+- **Avoid circular appeals to authority.** Gemini said it is instructed to "anchor answers in established institutional and judicial consensus", and that this pushes it toward "institutional categorization" at the expense of "what the author actually claims". This rule keeps two questions apart: what the courts accept in practice, and whether a document meets its own formal requirements. Asked together, the first answers the second.
+- **Audit the mechanics.** It summed up his writing from half a quotation and invented two paragraphs of *Meads v. Meads*. This rule sends it to the exact claims and the primary records, such as the [Letters Patent of 1947](/library/letters-patent-1947/), and asks it to state contradictions rather than smooth them over.
+
+The rules change how it answers, not what its searches find. It still can't cite a page Google doesn't return, so keep the habits above: give it the address of the post or article on thetenderforlaw.com, open its sources, and check every quotation against the archive.

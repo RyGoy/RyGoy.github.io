@@ -7,7 +7,9 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> Are you claiming that you have the LEGAL RIGHT to PROCEED when there is NO UNDERSTANDING BETWEEN THE PARTIES?
+> — [Scott Duncan, Volume 3, Jul 9, 2013](https://thetenderforlaw.com/vol_iii/462493170453287_534408763261727/#entry-534816816554255)
+
 ## In Scott Duncan's words
 
 He uses it in 3 posts, comments and articles. Where he says what it means, or uses it most plainly:

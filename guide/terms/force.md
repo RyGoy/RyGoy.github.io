@@ -7,7 +7,9 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> We’re not dealing with ACTUAL law, we’re dealing with LEGALITY, which only has the FORCE OF LAW. These are words written to harm others.
+> — [My Belief Is My Conviction, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/my-belief-is-my-conviction/)
+
 ## In Scott Duncan's words
 
 He uses it in 72 posts, comments and articles. Where he says what it means, or uses it most plainly:

@@ -8,7 +8,15 @@ aliases: ["Securitized"]
 
 ## Definitions
 
-No definition yet.
+> The birth certificate SECURITIZES the name. Stop saying your name is a corporation. It isn't. It's a SECURITY INSTRUMENT.
+> — [Scott Duncan, Volume 3, Aug 2, 2013](https://thetenderforlaw.com/vol_iii/462493170453287_544213885614548/#entry-544244782278125)
+
+> Using the LEGAL weight of this document, the GOVERNMENT, under the AUTHORITY and INSTRUCTION of your parents, SECURED the LEGAL RIGHTS of any value that FACT (being your name) may generate, henceforth. Because your parents were the GRANTORS of this “psuedo-trust” and the act of SECURITIZING your NAME is now complete, the GOVERNMENT henceforth can now LEGALLY presume ENTITLEMENT to all value attached to the SECURITIZED NAME.
+> — [JOINDER FOR IDIOTS, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/joinder-for-idiots/)
+
+> When you PAY MONEY for a CERTIFIED copy of the PUBLIC RECORD, we at THE TENDER FOR LAW know that the case has been SECURITIZED.
+> — [DEFAMATORY LIBEL FOR IDIOTS, Jan 1, 2015](https://thetenderforlaw.com/articles/scott-duncan/defamatory-libel-for-odiots/)
+
 ## In Scott Duncan's words
 
 He uses it in 2 posts, comments and articles. Where he says what it means, or uses it most plainly:

@@ -8,7 +8,9 @@ aliases: ["Lying"]
 
 ## Definitions
 
-No definition yet.
+> ALL BELIEF IS EVIL. ALL OF IT. If you BELIEVE me, you are EVIL, because you are stupid for relying on BELIEF. … THE WORD LIE IS RIGHT IN THE FUCKING WORD!
+> — [Scott Duncan, Volume 1, Aug 9, 2014](https://thetenderforlaw.com/vol_i/462493170453287_482026878499916/#entry-704356826266919)
+
 ## In Scott Duncan's words
 
 He uses it in 502 posts, comments and articles. Where he says what it means, or uses it most plainly:

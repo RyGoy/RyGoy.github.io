@@ -9,7 +9,7 @@
   {{ range . }}
     <li>
       {{ if .Params.question }}<span class="commentary-kind">Question</span> {{ end }}<a class="commentary-title" href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Params.author }} <span class="commentary-author">· {{ . }}</span>{{ end }}
-      {{ with .Summary }}<p>{{ replaceRE `\[\[(?:[^\]|]*\|)?([^\]]+)\]\]` "$1" (plainify .) | truncate 220 }}</p>{{ end }}
+      {{ with .Summary }}<p>{{ partial "mention-links.html" (htmlEscape (replaceRE `\[\[(?:[^\]|]*\|)?([^\]]+)\]\]` "$1" (plainify .) | truncate 220)) | safeHTML }}</p>{{ end }}
       {{ $others := slice }}
       {{ range index $commentary.links .RelPermalink }}{{ if ne .RelPermalink $here }}{{ $others = $others | append . }}{{ end }}{{ end }}
       {{ with $others }}<p class="commentary-connects">Also connects: {{ range $i, $page := . }}{{ if $i }} · {{ end }}<a href="{{ $page.RelPermalink }}">{{ partial "page-label.html" $page }}</a>{{ end }}</p>{{ end }}

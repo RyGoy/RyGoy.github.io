@@ -7,7 +7,9 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> You don't have a "soul", you have software.
+> — [Scott Duncan, Volume 6, May 3, 2014](https://thetenderforlaw.com/vol_vi/462493170453287_661595987209670/#entry-661686580533944)
+
 ## In Scott Duncan's words
 
 He uses it in 11 posts, comments and articles. Where he says what it means, or uses it most plainly:

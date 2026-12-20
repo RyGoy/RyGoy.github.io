@@ -800,13 +800,12 @@ instead of stopping at them. */
 /* A wide brass glow behind the motto. */
 .home-quote::before { content: ""; position: absolute; inset: 0 10%; z-index: -1; pointer-events: none; background: radial-gradient(ellipse at 50% 60%, color-mix(in srgb, var(--accent) 12%, transparent), transparent 70%); }
 .home-quote blockquote { margin: 0; font-family: var(--display); font-weight: 700; text-transform: uppercase; letter-spacing: .32em; font-size: clamp(1.3rem, 4.3vw, 3.4rem); line-height: 1.1; white-space: nowrap; padding-left: .32em; animation: motto-in 1.6s cubic-bezier(.2, .7, .2, 1) .3s both; }
-.home-quote blockquote a { text-decoration: none; color: var(--accent); background: linear-gradient(100deg, var(--accent) 40%, color-mix(in srgb, var(--accent) 25%, #fff) 50%, var(--accent) 60%) 0 0 / 300% 100%; -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; animation: motto-glint 9s ease-in-out 1.6s infinite; filter: drop-shadow(0 0 .8rem color-mix(in srgb, var(--accent) 30%, transparent)); }
+.home-quote blockquote a { text-decoration: none; color: var(--accent); filter: drop-shadow(0 0 .8rem color-mix(in srgb, var(--accent) 30%, transparent)); }
 .home-quote blockquote a:hover, .home-quote blockquote a:focus-visible { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: .25em; }
 /* On load: the rules draw out from the seal, the seal fades in and then turns slowly, the words close in from wide
-   spacing, then the glint crosses them at once and every 9s after. All still under reduced motion. */
+   spacing. All still under reduced motion. */
 @keyframes motto-in { from { opacity: 0; letter-spacing: .7em; filter: blur(4px); } to { opacity: 1; letter-spacing: .32em; filter: none; } }
-@keyframes motto-glint { 0% { background-position: 100% 0; } 20%, 100% { background-position: 0 0; } }
-@media (prefers-reduced-motion: reduce) { .home-quote blockquote, .home-quote blockquote a { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .home-quote blockquote { animation: none; } }
 .footer-motto { margin: .4rem 0 .2rem; font-family: var(--display); font-weight: 700; text-transform: uppercase; letter-spacing: .3em; font-size: 1.35rem; text-shadow: 0 0 .8rem color-mix(in srgb, var(--accent) 45%, transparent); }
 .footer-motto a { color: var(--accent); text-decoration: none; }
 .footer-motto a:hover, .footer-motto a:focus-visible { color: var(--text-bright); }
@@ -988,6 +987,17 @@ iframe.video-embed { border: 1px solid var(--line); }
 .article-byline { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; margin-bottom: .5rem; }
 .article-byline .article-author { margin: 0; }
 .article-byline .share-button { margin-left: auto; }
+/* Listen (partials/listen.html, static/js/listen.js): styled like Share, beside it in an article's byline and under the
+   author on a Library page; the block being read is marked. */
+.listen-controls { display: none; gap: .5rem; }
+.can-listen .listen-controls { display: inline-flex; }
+.listen-controls button { padding: .4rem .9rem; font-family: var(--display); font-size: .95rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; cursor: pointer; color: var(--text-dim); background: transparent; border: 1px solid var(--line); border-radius: 3px; }
+.listen-controls button:hover, .listen-controls button:focus-visible, .listen-controls [aria-pressed="true"] { color: var(--text); border-color: var(--accent-deep-57-line); }
+.listen-controls button[hidden] { display: none; }
+.article-byline .listen-controls { margin-left: auto; }
+.can-listen .article-byline .listen-controls + .share-button { margin-left: 0; }
+.page-heading > .listen-controls { margin: .25rem 0 .75rem; }
+.is-speaking { background: color-mix(in srgb, var(--accent) 16%, transparent); box-shadow: 0 0 0 .4rem color-mix(in srgb, var(--accent) 16%, transparent); border-radius: 2px; }
 .article-byline time::before { content: "·"; margin-right: 1rem; color: var(--line-75-text-dim); }
 .article-byline time:first-child::before { content: none; }
 .article-metadata { font-size: .8rem; color: var(--text-dim); margin-top: 1.25rem; overflow-wrap: anywhere; }
@@ -1724,7 +1734,16 @@ a.page-emblem { cursor: pointer; transition: transform .2s; }
 a.page-emblem:hover, a.page-emblem:focus-visible { transform: translateY(-50%) scale(1.04); }
 a.page-emblem:focus-visible { outline: 2px solid var(--accent); outline-offset: 6px; border-radius: 8px; }
 /* --video-ratio (width / height, from the front matter) narrows the pop-up for a tall video so it fits the screen height without bars at the sides. */
-.image-viewer.video-viewer.emblem-video { width: min(94vw, 760px, calc((94vh - 4.5rem) * var(--video-ratio, 1.7778) + 26px)); }
+.image-viewer.video-viewer.emblem-video, .image-viewer.video-viewer.popup-video { width: min(94vw, 760px, calc((94vh - 4.5rem) * var(--video-ratio, 1.7778) + 26px)); }
+/* A picture that plays a video in a pop-up (shortcodes/video-popup.html): the picture keeps its place in the text, with a round play button in its corner (off the picture's middle). */
+/* The button sits on a fixed picture, so its colours do not follow the theme. */
+.prose a.video-popup-link { --play-ground: #000000a6; --play-ink: #fff5de; --play-ring: #fff5dec0; --play-glow: #00000080; position: relative; display: block; width: fit-content; max-width: 100%; margin: 1.5rem auto; cursor: pointer; }
+.video-popup-link img { display: block; max-width: 100%; height: auto; }
+.video-popup-link::before, .video-popup-link::after { content: ""; position: absolute; }
+.video-popup-link::after { right: 1.1rem; bottom: 1.1rem; width: 3.75rem; height: 3.75rem; box-sizing: border-box; border-radius: 50%; border: 2px solid var(--play-ring); background: var(--play-ground); box-shadow: 0 .3rem 1.2rem var(--play-glow); transition: transform .2s; }
+.video-popup-link::before { right: calc(1.1rem + 1.35rem); bottom: calc(1.1rem + 1.05rem); z-index: 1; border-style: solid; border-width: .85rem 0 .85rem 1.35rem; border-color: transparent transparent transparent var(--play-ink); transition: transform .2s; }
+.video-popup-link:hover::after, .video-popup-link:focus-visible::after, .video-popup-link:hover::before, .video-popup-link:focus-visible::before { transform: scale(1.1); }
+.video-popup-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 6px; }
 @media (max-width: 720px) {
   .page-heading[data-emblem="cobra"] { padding-right: 0; }
   .page-emblem { position: static; width: 7rem; margin: 1rem 0 0; transform: none; }
@@ -2088,3 +2107,11 @@ a.book-cobra:focus-visible { outline: 2px solid var(--accent); outline-offset: 4
 .stats-me { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: .75rem 1.5rem; margin: 0 0 2rem; padding: 1rem 1.25rem; background: var(--bg-raised); border: 1px solid var(--line); }
 .stats-me dd { margin: 0; overflow-wrap: anywhere; }
 .stats-me div:last-child { grid-column: 1 / -1; }
+
+/* Centred quotation set apart from the article text (shortcode pullquote): a quoted idea by someone else, so it gets its own panel, display type and attribution. */
+.prose .pullquote { max-width: 32rem; margin: 3rem auto; padding: 1.75rem 2rem 1.5rem; text-align: center; border: 1px solid var(--accent-2); border-radius: .35rem; background: color-mix(in srgb, var(--accent-2) 7%, transparent); }
+.prose .pullquote::before { content: "\201C"; display: block; font-family: var(--display); font-size: 4rem; line-height: .7; color: var(--accent-2); }
+.prose .pullquote blockquote { margin: 0; padding: 0; border-left: 0; font-family: var(--display); font-style: italic; font-size: 1.25rem; line-height: 1.65; color: inherit; }
+.prose .pullquote blockquote p { margin: 0; }
+.prose .pullquote figcaption { margin-top: 1.1rem; padding-top: .8rem; border-top: 1px solid color-mix(in srgb, var(--accent-2) 45%, transparent); font-family: var(--display); font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; }
+.prose .pullquote figcaption a { color: inherit; }

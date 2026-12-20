@@ -1,10 +1,12 @@
 {{ define "main" }}
-<article class="longform reading-column library-book" data-pagefind-body data-pagefind-filter="Section:Library">
+{{ $sidenotes := in (string .Content) "footnote-ref" }}
+<article class="longform reading-column library-book{{ if $sidenotes }} has-sidenotes{{ end }}" data-pagefind-body data-pagefind-filter="Section:Library">
   <header class="page-heading"{{ with .Params.emblem }} data-emblem="{{ . }}"{{ end }}>
     <p class="eyebrow"><a href="{{ .CurrentSection.RelPermalink }}">{{ .CurrentSection.Title }}</a></p>
     <h1>{{ partial "page-title.html" . }}</h1>
     {{ with .Params.author }}<p class="article-author" data-pagefind-filter="Author">{{ . }}</p>{{ end }}
     {{ with .Params.edition }}<p class="book-edition">{{ . }}</p>{{ end }}
+    {{ if .Content }}{{ partial "listen.html" . }}{{ end }}
     {{ partial "page-emblem.html" . }}
   </header>
   {{/* The cover (or a title page), from assets/ (cover in the front matter), resized here; the Library list shows it
@@ -17,7 +19,7 @@
     {{ with $.Params.cover_credit }}<figcaption>{{ with $.Params.cover_credit_url }}<a href="{{ . }}" rel="noopener noreferrer">{{ end }}{{ . }}{{ if $.Params.cover_credit_url }}</a>{{ end }}</figcaption>{{ end }}
   </figure>
   {{ else }}{{ errorf "%s: cover %q is not in assets/" $.File.Path . }}{{ end }}{{ end }}
-  {{ with .Description }}<p class="book-summary">{{ . }}</p>{{ end }}
+  {{ with .Description }}<p class="book-summary">{{ partial "mention-links.html" (htmlEscape .) | safeHTML }}</p>{{ end }}
   <div class="book-actions" data-pagefind-ignore>
     {{/* Public-domain books: "Read the PDF" and "Download" for the copy (a pdf starting with "/" is a copy in
          static/library/; a full address is someone else's copy, opened in place, with no Download), and the source. */}}
@@ -48,7 +50,7 @@
     {{ if lt (add $index 1) (len $books) }}{{ with index $books (add $index 1) }}<a href="{{ .RelPermalink }}" rel="next"{{ if .Params.shimmer_links }} class="shimmer"{{ end }}>{{ .LinkTitle }} <span aria-hidden="true">→</span></a>{{ end }}{{ end }}
   {{ end }}{{ end }}
   </nav>
-  <div class="prose">{{ .Content }}</div>
+  <div class="prose">{{ partial "mention-links.html" (string .Content) | safeHTML }}</div>
   {{/* Photographs of the book or document ([[photos]] in the front matter: src under assets/, alt, credit), in the
        home page carousel's frames and script (static/js/carousel.js), each picture shown whole. */}}
   {{ with .Params.photos }}
@@ -89,4 +91,5 @@
   {{ partial "cc-license.html" . }}
   {{ partial "commentary-panel.html" . }}
 </article>
+{{ if $sidenotes }}<script src="{{ "js/sidenotes.js" | relURL }}" defer></script>{{ end }}
 {{ end }}

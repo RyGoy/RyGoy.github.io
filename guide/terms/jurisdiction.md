@@ -7,11 +7,11 @@ generated: true
 
 ## Definitions
 
-> Every jurisdiction is different and decides its own laws and definitions.
-> — [Scott Duncan, Volume 13, Mar 22, 2016](https://thetenderforlaw.com/vol_xiii/462493170453287_964533816915884/#entry-964563910246208)
+> "Juris," in the original Latin meaning, is "oath." "Diction" as everyone knows, means "spoken."
+> — [UNDERSTANDING JURISDICTION, Mar 15, 2013](https://thetenderforlaw.com/articles/various-authors/understanding-jurisdiction/)
 
-> No jurisdiction is bound by any particular dictionary or whatever.
-> — [Scott Duncan, Volume 13, Mar 22, 2016](https://thetenderforlaw.com/vol_xiii/462493170453287_964533816915884/#entry-964563910246208)
+> Jurisdiction (oath spoken) is a pretty simple matter. Either you are subject to jurisdiction, by having really sworn an oath, or you are not.
+> — [UNDERSTANDING JURISDICTION, Mar 15, 2013](https://thetenderforlaw.com/articles/various-authors/understanding-jurisdiction/)
 
 > The ADMIRAL'S jurisdiction is the COMMON RULES shared among ALL the Captains.
 > — [Scott Duncan, Volume 4, Nov 20, 2013](https://thetenderforlaw.com/vol_iv/462493170453287_589928301043106/#entry-589953007707302)

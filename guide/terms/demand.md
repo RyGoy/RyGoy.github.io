@@ -7,7 +7,12 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> If you had a maid, and she was putting something strange on the floor, you could theoretically exercise your AUTHORITY as her employer, and DEMAND she stop.
+> — [Obiter Dictum: MEADS V. MEADS FOR IDIOTS, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/obiter-dictum-meades-v-meads-for-idiots/)
+
+> Why do you think you are in a position to make "demands" if you are not in contract with them?
+> — [Scott Duncan, Volume 4, Aug 28, 2015](https://thetenderforlaw.com/vol_iv/462493170453287_573236309378972/#entry-873445082691425)
+
 ## In Scott Duncan's words
 
 He uses it in 78 posts, comments and articles. Where he says what it means, or uses it most plainly:

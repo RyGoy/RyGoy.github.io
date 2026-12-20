@@ -7,7 +7,15 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> When you give notice, the reading party HAS KNOWLEDGE OF whatever the notice says. It is considered a FACT IN LAW beyond that point (If it is written, it is law).
+> — [Scott Duncan, Volume 1, Feb 28, 2013](https://thetenderforlaw.com/vol_i/462493170453287_482690341766903/#entry-486033304765940)
+
+> Any RULING and/or ENDORSEMENT I make will make your victory an immovable FACT IN LAW.
+> — [Obiter Dictum: MEADS V. MEADS FOR IDIOTS, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/obiter-dictum-meades-v-meads-for-idiots/)
+
+> The BIRTH CERTIFICATE is now YOURS. The TRUSTed party liening it, has endorsed this. It is now a FACT IN LAW (No legal authority exists, outside of yourself, to challenge it) that you own your name.
+> — [Scott Duncan, Volume 7, Apr 22, 2015](https://thetenderforlaw.com/vol_vii/462493170453287_714163491952919/#entry-820380601331207)
+
 ## In Scott Duncan's words
 
 He uses it in 6 posts, comments and articles. Where he says what it means, or uses it most plainly:

@@ -7,7 +7,15 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> The task of answering a question is a UNDERTAKING.
+> — [Scott Duncan, Volume 6, Jun 1, 2014](https://thetenderforlaw.com/vol_vi/462493170453287_671296339572968/#entry-675208772515058)
+
+> They MUST complete the UNDERTAKING for the transaction to be honoured.
+> — [Scott Duncan, Volume 6, Jun 1, 2014](https://thetenderforlaw.com/vol_vi/462493170453287_671296339572968/#entry-675209112515024)
+
+> There are SEVERAL QUESTIONS, so there are SEVERAL UNDERTAKINGS to be completed before they can make demands.
+> — [Scott Duncan, Volume 6, Jun 1, 2014](https://thetenderforlaw.com/vol_vi/462493170453287_671296339572968/#entry-675209282515007)
+
 ## In Scott Duncan's words
 
 He uses it in 8 posts, comments and articles. Where he says what it means, or uses it most plainly:

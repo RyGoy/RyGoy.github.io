@@ -56,7 +56,7 @@ Uses: liability, surety
 >
 > That said, this is not a debate centre either.  You assume ALL LIABILITY when you ask to join thi…
 
-## 5. Chris Schulte: [Article: An Article About Accounting](https://thetenderforlaw.com/articles/chris-schulte/an-article-about-accounting/) · article · 4234 characters
+## 5. Chris Schulte: [Article: An Article About Accounting](https://thetenderforlaw.com/articles/chris-schulte/an-article-about-accounting/) · article · 4108 characters
 
 Uses: liabilities, liability
 
@@ -77,7 +77,17 @@ Uses: liability, surety
 
 > No, they wouldn't. Liability doesn't magically appear. It's why LTD. is written after corporate names. LIABILITY IS LIMITED. It doesn't become a magic "FULL SURETY" spell, just for you. Fuck off with that shit.
 
-## 7. Scott Duncan: [Volume 2, 18 April 2013](https://thetenderforlaw.com/vol_ii/462493170453287_498809460154991/#entry-504193602949910) · comment · 193 characters
+## 7. Chris Schulte: [Article: 'Robbing a bank'](https://thetenderforlaw.com/articles/chris-schulte/robbing-a-bank/) · article · 2913 characters
+
+Uses: liability, surety
+
+> …s....
+>
+> Way 1. You sell the asset(s)to the corporation. The corporation incurs a liability and has an asset. The net transaction is zero. This gets you money of exchange in the future (I'd presume you'd set up a payment plan if you trust this entity). This money of exchange is non taxable presuming that you have paid taxes on the money used to purchase the assets originally. This is a stupid way to do it, but legal.
+>
+> Way 2. You EXCHANGE the assets for 1 share of the corporation. This gets the assets deposited onto the balance sheet with an Equity to Assets entry. This creates book value of the corporation from nothing. (see: creating money out of thin air...or whatever the majority thinks the…
+
+## 8. Scott Duncan: [Volume 2, 18 April 2013](https://thetenderforlaw.com/vol_ii/462493170453287_498809460154991/#entry-504193602949910) · comment · 193 characters
 
 Uses: liability, surety
 
@@ -85,7 +95,7 @@ Uses: liability, surety
 
 > You don't Apply for a corporation, you REGISTER it. The GOVERNMENT is the one ENDORSING (and is therefore surety) the registration (Perfecting). Liability is not even a factor in this exchange.
 
-## 8. Scott Duncan: [Volume 13, 24 February 2016](https://thetenderforlaw.com/vol_xiii/462493170453287_948042318565034/#entry-949103248458941) · comment · 1229 characters
+## 9. Scott Duncan: [Volume 13, 24 February 2016](https://thetenderforlaw.com/vol_xiii/462493170453287_948042318565034/#entry-949103248458941) · comment · 1229 characters
 
 Uses: liability, surety
 
@@ -109,7 +119,7 @@ Uses: liability, surety
 >
 > You don't get to claim a magic parchm…
 
-## 9. Scott Duncan: [Volume 5, 1 January 2014](https://thetenderforlaw.com/vol_v/462493170453287_606995862669683/) · post · 18179 characters
+## 10. Scott Duncan: [Volume 5, 1 January 2014](https://thetenderforlaw.com/vol_v/462493170453287_606995862669683/) · post · 18179 characters
 
 Uses: liability, responsible party, surety
 
@@ -125,7 +135,7 @@ Uses: liability, responsible party, surety
 >
 > Many readers will know the familiar feeling of having contempt for your parents.  Allow me to give you a few more.  My father (John Wayne Duncan), was in his mid-twenties and living in Belleville, Ontario.  He had moved there from London, Ontario, to take a…
 
-## 10. Scott Duncan: [Volume 1, 19 February 2013](https://thetenderforlaw.com/vol_i/462493170453287_482690341766903/) · post · 10276 characters
+## 11. Scott Duncan: [Volume 1, 19 February 2013](https://thetenderforlaw.com/vol_i/462493170453287_482690341766903/) · post · 10276 characters
 
 Uses: transfer, transferred, transferring
 
@@ -137,7 +147,7 @@ Uses: transfer, transferred, transferring
 >
 > Now like every other LEGAL document, the first line on the LEGAL document MUST state what the document is…
 
-## 11. Scott Duncan: [Volume 1, 21 April 2013](https://thetenderforlaw.com/vol_i/462493170453287_497402933628977/#entry-505059862863284) · comment · 255 characters
+## 12. Scott Duncan: [Volume 1, 21 April 2013](https://thetenderforlaw.com/vol_i/462493170453287_497402933628977/#entry-505059862863284) · comment · 255 characters
 
 Uses: surety
 
@@ -151,7 +161,7 @@ Uses: surety
 >
 > I'll never quite grasp how attached all of you are to your NAME. It's not YOURS! It (and SURETY) were given to you.
 
-## 12. Scott Duncan: [Volume 8, 30 October 2014](https://thetenderforlaw.com/vol_viii/462493170453287_739866486049286/#entry-739889489380319) · comment · 358 characters
+## 13. Scott Duncan: [Volume 8, 30 October 2014](https://thetenderforlaw.com/vol_viii/462493170453287_739866486049286/#entry-739889489380319) · comment · 358 characters
 
 Uses: surety
 
@@ -165,7 +175,7 @@ Uses: surety
 >
 > Get it?
 
-## 13. Scott Duncan: [Volume 12, 17 October 2015](https://thetenderforlaw.com/vol_xii/462493170453287_893048607397739/#entry-893103917392208) · comment · 1277 characters
+## 14. Scott Duncan: [Volume 12, 17 October 2015](https://thetenderforlaw.com/vol_xii/462493170453287_893048607397739/#entry-893103917392208) · comment · 1277 characters
 
 Uses: surety
 
@@ -175,7 +185,7 @@ Uses: surety
 >
 > IF YOU GIVE ME AUTHORITY, I WILL FUCKING USE IT! <--Best you DON'T FORGET THAT!…
 
-## 14. Scott Duncan: [Volume 14, 20 June 2016](https://thetenderforlaw.com/vol_xiv/462493170453287_1016899818345950/#entry-1017438518292080) · comment · 196 characters
+## 15. Scott Duncan: [Volume 14, 20 June 2016](https://thetenderforlaw.com/vol_xiv/462493170453287_1016899818345950/#entry-1017438518292080) · comment · 196 characters
 
 Uses: surety
 
@@ -185,7 +195,7 @@ Uses: surety
 >
 > It's why they don't want to say that Pete Daoust has surety in his matter. They know that HE knows that with SURETY comes AUTHORITY.
 
-## 15. Scott Duncan: [Volume 12, 6 October 2015](https://thetenderforlaw.com/vol_xii/462493170453287_888758267826773/#entry-888769297825670) · comment · 267 characters
+## 16. Scott Duncan: [Volume 12, 6 October 2015](https://thetenderforlaw.com/vol_xii/462493170453287_888758267826773/#entry-888769297825670) · comment · 267 characters
 
 Uses: surety
 
@@ -201,7 +211,7 @@ Uses: surety
 >
 > ...and any effort beyond that is a waste.
 
-## 16. Scott Duncan: [Volume 1, 11 March 2013](https://thetenderforlaw.com/vol_i/462493170453287_490962517606352/) · post · 14090 characters
+## 17. Scott Duncan: [Volume 1, 11 March 2013](https://thetenderforlaw.com/vol_i/462493170453287_490962517606352/) · post · 14090 characters
 
 Uses: surety
 
@@ -213,17 +223,7 @@ Uses: surety
 >
 > If you have OTHER LEGALESE questions, post them in the comments. OFF TOPIC COMMENTS WILL BE DELETED. LEGALESE IS A COMPLEX SUBJECT, SO BE PREPARED FOR VANISHING POSTS, and/or BANNING if you do post something OFF TOPIC.…
 
-## 17. Chris Schulte: [Article: 'Robbing a bank'](https://thetenderforlaw.com/articles/chris-schulte/robbing-a-bank/) · article · 3077 characters
-
-Uses: liability, surety
-
-> …s....
->
-> Way 1. You sell the asset(s)to the corporation. The corporation incurs a liability and has an asset. The net transaction is zero. This gets you money of exchange in the future (I'd presume you'd set up a payment plan if you trust this entity). This money of exchange is non taxable presuming that you have paid taxes on the money used to purchase the assets originally. This is a stupid way to do it, but legal.
->
-> Way 2. You EXCHANGE the assets for 1 share of the corporation. This gets the assets deposited onto the balance sheet with an Equity to Assets entry. This creates book value of the corporation from nothing. (see: creating money out of thin air...or whatever the majority thinks the…
-
-## 18. Scott Duncan: [Article: Irish Rocco](https://thetenderforlaw.com/articles/scott-duncan/irish-rocco/) · article · 17153 characters
+## 18. Scott Duncan: [Article: Irish Rocco](https://thetenderforlaw.com/articles/scott-duncan/irish-rocco/) · article · 17063 characters
 
 Uses: liability, surety
 

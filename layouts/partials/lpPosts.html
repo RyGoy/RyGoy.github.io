@@ -16,16 +16,16 @@
   {{ with $profile }}{{ $links := partial "commentary-links.html" $ }}<span class="profile-mistake" data-pagefind-ignore><a href="{{ $links.ask | default $links.add | safeURL }}" target="_blank" rel="noopener noreferrer" aria-describedby="mistake-tip-{{ $.Params.id }}">Notify admin of mistake</a><span class="profile-mistake-tip" id="mistake-tip-{{ $.Params.id }}" role="tooltip">If you believe there has been a mistake, please <em>ask a question</em> and provide the link</span></span>{{ end }}
   {{ with .Params.created_time }}{{ $time := printf "<time datetime=%q>%s</time>" . ((time.AsTime .).Format (cond ($.Params.time_unknown | default false) "Jan 02, 2006" "Jan 02, 2006 3:04 PM")) }}{{ if eq page.RelPermalink $.RelPermalink }}<span class="entry-date">{{ $time | safeHTML }}</span>{{ else }}<a class="entry-date" href="{{ $.RelPermalink }}">{{ $time | safeHTML }}</a>{{ end }}{{ end }}
 </header>
-{{ with .Params.message }}<div class="post-message">{{ range split (replace . "\r\n" "\n") "\n\n" }}<p>{{ . }}</p>{{ end }}</div>{{ end }}{{ partial "archive-links.html" (dict "page" . "field" "message") }}
+{{ with .Params.message }}<div class="post-message">{{ range split (replace . "\r\n" "\n") "\n\n" }}<p>{{ partial "mention-links.html" (htmlEscape .) | safeHTML }}</p>{{ end }}</div>{{ end }}{{ partial "archive-links.html" (dict "page" . "field" "message") }}
 {{ partial "youtube-embeds.html" (printf "%s\n%s" (.Params.message | default "") (.Params.link | default "")) }}
 {{ partial "entry-photos.html" . }}
 {{- /* A post or comment that became an article links to it (partials/article-sources.html). */}}
 {{ with .Params.id }}{{ with index (partialCached "article-sources.html" "articles") . }}<p class="entry-article" data-pagefind-ignore>Also published as an article: <a href="{{ .RelPermalink }}">{{ .Title }}</a></p>{{ end }}{{ end }}
 {{ if or .Params.name .Params.caption .Params.description .Params.link }}
   <div class="source-card">
-    {{ with .Params.link }}<a class="source-link" href="{{ . }}">{{ $.Params.name | default . }}</a>{{ partial "archive-links.html" (dict "page" $ "field" "link") }}{{ else }}{{ with .Params.name }}<p class="source-title">{{ . }}</p>{{ end }}{{ end }}
-    {{ with .Params.caption }}<p class="source-caption">{{ . }}</p>{{ end }}
-    {{ with .Params.description }}<div class="post-message">{{ range split (replace . "\r\n" "\n") "\n\n" }}<p>{{ . }}</p>{{ end }}</div>{{ end }}
+    {{ with .Params.link }}<a class="source-link" href="{{ . }}">{{ $.Params.name | default . }}</a>{{ partial "archive-links.html" (dict "page" $ "field" "link") }}{{ else }}{{ with .Params.name }}<p class="source-title">{{ partial "mention-links.html" (htmlEscape .) | safeHTML }}</p>{{ end }}{{ end }}
+    {{ with .Params.caption }}<p class="source-caption">{{ partial "mention-links.html" (htmlEscape .) | safeHTML }}</p>{{ end }}
+    {{ with .Params.description }}<div class="post-message">{{ range split (replace . "\r\n" "\n") "\n\n" }}<p>{{ partial "mention-links.html" (htmlEscape .) | safeHTML }}</p>{{ end }}</div>{{ end }}
   </div>
 {{ end }}
-{{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
+{{ with .Content }}<div class="prose">{{ partial "mention-links.html" (string .) | safeHTML }}</div>{{ end }}

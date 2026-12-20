@@ -7,7 +7,15 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> Notice I call them axioms, and not laws (although since I’m writing them down here, for this article, technically they are).
+> — [What Is The Difference Between LEGAL And LAWFUL?, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/what-is-the-diffrence-between-legal-and-lawful/)
+
+> You don’t actually listen to the axioms you affectionately call “Scottisms”.
+> — [Irish Rocco, Apr 16, 2020](https://thetenderforlaw.com/articles/scott-duncan/irish-rocco/)
+
+> “Trust but verify” - this too is one of my famous axioms. Since Day 1, I have always stated this phrase. Trust what I say is true, but verify it, because only then can you truly understand.
+> — [Irish Rocco, Apr 16, 2020](https://thetenderforlaw.com/articles/scott-duncan/irish-rocco/)
+
 ## In Scott Duncan's words
 
 He uses it in 6 posts, comments and articles. Where he says what it means, or uses it most plainly:

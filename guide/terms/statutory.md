@@ -7,7 +7,9 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> That, of course is a STATUTORY definition, and NOT what COMMON LAW means as regards RIGHTS. COURTS ARE A STATUTORY BODY!
+> — [Scott Duncan, Volume 13, Feb 10, 2016](https://thetenderforlaw.com/vol_xiii/462493170453287_941988332503766/#entry-941998195836113)
+
 ## In Scott Duncan's words
 
 He uses it in 6 posts, comments and articles. Where he says what it means, or uses it most plainly:

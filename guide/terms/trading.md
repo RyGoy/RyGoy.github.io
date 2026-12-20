@@ -8,7 +8,9 @@ aliases: ["Trade"]
 
 ## Definitions
 
-No definition yet.
+> INDIA,INDIAN,INDIES are REGISTERED TRADE MARKS of the BRITISH EAST INDIA TRADING COMPANY.
+> — [Scott Duncan, Volume 9, Jan 25, 2015](https://thetenderforlaw.com/vol_ix/462493170453287_780917308610870/#entry-781135265255741)
+
 ## In Scott Duncan's words
 
 He uses it in 46 posts, comments and articles. Where he says what it means, or uses it most plainly:

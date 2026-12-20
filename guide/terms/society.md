@@ -7,7 +7,15 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> We are the product of an agrarian society. This allows us to SPECIALIZE and do cooperative tasks. No ONE human being can build a computer from scratch. It takes hundreds of specialty fields.
+> — [Scott Duncan, Volume 2, May 22, 2013](https://thetenderforlaw.com/vol_ii/462493170453287_514467128589224/#entry-515557581813512)
+
+> SOCIAL CONTRACT? For which society?
+> — [Scott Duncan, Volume 3, Aug 16, 2013](https://thetenderforlaw.com/vol_iii/462493170453287_549274031775200/#entry-549337431768860)
+
+> The ONLY reason you would be at the "Plumber's Society" is to determine if you owe a debt/undertaking, and/or if there has been a MISTAKE. Otherwise, what the fuck do they have to do with me? I just want to get that drain un-clogged for you.
+> — [Scott Duncan, Volume 4, Oct 7, 2013](https://thetenderforlaw.com/vol_iv/462493170453287_568596366509633/#entry-568902913145645)
+
 ## In Scott Duncan's words
 
 He uses it in 178 posts, comments and articles. Where he says what it means, or uses it most plainly:

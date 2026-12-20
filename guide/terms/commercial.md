@@ -7,7 +7,15 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> That's what makes your trip to the variety store for smokes, an act of COMMERCE. CONSUMERS are just a COMMERCIAL CLASSIFICATION.
+> — [Scott Duncan, Volume 6, Apr 22, 2014](https://thetenderforlaw.com/vol_vi/462493170453287_656985224337413/#entry-656986754337260)
+
+> His role is the COMMERCIAL title of JUSTICE. He can produce no proof he holds the trust of the people. Only an ELECTION can do that. That's why a JUDGE is HIGHER than a JUSTICE.
+> — [Scott Duncan, Volume 6, Jun 30, 2014](https://thetenderforlaw.com/vol_vi/462493170453287_685745608128041/#entry-688072597895342)
+
+> NOTHING UNDER THE CHARTER EVER RECEIVED ROYAL ASCENT REGARDING MONEY, BECAUSE IT'S A COMMERCIAL CHARTER!
+> — [Scott Duncan, Volume 1, Aug 9, 2014](https://thetenderforlaw.com/vol_i/462493170453287_482026878499916/#entry-704351822934086)
+
 ## In Scott Duncan's words
 
 He uses it in 62 posts, comments and articles. Where he says what it means, or uses it most plainly:

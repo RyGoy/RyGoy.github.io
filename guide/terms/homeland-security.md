@@ -7,7 +7,15 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> Let’s go back to the NSA. In this parallel model “HOMELAND SECURITY” will be playing the role of HER MAJESTY. The NSA plays the role of THE ORGANIZATION of AGENTS who EXECUTE POLICY from HER MAJESTY.
+> — [JOINDER FOR IDIOTS, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/joinder-for-idiots/)
+
+> The NSA is an ORGANIZATION that exists to EXECUTE real world tasks through AGENCY with the AUTHORITY of HOMELAND SECURITY(HER MAJESTY).
+> — [JOINDER FOR IDIOTS, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/joinder-for-idiots/)
+
+> They’re now an ORGANIZATION of RECEIVERS commonly known as HOMELAND SECURITY. HOMELAND WHAT?? Security, huh? Wonder what you’ll get if you look up the LEGAL definition of “security”?
+> — [Obiter Dictum: MEADS V. MEADS FOR IDIOTS, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/obiter-dictum-meades-v-meads-for-idiots/)
+
 ## In Scott Duncan's words
 
 He uses it in 14 posts, comments and articles. Where he says what it means, or uses it most plainly:

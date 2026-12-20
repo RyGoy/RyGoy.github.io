@@ -7,7 +7,15 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> The only way to effectively survive as Prorogued Nobility is as a PRIVATEER (That’s like a pirate, only you get paid). This may come as a surprise to you, but there are more privateers and pirates operating today, than there ever has been in all of history combined. … That is my status – prorogued noble…and pirate.
+> — [THE TENDER FOR LAW: The Looming Threat Of FreeDumb, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/the-looming-threat-of-freedumb/)
+
+> This is how every PRIVATEER NAVY is run. This is how every PIRATE NAVY is run, for that matter. It allows us, collectively, to do AMAZING things.
+> — [Obiter Dictum: MEADS V. MEADS FOR IDIOTS, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/obiter-dictum-meades-v-meads-for-idiots/)
+
+> I'm one of the "Nice" ones, and I'M LITERALLY A FUCKING PIRATE! I command a FLEET of pirates! REALLY! HERE IN REALITY!
+> — [Scott Duncan, Volume 12, Oct 15, 2015](https://thetenderforlaw.com/vol_xii/462493170453287_892386247463975/#entry-892422990793634)
+
 ## In Scott Duncan's words
 
 He uses it in 10 posts, comments and articles. Where he says what it means, or uses it most plainly:

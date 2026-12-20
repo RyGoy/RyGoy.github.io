@@ -7,7 +7,15 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> 3: Since YOU (Or rather your PERSON) are the only VALUE in this corporation, you should be SECURED. THIS TRUST TRUMPS ALL GOVERNMENT CLAIMS.
+> — [Scott Duncan, Volume 1, Mar 9, 2013](https://thetenderforlaw.com/vol_i/462493170453287_485784274790843/#entry-490499764319294)
+
+> I own the vessels. I own their value. I GIVE that value in exchange for their RIGHTS, which are SECURED.
+> — [LIEN YOUR NAME, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/lien-your-name/)
+
+> If you SECURE the costs, your NEXT goal is to DESTROY (do not take) the secured funds.
+> — [Scott Duncan, Volume 13, Mar 25, 2016](https://thetenderforlaw.com/vol_xiii/462493170453287_965108350191764/#entry-966610396708226)
+
 ## In Scott Duncan's words
 
 He uses it in 20 posts, comments and articles. Where he says what it means, or uses it most plainly:

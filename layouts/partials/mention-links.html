@@ -1,0 +1,31 @@
+{{- /* Links each mention of a member named in data/facebook_profiles.json to their Facebook profile (.mention-link),
+       in a piece of HTML: a post's or comment's text (escaped first) or a page's content. Only text is touched, never
+       inside a tag or an existing link. A name counts only whole, in any case, with a comma or any spacing between its
+       words (partials/mention-names.html; each mention found in lower case is linked in every case it is written in).
+       Returns the HTML as a string. */ -}}
+{{- $html := . -}}
+{{- $names := partialCached "mention-names.html" "mention-names" -}}
+{{- if findRE $names.gate (replaceRE `’|&#39;|&#x27;` "'" (replaceRE `,?\s+` " " (lower $html))) 1 -}}
+{{- $out := slice -}}{{- $inLink := false -}}
+{{- range $i, $piece := split $html "<" -}}
+  {{- $text := $piece -}}
+  {{- if $i -}}
+    {{- $parts := split $piece ">" -}}
+    {{- $tag := index $parts 0 -}}
+    {{- $text = delimit (after 1 $parts) ">" -}}
+    {{- if findRE `^(?i)a(\s|/?$)` $tag 1 -}}{{- $inLink = true -}}{{- else if findRE `^(?i)/a\s*$` $tag 1 -}}{{- $inLink = false -}}{{- end -}}
+    {{- $out = $out | append (printf "<%s>" $tag) -}}
+  {{- end -}}
+  {{- if not $inLink -}}
+    {{- range $mention := uniq (findRE $names.re (lower $text)) -}}
+      {{- with index $names.urls (partial "mention-key.html" $mention) -}}
+        {{- $link := printf `<a class="mention-link" href="%s" rel="nofollow noopener noreferrer">${0}</a>` . -}}
+        {{- $text = replaceRE (printf `(?i)\b%s\b` (replaceRE `([\\.+*?()|\[\]{}^$])` `\${1}` $mention)) $link $text -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $out = $out | append $text -}}
+{{- end -}}
+{{- $html = delimit $out "" -}}
+{{- end -}}
+{{- return $html -}}

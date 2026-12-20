@@ -1,7 +1,7 @@
 {{- /* One numbered definition in the TTFL Dictionary (_default/dictionary.html). Context: dict "d" (definition), "kinds" (labels). */ -}}
 {{- $d := .d -}}
 <li class="dictionary-definition dictionary-definition-{{ $d.kind }}">
-  <blockquote>{{ $d.text }}</blockquote>
+  <blockquote>{{ partial "mention-links.html" (htmlEscape $d.text) | safeHTML }}</blockquote>
   <p class="dictionary-source" data-pagefind-ignore>
     <span class="dictionary-kind dictionary-kind-{{ $d.kind }}">{{ index .kinds $d.kind | default $d.kind }}</span>
     {{ with $d.by }}<span class="dictionary-by">{{ . }}</span>{{ end }}

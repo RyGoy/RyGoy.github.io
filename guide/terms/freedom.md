@@ -7,7 +7,12 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> This is a very important question as all of you are seeking FREEDOM or LIBERTY. Notice I said “or”. You can’t have both.
+> — [Obiter Dictum: MEADS V. MEADS FOR IDIOTS, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/obiter-dictum-meades-v-meads-for-idiots/)
+
+> When you understand the source of these religions, you understand why the world’s DUMBEST FREEDOM (Freedom of Religion) is so staunchly defended everywhere ADMIRALTY MARITIME LAW touches.
+> — [My Belief Is My Conviction, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/my-belief-is-my-conviction/)
+
 ## In Scott Duncan's words
 
 He uses it in 38 posts, comments and articles. Where he says what it means, or uses it most plainly:

@@ -7,7 +7,15 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> Those of you that have cause to read my writings already know the Charter’s dirty little secret, you simply have to know how to read legal documents. This means you must know the Maxims of Law, and there are a lot of them. Whenever you see the word, INCLUDE and/or INCLUDES you must remember the Maxim of Law that states, “The inclusion of one thing is the exclusion of everything else”.
+> — [THE TENDER FOR LAW: The Looming Threat Of FreeDumb, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/the-looming-threat-of-freedumb/)
+
+> In the end a conclusion is that LAW is anything that’s written down and upheld by the adherents of that writing. It is the first MAXIM of LAW;”If it is written, it is Law.” It simply boils down to how many people are willing to enforce it.
+> — [What Is The Difference Between LEGAL And LAWFUL?, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/what-is-the-diffrence-between-legal-and-lawful/)
+
+> No, it is a maxim. It goes with IF IT IS WRITTEN, IT IS LAW
+> — [Scott Duncan, Volume 7, Jul 12, 2014](https://thetenderforlaw.com/vol_vii/462493170453287_690168484352420/#entry-693023050733630)
+
 ## In Scott Duncan's words
 
 He uses it in 5 posts, comments and articles. Where he says what it means, or uses it most plainly:

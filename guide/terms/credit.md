@@ -9,7 +9,12 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> CREDIT. When you SIGN a FINANCIAL INSTRUMENT (ANY financial instrument) you are OFFERING CREDIT.
+> — [Scott Duncan, Volume 3, Jul 3, 2013](https://thetenderforlaw.com/vol_iii/462493170453287_532494196786517/#entry-532496130119657)
+
+> If you write ME a cheque, you are TENDERING CREDIT. If I sign the back, the CREDIT is ENDORSED by ME.
+> — [Scott Duncan, Volume 3, Jul 3, 2013](https://thetenderforlaw.com/vol_iii/462493170453287_532494196786517/#entry-532564423446161)
+
 ## In Scott Duncan's words
 
 He uses it in 77 posts, comments and articles. Where he says what it means, or uses it most plainly:

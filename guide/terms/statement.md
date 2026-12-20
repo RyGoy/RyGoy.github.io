@@ -7,7 +7,12 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> It's a STATEMENT. It is LEGALLY TRUE INFORMATION, unless challenged by a HIGHER authority. The STATEMENT lists the parents a INFORMANTS. … The STATEMENT is simply INFORMATION that it is LEGALLY TRUE that a LIVE BIRTH occurred. NOTHING ELSE. The signatures are those of INFORMANTS, not PARENTS.
+> — [Scott Duncan, Volume 12, Oct 23, 2015](https://thetenderforlaw.com/vol_xii/462493170453287_895151150520818/#entry-895152033854063)
+
+> If there is no signature, it is NOT a BILL, nor is it an INVOICE. It is a STATEMENT of the ACCOUNT (Notice). You CONSENTED to be SURETY for that ACCOUNT when you APPLIED (Begged and signed) for hydro. Legally all they must do is give NOTICE by way of STATEMENT
+> — [Scott Duncan, Volume 13, Feb 4, 2016](https://thetenderforlaw.com/vol_xiii/462493170453287_938965852806014/#entry-938974076138525)
+
 ## In Scott Duncan's words
 
 He uses it in 55 posts, comments and articles. Where he says what it means, or uses it most plainly:

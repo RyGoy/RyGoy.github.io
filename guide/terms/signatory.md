@@ -7,7 +7,9 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> I don't derive my "authority" from magic parchments and titles. I have the authority I do, because my captains TRUST me. The rules GOVERNING my authority, are the written testament to that TRUST, and when it is signed, that signatory has SURETY for that trust.
+> — [Scott Duncan, Volume 11, Jul 7, 2015](https://thetenderforlaw.com/vol_xi/462493170453287_851550111547589/#entry-851757871526813)
+
 ## In Scott Duncan's words
 
 He uses it in 3 posts, comments and articles. Where he says what it means, or uses it most plainly:

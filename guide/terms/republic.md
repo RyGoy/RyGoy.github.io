@@ -7,7 +7,15 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> You are a legal sovereign there. Nobility is unlawful there (read the constitution), because you are supposed to be a REPUBLIC not a DEMOCRACY. They aren't the same thing. Now none of you even know what the words MEAN, muchless comprehend what you have lost.
+> — [Scott Duncan, Volume 2, Jun 1, 2013](https://thetenderforlaw.com/vol_ii/462493170453287_519591148076822/#entry-519672178068719)
+
+> Within a generation, the United States went from “Republic” to “Nation of Trustees” – and nobody noticed.
+> — [AGENCY (ARTIFICIAL PERSONS) FOR IDIOTS, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/agency-for-idiots/)
+
+> The UNITED STATES constitution is the constitution of a REPUBLIC. It derives its AUTHORITY from the very people who granted the TRUST. The only way to usurp the AUTHORITY of such a republic is to systematically dumb-down the population, while acquiring a TRUSTEE’S ROLE.
+> — [THE TENDER FOR LAW: The Looming Threat Of FreeDumb – ADDENDUM, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/the-looming-threat-of-freedumb-addendum/)
+
 ## In Scott Duncan's words
 
 He uses it in 7 posts, comments and articles. Where he says what it means, or uses it most plainly:

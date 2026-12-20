@@ -1,0 +1,32 @@
+# The Star Wars fan fiction design, laid over the site's own (themes/starwars/README.md). The Gitea deploy uses it; build
+# it with  hugo --minify --config config.toml,themes/starwars/overlay.toml
+# Each file in this design's layouts/ replaces the site's file at the same path; every other file is the site's own.
+[[module.mounts]]
+source = "themes/starwars/layouts"
+target = "layouts"
+[[module.mounts]]
+source = "layouts"
+target = "layouts"
+# Static files: here the later mount wins, so a file in the design's static/ replaces the site's file at the same path
+# (images/seal.svg, the home page poster); its other files (stylesheet, fonts, pictures) are added beside the site's.
+[[module.mounts]]
+source = "static"
+target = "static"
+[[module.mounts]]
+source = "themes/starwars/static"
+target = "static"
+
+# Link previews when a page is shared (layouts/partials/head.html): the home page shows its main picture (Hunter's, the
+# theme a first visit opens in) and every other page, having none, the footer's. 1200 by 630 cards cut from the same
+# pictures as images/starwars/hero-balance.jpg and foot-balance.jpg. They replace the site's Grand Fluff Auto card in
+# this design only (the articles' structured data takes link_preview too).
+[params.link_preview]
+image = "images/starwars/share-foot-balance.jpg"
+image_width = 1200
+image_height = 630
+image_alt = "Boba Fett in his green helmet and armour, blaster in hand, on a burnt battlefield under a smoky sky"
+[params.link_preview_home]
+image = "images/starwars/share-hero-balance.jpg"
+image_width = 1200
+image_height = 630
+image_alt = "Boba Fett's helmet and armour before a white hexagon framing desert figures, under a starry dusk sky"

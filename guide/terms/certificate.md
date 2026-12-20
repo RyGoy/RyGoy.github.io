@@ -7,7 +7,18 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> If I can be TRUSTED, it doesn’t matter if I sign my own certificates.
+> — [LIEN YOUR NAME, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/lien-your-name/)
+
+> Using your NAME as SURETY (remember you’re a certificate in receivership), YOU are the one that starts the financial ball rolling in a court process.
+> — [LIEN YOUR NAME, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/lien-your-name/)
+
+> NAME+CERTIFICATE OF AN ORGANIZATION BEING ORGANIZED=ORGANIZATION.
+> — [Scott Duncan, Volume 8, Nov 3, 2014](https://thetenderforlaw.com/vol_viii/462493170453287_740369072665694/#entry-742432989125969)
+
+> Take a CERTIFICATION away, and the "value" goes too.
+> — [Scott Duncan, Volume 13, Mar 16, 2016](https://thetenderforlaw.com/vol_xiii/462493170453287_955830721119527/#entry-960361600666439)
+
 ## In Scott Duncan's words
 
 He uses it in 88 posts, comments and articles. Where he says what it means, or uses it most plainly:

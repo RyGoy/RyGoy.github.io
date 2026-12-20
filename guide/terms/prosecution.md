@@ -8,7 +8,12 @@ aliases: ["Prosecuted"]
 
 ## Definitions
 
-No definition yet.
+> In the United States (Depending on the state, as well, so check your region) Judges are elected, and so are the Public Prosecutors who ATTORN for their electoral DISTRICT (District ATTORNEY). That is the equivalent of "the crown" in the United States.
+> — [Scott Duncan, Volume 3, Jul 19, 2013](https://thetenderforlaw.com/vol_iii/462493170453287_538791249490145/#entry-538901596145777)
+
+> All the prosecutors can do is attempt to get out of it. Even then, they are still going to lose at least 1/3rd of the funds that went in.
+> — [Scott Duncan, Volume 13, Mar 25, 2016](https://thetenderforlaw.com/vol_xiii/462493170453287_965108350191764/#entry-966615463374386)
+
 ## In Scott Duncan's words
 
 He uses it in 3 posts, comments and articles. Where he says what it means, or uses it most plainly:

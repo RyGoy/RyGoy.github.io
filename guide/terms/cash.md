@@ -7,7 +7,12 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> Can they "shut you off" of using CASH? No? Why not? BITCOIN=CASH Think of it LIKE CA$H! You don't "invest" in a 20 dollar bill.
+> — [Scott Duncan, Volume 5, Jan 30, 2014](https://thetenderforlaw.com/vol_v/462493170453287_618606498175286/#entry-618626068173329)
+
+> With CASH, you are the BENEFICIARY ONLY. The TENDER FOR LAW is to PROTECT THE BENEFICIARY.
+> — [Scott Duncan, Volume 6, May 30, 2014](https://thetenderforlaw.com/vol_vi/462493170453287_671296339572968/#entry-674318019270800)
+
 ## In Scott Duncan's words
 
 He uses it in 69 posts, comments and articles. Where he says what it means, or uses it most plainly:

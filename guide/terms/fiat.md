@@ -7,7 +7,18 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> Fiat currency (Government Currency) is always, by its very nature, Public.
+> — [Scott Duncan, Volume 3, Jul 1, 2013](https://thetenderforlaw.com/vol_iii/462493170453287_531869876848949/#entry-531937243508879)
+
+> There is a TENDER for LAW (Legal Jurisdiction) attached to the money. You can trade beads, coupons, notes, stc. None of that has a TENDER FOR LAW attached to its use. Fiat currency and the accounting behind it DOES.
+> — [Scott Duncan, Volume 8, Oct 21, 2014](https://thetenderforlaw.com/vol_viii/462493170453287_736283879740880/#entry-736287529740515)
+
+> The Tender For Law, which Fiat Currency provides, is in fact, FRAUD.
+> — [Scott Duncan, Volume 8, Oct 21, 2014](https://thetenderforlaw.com/vol_viii/462493170453287_736283879740880/#entry-736289359740332)
+
+> ALL FIAT DEBT IS GOVERNMENT (PUBLIC) DEBT. ALL OF IT! MONEY IS DEBT IN TRANSIT.
+> — [Scott Duncan, Volume 9, Feb 4, 2015](https://thetenderforlaw.com/vol_ix/462493170453287_784958408206760/#entry-785438638158737)
+
 ## In Scott Duncan's words
 
 He uses it in 49 posts, comments and articles. Where he says what it means, or uses it most plainly:

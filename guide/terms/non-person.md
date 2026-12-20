@@ -7,7 +7,15 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> THE COURT IS NOT A PERSON.
+> — [Scott Duncan, Volume 1, Feb 15, 2013](https://thetenderforlaw.com/vol_i/462493170453287_481209285248342/#entry-481247548577849)
+
+> A HOCKEY RINK IS NOT A PERSON
+> — [Scott Duncan, Volume 1, Feb 15, 2013](https://thetenderforlaw.com/vol_i/462493170453287_481209285248342/#entry-481247595244511)
+
+> The bathroom stall with "Derek Moran is a poopie-head" written on it, is NOT A PERSON
+> — [Scott Duncan, Volume 1, Feb 15, 2013](https://thetenderforlaw.com/vol_i/462493170453287_481209285248342/#entry-481248351911102)
+
 ## In Scott Duncan's words
 
 He uses it in 1 posts, comments and articles. Where he says what it means, or uses it most plainly:

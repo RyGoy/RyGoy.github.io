@@ -1,0 +1,7 @@
+{{- /* A centred quotation with an attribution: {{< pullquote cite="Name, source" >}}The quoted words.{{< /pullquote >}}. The cite parameter takes Markdown. */ -}}
+<figure class="pullquote">
+  <blockquote>{{ .Inner | .Page.RenderString (dict "display" "block") }}</blockquote>
+  {{- with .Get "cite" }}
+  <figcaption>{{ . | $.Page.RenderString }}</figcaption>
+  {{- end }}
+</figure>

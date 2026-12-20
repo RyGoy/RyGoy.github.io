@@ -7,7 +7,12 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> Dean Clifford is a REVENUE SOURCE now, so he's HELPING the system.
+> — [Scott Duncan, Volume 5, Mar 6, 2014](https://thetenderforlaw.com/vol_v/462493170453287_632986980070571/#entry-633814543321148)
+
+> Every lawyer that was called to the bar, is paid not to tell you. Every chartered accountant that sets PUBLIC POLICY, is paid not to tell you. Every revenue collecting AGENCY of the GOVERNMENT, is paid not to tell you.
+> — [A Few Words on Gratitude, Mar 7, 2016](https://thetenderforlaw.com/articles/scott-duncan/a-few-words-on-gratitude/)
+
 ## In Scott Duncan's words
 
 He uses it in 24 posts, comments and articles. Where he says what it means, or uses it most plainly:

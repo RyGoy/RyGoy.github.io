@@ -7,7 +7,12 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> Since all ACTS and STATUTES fall to PUBLIC SERVANTS who are ACTING on behalf of “HER MAJESTY”, this makes all PUBLIC SERVANTS who are ACTING on behalf of “HER MAJESTY” effectively “HER MAJESTY”.
+> — [LEGALESE FOR IDIOTS, Jan 1, 2013](https://thetenderforlaw.com/articles/scott-duncan/legalese-for-idiots/)
+
+> “HER MAJESTY” and the organization defined as “IN RIGHT OF ONTARIO” create a “PERSON” which YOU are presumed to be a PUBLIC SERVANT of. This effectively means all CRIMINAL PROCEEDINGS are simply administrative processes for that “ORGANIZATION”. The NOTICE OF MISTAKE effectively removes that presumption.
+> — [LEGALESE FOR IDIOTS, Jan 1, 2013](https://thetenderforlaw.com/articles/scott-duncan/legalese-for-idiots/)
+
 ## In Scott Duncan's words
 
 He uses it in 3 posts, comments and articles. Where he says what it means, or uses it most plainly:

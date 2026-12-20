@@ -7,7 +7,15 @@ generated: true
 
 ## Definitions
 
-No definition yet.
+> You have no idea how Parliament works. Nobody has EVER elected a prime minister. EVER. Not even once.
+> — [Scott Duncan, Volume 3, Jul 4, 2013](https://thetenderforlaw.com/vol_iii/462493170453287_532713030097967/#entry-532858423416761)
+
+> CHURCH AND STATE SEPARATED. Ever notice they never install the USA style of government when they "liberate" an nation? They ALWAYS install a PARLIAMENT. Why is that?
+> — [Scott Duncan, Volume 4, Oct 3, 2013](https://thetenderforlaw.com/vol_iv/462493170453287_566965596672710/#entry-567282586641011)
+
+> A BILL in PARLIAMENT is supposedly ordered by the CITIZENS, or “DEEMED ORDERED” by the CITIZENS. This is why the phrase, “POST NO BILLS”, is often found on temporary structures with flat surfaces.
+> — [PROPER NOTICE FOR IDIOTS, May 5, 2014](https://thetenderforlaw.com/articles/scott-duncan/proper-notice-for-idiots/)
+
 ## In Scott Duncan's words
 
 He uses it in 23 posts, comments and articles. Where he says what it means, or uses it most plainly:

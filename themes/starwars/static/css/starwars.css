@@ -1,0 +1,384 @@
+/* The Star Wars fan fiction design, "Alternate Ending" (themes/starwars/README.md): Vader was misunderstood, could
+   bring balance to the Force, and has every stormtrooper behind him, ready to take back the Empire. Loaded after
+   archive.css, so it only states what it changes.
+
+   The sidebar's theme switch keeps its three settings, renamed (partials/navbar.html here):
+     Hunter (the site's default, data-theme unset): Boba Fett's helmet green, with desert sand, mustard and maroon.
+     Trooper (data-theme="light"): the stormtrooper's white armour, black and a red stripe.
+     Force (data-theme="dark"): black and red.
+   Pictures: images/starwars/ (header, sidebar, the home page's top for each theme, starfield); images/seal.svg (the
+   Imperial crest) replaces the site's file at the same path; the tab icon stays the site's Canadian shield. */
+
+@font-face {
+  font-family: "Orbitron";
+  src: url("../fonts/Orbitron.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+}
+:root {
+  --display: "Orbitron", "Eurostile", "Segoe UI", system-ui, sans-serif;
+  --body: system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  /* The header's and the sidebar's pictures, set for each theme below. */
+  --band: none;
+  --side: none;
+}
+
+/* Colour roles (archive.css, top) for each theme; every other colour is mixed from them (the mixes below). */
+:root:not([data-theme]) {
+  color-scheme: dark;
+  --band: url("../images/starwars/band-balance.jpg");
+  --side: url("../images/starwars/side-balance.jpg");
+  /* Boba Fett's armour: the olive green of his helmet and chest plate for the page, desert sand for the words, the
+     mustard of his gauntlets and markings for the accent, the rust and oxblood maroon of his plates and the helmet's
+     dome stripe, the blue-grey of his flight suit. */
+  --bg: #333d22;
+  --bg-raised: #3c482a;
+  --text: #ece3c6;
+  --text-dim: #c2b791;
+  --text-bright: #fffaea;
+  --line: #56623a;
+  --accent: #d9b65c;
+  --accent-deep: #8f7a3e;
+  --accent-bright: #e07a4f;
+  --accent-pale: #f3e2b0;
+  --accent-2: #b5402e;
+  --info: #9bb4bd;
+  --shadow: #0b0e06;
+  --stone: url("../images/starwars/stars.svg") 0 0 / 480px 480px;
+  --seal-colour: #d9b65c;
+}
+:root[data-theme="light"] {
+  color-scheme: light;
+  --band: url("../images/starwars/band-trooper.jpg");
+  --side: url("../images/starwars/side-trooper.jpg");
+  --bg: #f2f2f0;
+  --bg-raised: #fbfbfa;
+  --text: #141414;
+  --text-dim: #4b4b4b;
+  --text-bright: #000000;
+  --line: #cdcdc8;
+  --accent: #1c1c1c;
+  --accent-deep: #77777a;
+  --accent-bright: #c4101d;
+  --accent-pale: #000000;
+  --accent-2: #c4101d;
+  --info: #1f5fbf;
+  --shadow: #5a5a5a;
+  --stone: url("../images/starwars/specks.svg") 0 0 / 480px 480px;
+  --tartan: none;
+  --seal-colour: #141414;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --band: url("../images/starwars/band-sith.jpg");
+  --side: url("../images/starwars/side-force.jpg");
+  --bg: #050404;
+  --bg-raised: #0e0909;
+  --text: #efe6e6;
+  --text-dim: #b6a4a4;
+  --text-bright: #ffffff;
+  --line: #3b1b1e;
+  --accent: #e3283a;
+  --accent-deep: #8c1220;
+  --accent-bright: #ff5c66;
+  --accent-pale: #ffd3d6;
+  --accent-2: #8a5cff;
+  --info: #5aa2ff;
+  --shadow: #000000;
+  --stone: url("../images/starwars/stars.svg") 0 0 / 480px 480px;
+  --seal-colour: #e3283a;
+  --rose-colour: #e3283a;
+  --emblem-colour: var(--accent);
+  --emblem-mark: var(--accent-deep);
+  --emblem-strength: 1;
+}
+:root:not([data-theme]), :root[data-theme="dark"] { --tartan: none; }
+/* Hunter: a haze of the desert sun's orange in place of the second accent's glow (the page, below). */
+:root:not([data-theme]) { --glow-2: #d9822b; }
+/* The masthead's and footer's frieze: a ruler of fine ticks in place of the gothic arcade. */
+:root { --arcade: linear-gradient(90deg, color-mix(in srgb, var(--accent) 45%, transparent) 1px, transparent 1px); }
+
+/* mixes: start (sync_mixes.py) */
+:root:not([data-theme]), :root[data-theme="light"], :root[data-theme="dark"] {
+  --accent-2-59-bg-raised: color-mix(in srgb, var(--accent-2) 59%, var(--bg-raised));
+  --accent-54-accent-pale: color-mix(in oklab, var(--accent) 54%, var(--accent-pale));
+  --accent-55-accent-deep: color-mix(in srgb, var(--accent) 55%, var(--accent-deep));
+  --accent-64-accent-deep: color-mix(in srgb, var(--accent) 64%, var(--accent-deep));
+  --accent-67-accent-pale: color-mix(in srgb, var(--accent) 67%, var(--accent-pale));
+  --accent-80-accent-2: color-mix(in srgb, var(--accent) 80%, var(--accent-2));
+  --accent-96-accent-2: color-mix(in srgb, var(--accent) 96%, var(--accent-2));
+  --accent-a03: color-mix(in srgb, var(--accent) 3%, transparent);
+  --accent-a04: color-mix(in srgb, var(--accent) 4%, transparent);
+  --accent-a05: color-mix(in srgb, var(--accent) 5%, transparent);
+  --accent-a06: color-mix(in srgb, var(--accent) 6%, transparent);
+  --accent-a08: color-mix(in srgb, var(--accent) 8%, transparent);
+  --accent-a10: color-mix(in srgb, var(--accent) 10%, transparent);
+  --accent-a11: color-mix(in srgb, var(--accent) 11%, transparent);
+  --accent-a12: color-mix(in srgb, var(--accent) 12%, transparent);
+  --accent-a15: color-mix(in srgb, var(--accent) 15%, transparent);
+  --accent-a20: color-mix(in srgb, var(--accent) 20%, transparent);
+  --accent-a22: color-mix(in srgb, var(--accent) 22%, transparent);
+  --accent-a25: color-mix(in srgb, var(--accent) 25%, transparent);
+  --accent-a31: color-mix(in srgb, var(--accent) 31%, transparent);
+  --accent-a33: color-mix(in srgb, var(--accent) 33%, transparent);
+  --accent-a40: color-mix(in srgb, var(--accent) 40%, transparent);
+  --accent-a54: color-mix(in srgb, var(--accent) 54%, transparent);
+  --accent-a70: color-mix(in srgb, var(--accent) 70%, transparent);
+  --accent-bright-54-white: color-mix(in srgb, var(--accent-bright) 54%, white);
+  --accent-bright-74-text: color-mix(in srgb, var(--accent-bright) 74%, var(--text));
+  --accent-bright-81-text: color-mix(in srgb, var(--accent-bright) 81%, var(--text));
+  --accent-bright-81-text-dim: color-mix(in srgb, var(--accent-bright) 81%, var(--text-dim));
+  --accent-bright-84-line: color-mix(in srgb, var(--accent-bright) 84%, var(--line));
+  --accent-bright-84-line-b: color-mix(in srgb, var(--accent-bright) 84%, var(--line));
+  --accent-bright-93-text-bright: color-mix(in oklab, var(--accent-bright) 93%, var(--text-bright));
+  --accent-bright-a33: color-mix(in srgb, var(--accent-bright) 33%, transparent);
+  --accent-deep-56-line: color-mix(in srgb, var(--accent-deep) 56%, var(--line));
+  --accent-deep-57-line: color-mix(in srgb, var(--accent-deep) 57%, var(--line));
+  --accent-deep-61-accent: color-mix(in srgb, var(--accent-deep) 61%, var(--accent));
+  --accent-deep-61-accent-bright: color-mix(in oklab, var(--accent-deep) 61%, var(--accent-bright));
+  --accent-deep-61-accent-bright-b: color-mix(in oklab, var(--accent-deep) 61%, var(--accent-bright));
+  --accent-deep-62-shadow: color-mix(in srgb, var(--accent-deep) 62%, var(--shadow));
+  --accent-deep-62-text-dim: color-mix(in srgb, var(--accent-deep) 62%, var(--text-dim));
+  --accent-deep-70-accent: color-mix(in srgb, var(--accent-deep) 70%, var(--accent));
+  --accent-deep-a30: color-mix(in srgb, var(--accent-deep) 30%, transparent);
+  --accent-deep-a35: color-mix(in srgb, var(--accent-deep) 35%, transparent);
+  --accent-deep-a40: color-mix(in srgb, var(--accent-deep) 40%, transparent);
+  --accent-deep-a60: color-mix(in srgb, var(--accent-deep) 60%, transparent);
+  --accent-pale-53-accent: color-mix(in srgb, var(--accent-pale) 53%, var(--accent));
+  --accent-pale-55-accent: color-mix(in srgb, var(--accent-pale) 55%, var(--accent));
+  --accent-pale-59-accent-bright: color-mix(in oklab, var(--accent-pale) 59%, var(--accent-bright));
+  --accent-pale-63-accent: color-mix(in srgb, var(--accent-pale) 63%, var(--accent));
+  --accent-pale-75-accent: color-mix(in srgb, var(--accent-pale) 75%, var(--accent));
+  --accent-pale-76-accent-bright: color-mix(in srgb, var(--accent-pale) 76%, var(--accent-bright));
+  --accent-pale-82-bg: color-mix(in oklab, var(--accent-pale) 82%, var(--bg));
+  --accent-pale-87-line: color-mix(in oklab, var(--accent-pale) 87%, var(--line));
+  --accent-pale-87-text-dim: color-mix(in srgb, var(--accent-pale) 87%, var(--text-dim));
+  --accent-pale-88-text-dim: color-mix(in oklab, var(--accent-pale) 88%, var(--text-dim));
+  --accent-pale-96-accent-bright: color-mix(in srgb, var(--accent-pale) 96%, var(--accent-bright));
+  --bg-52-bg-raised: color-mix(in srgb, var(--bg) 52%, var(--bg-raised));
+  --bg-81-accent-deep: color-mix(in srgb, var(--bg) 81%, var(--accent-deep));
+  --bg-88-accent-deep: color-mix(in srgb, var(--bg) 88%, var(--accent-deep));
+  --bg-93-shadow: color-mix(in oklab, var(--bg) 93%, var(--shadow));
+  --bg-96-shadow: color-mix(in oklab, var(--bg) 96%, var(--shadow));
+  --bg-99-accent-deep: color-mix(in srgb, var(--bg) 99%, var(--accent-deep));
+  --bg-99-shadow: color-mix(in oklab, var(--bg) 99%, var(--shadow));
+  --bg-a85: color-mix(in srgb, var(--bg) 85%, transparent);
+  --bg-a85-b: color-mix(in srgb, var(--bg) 85%, transparent);
+  --bg-a94: color-mix(in srgb, var(--bg) 94%, transparent);
+  --bg-a96: color-mix(in srgb, var(--bg) 96%, transparent);
+  --bg-raised-61-accent-deep: color-mix(in srgb, var(--bg-raised) 61%, var(--accent-deep));
+  --bg-raised-68-accent-deep: color-mix(in oklab, var(--bg-raised) 68%, var(--accent-deep));
+  --bg-raised-91-shadow: color-mix(in oklab, var(--bg-raised) 91%, var(--shadow));
+  --bg-raised-93-shadow: color-mix(in oklab, var(--bg-raised) 93%, var(--shadow));
+  --bg-raised-96-accent-2: color-mix(in oklab, var(--bg-raised) 96%, var(--accent-2));
+  --bg-raised-96-shadow: color-mix(in oklab, var(--bg-raised) 96%, var(--shadow));
+  --bg-raised-99-text: color-mix(in oklab, var(--bg-raised) 99%, var(--text));
+  --bg-raised-a05: color-mix(in srgb, var(--bg-raised) 5%, transparent);
+  --bg-raised-a20: color-mix(in srgb, var(--bg-raised) 20%, transparent);
+  --bg-raised-a32: color-mix(in srgb, var(--bg-raised) 32%, transparent);
+  --info-56-accent-deep: color-mix(in srgb, var(--info) 56%, var(--accent-deep));
+  --info-a40: color-mix(in srgb, var(--info) 40%, transparent);
+  --line-72-accent-deep: color-mix(in oklab, var(--line) 72%, var(--accent-deep));
+  --line-74-accent: color-mix(in oklab, var(--line) 74%, var(--accent));
+  --line-75-text-dim: color-mix(in oklab, var(--line) 75%, var(--text-dim));
+  --line-78-bg: color-mix(in srgb, var(--line) 78%, var(--bg));
+  --line-83-shadow: color-mix(in oklab, var(--line) 83%, var(--shadow));
+  --line-88-shadow: color-mix(in oklab, var(--line) 88%, var(--shadow));
+  --line-90-shadow: color-mix(in oklab, var(--line) 90%, var(--shadow));
+  --line-91-accent-deep: color-mix(in srgb, var(--line) 91%, var(--accent-deep));
+  --line-91-shadow: color-mix(in oklab, var(--line) 91%, var(--shadow));
+  --line-92-text: color-mix(in oklab, var(--line) 92%, var(--text));
+  --line-a53: color-mix(in srgb, var(--line) 53%, transparent);
+  --shadow-55-accent-bright: color-mix(in srgb, var(--shadow) 55%, var(--accent-bright));
+  --shadow-68-accent-pale: color-mix(in oklab, var(--shadow) 68%, var(--accent-pale));
+  --shadow-70-accent-pale: color-mix(in oklab, var(--shadow) 70%, var(--accent-pale));
+  --shadow-72-accent: color-mix(in srgb, var(--shadow) 72%, var(--accent));
+  --shadow-74-accent-pale: color-mix(in srgb, var(--shadow) 74%, var(--accent-pale));
+  --shadow-74-text-dim: color-mix(in srgb, var(--shadow) 74%, var(--text-dim));
+  --shadow-75-accent-pale: color-mix(in srgb, var(--shadow) 75%, var(--accent-pale));
+  --shadow-a10: color-mix(in srgb, var(--shadow) 10%, transparent);
+  --shadow-a35: color-mix(in srgb, var(--shadow) 35%, transparent);
+  --shadow-a40: color-mix(in srgb, var(--shadow) 40%, transparent);
+  --shadow-a50: color-mix(in srgb, var(--shadow) 50%, transparent);
+  --shadow-a55: color-mix(in srgb, var(--shadow) 55%, transparent);
+  --shadow-a60: color-mix(in srgb, var(--shadow) 60%, transparent);
+  --shadow-a63: color-mix(in srgb, var(--shadow) 63%, transparent);
+  --shadow-a65: color-mix(in srgb, var(--shadow) 65%, transparent);
+  --shadow-a67: color-mix(in srgb, var(--shadow) 67%, transparent);
+  --shadow-a69: color-mix(in srgb, var(--shadow) 69%, transparent);
+  --shadow-a75: color-mix(in srgb, var(--shadow) 75%, transparent);
+  --shadow-a80: color-mix(in srgb, var(--shadow) 80%, transparent);
+  --shadow-a97: color-mix(in srgb, var(--shadow) 97%, transparent);
+  --text-64-accent-bright: color-mix(in srgb, var(--text) 64%, var(--accent-bright));
+  --text-68-accent-bright: color-mix(in oklab, var(--text) 68%, var(--accent-bright));
+  --text-70-accent-2: color-mix(in srgb, var(--text) 70%, var(--accent-2));
+  --text-73-text-dim: color-mix(in oklab, var(--text) 73%, var(--text-dim));
+  --text-75-text-dim: color-mix(in oklab, var(--text) 75%, var(--text-dim));
+  --text-81-accent-deep: color-mix(in oklab, var(--text) 81%, var(--accent-deep));
+  --text-91-accent-deep: color-mix(in srgb, var(--text) 91%, var(--accent-deep));
+  --text-97-accent: color-mix(in srgb, var(--text) 97%, var(--accent));
+  --text-a07: color-mix(in srgb, var(--text) 7%, transparent);
+  --text-bright-54-accent: color-mix(in oklab, var(--text-bright) 54%, var(--accent));
+  --text-bright-63-accent-deep: color-mix(in oklab, var(--text-bright) 63%, var(--accent-deep));
+  --text-bright-a50: color-mix(in srgb, var(--text-bright) 50%, transparent);
+  --text-bright-a60: color-mix(in srgb, var(--text-bright) 60%, transparent);
+  --text-dim-55-accent-pale: color-mix(in oklab, var(--text-dim) 55%, var(--accent-pale));
+  --text-dim-86-accent-pale: color-mix(in oklab, var(--text-dim) 86%, var(--accent-pale));
+  --white-98-text: color-mix(in oklab, white 98%, var(--text));
+  --white-a07: color-mix(in srgb, white 7%, transparent);
+  --white-a08: color-mix(in srgb, white 8%, transparent);
+  --white-a12: color-mix(in srgb, white 12%, transparent);
+}
+/* mixes: end */
+
+/* The page: stars, with the theme's cool colour (--info) rising on the left and its second accent on the right. */
+body {
+  background:
+    radial-gradient(ellipse at 15% -10%, color-mix(in srgb, var(--info) 16%, transparent), transparent 38rem),
+    radial-gradient(ellipse at 90% -10%, color-mix(in srgb, var(--glow-2, var(--accent-2)) 16%, transparent), transparent 38rem),
+    var(--stone), var(--bg);
+  background-attachment: fixed;
+}
+h1, h2, h3, h4 { font-weight: 600; letter-spacing: .04em; }
+
+/* The sidebar: a command panel over its picture, veiled where the menus are and clear at the foot. */
+.sidebar {
+  background:
+    linear-gradient(var(--bg) 0, color-mix(in srgb, var(--bg) 93%, transparent) 42%, color-mix(in srgb, var(--bg) 35%, transparent) 100%),
+    var(--side) 50% 100% / cover no-repeat, var(--bg);
+  border-right: 1px solid var(--accent-deep);
+  box-shadow: inset -3px 0 0 -2px color-mix(in srgb, var(--accent) 35%, transparent);
+}
+/* Hunter and Trooper: Boba Fett and the stormtrooper stand in the middle of their sidebars (the sand or haze above
+   them is added to the picture), so the veil thins sooner and they show through it; the page's colour behind the
+   menus keeps their words clear. */
+:root:is(:not([data-theme]), [data-theme="light"]) .sidebar {
+  background:
+    linear-gradient(var(--bg) 0, color-mix(in srgb, var(--bg) 85%, transparent) 22%, color-mix(in srgb, var(--bg) 45%, transparent) 50%, color-mix(in srgb, var(--bg) 35%, transparent) 100%),
+    var(--side) 50% 50% / cover no-repeat, var(--bg);
+}
+/* Where the figure's dark armour or rifle passes behind the menus, a soft halo of the ground keeps their words clear. */
+:root:is(:not([data-theme]), [data-theme="light"]) .sidebar :is(a, summary, .nav-heading, .volume-numeral) { text-shadow: 0 0 .25rem var(--bg), 0 0 .5rem var(--bg), 0 0 .8rem var(--bg); }
+@media (max-width: 67.999rem) {
+  :root:is(:not([data-theme]), [data-theme="light"]) .sidebar {
+    background:
+      linear-gradient(90deg, var(--bg) 35%, color-mix(in srgb, var(--bg) 70%, transparent)),
+      var(--side) 50% 42% / cover no-repeat, var(--bg);
+  }
+  .sidebar {
+    background:
+      linear-gradient(90deg, var(--bg) 35%, color-mix(in srgb, var(--bg) 70%, transparent)),
+      var(--side) 50% 25% / cover no-repeat, var(--bg);
+    border-right: 0; border-bottom: 1px solid var(--accent-deep);
+  }
+}
+.brand span { font-weight: 800; letter-spacing: .22em; color: var(--text-bright); }
+.nav-heading, .article-nav > summary { font-size: .8rem; letter-spacing: .2em; }
+/* Menus as panels with the corners cut off. */
+.article-nav > summary, .article-nav > .nav-heading {
+  clip-path: polygon(0 0, calc(100% - .6rem) 0, 100% .6rem, 100% 100%, .6rem 100%, 0 calc(100% - .6rem));
+  background: color-mix(in srgb, var(--accent) 9%, var(--bg));
+}
+.sidebar a[aria-current="page"] { box-shadow: inset 3px 0 0 var(--accent); }
+.theme-switch button[aria-pressed="true"] { text-shadow: 0 0 .6rem var(--accent); }
+
+/* The header: a banner of its picture, veiled behind the title, over a stripe through the theme's cool
+   colour, its accent and its second accent. */
+.masthead {
+  position: relative; min-height: 9rem; padding-inline: 1.5rem;
+  background:
+    linear-gradient(90deg, color-mix(in srgb, var(--bg) 94%, transparent) 0, color-mix(in srgb, var(--bg) 70%, transparent) 40%, color-mix(in srgb, var(--bg) 10%, transparent) 80%),
+    var(--band) 50% 50% / cover no-repeat, var(--bg);
+  border-bottom: 0;
+}
+.masthead::after { content: ""; position: absolute; inset: auto 0 0; height: 2px; background: linear-gradient(90deg, var(--info), var(--accent), var(--accent-2)); }
+.masthead > a { font-weight: 700; font-size: 1.05rem; letter-spacing: .24em; text-transform: uppercase; color: var(--text-bright); text-shadow: 0 0 .9rem color-mix(in srgb, var(--accent) 70%, transparent); }
+.masthead > a::before { content: "A Long Time Ago, In A Galaxy Not So Far Away" / ""; display: block; margin-bottom: .3rem; font-size: .58rem; font-weight: 500; letter-spacing: .3em; color: var(--accent-bright); text-shadow: none; }
+/* Trooper: the tagline's red sits over the stormtroopers' black and white, so a thin white edge keeps it clear. */
+:root[data-theme="light"] .masthead > a::before { text-shadow: 1px 0 #fff, -1px 0 #fff, 0 1px #fff, 0 -1px #fff, 1px 1px #fff, -1px -1px #fff, 1px -1px #fff, -1px 1px #fff; }
+@media (max-width: 42rem) { .masthead { min-height: 6rem; } }
+
+/* The home page's top: no poster (the plate is left out), the title, crest and links centred over a picture that fills
+   the frame, veiled most at the centre where the words are and least at the edges. Hunter: Boba Fett's helmet before
+   the desert; Trooper: the stormtrooper; Force: Vader with a purple blade over his kneeling apprentice. */
+:root:not([data-theme]) { --hero: url("../images/starwars/hero-balance.jpg") 50% 35%; }
+:root[data-theme="light"] { --hero: url("../images/starwars/hero-trooper.jpg") 80% 35%; }
+:root[data-theme="dark"] { --hero: url("../images/starwars/hero-sith.jpg") 50% 30%; }
+.hero-plate { display: none; }
+.hero {
+  grid-template-columns: minmax(0, 1fr); min-height: min(46rem, 82vh); margin-top: 1.5rem;
+  background:
+    radial-gradient(ellipse 60% 70% at 50% 50%, color-mix(in srgb, var(--bg) 88%, transparent), color-mix(in srgb, var(--bg) 62%, transparent) 70%, color-mix(in srgb, var(--bg) 40%, transparent)),
+    var(--hero) / cover no-repeat, var(--bg);
+  border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+  box-shadow: inset 0 0 6rem color-mix(in srgb, var(--bg) 85%, transparent);
+}
+.hero-copy { max-width: 52rem; margin-inline: auto; }
+/* On a phone the stage is a tall, narrow card that shows a slice of each wide picture: Trooper's and Force's are aimed
+   at their figures (the stormtrooper's helmet; Vader), and their veil is thinner, with a shadow behind the words. */
+@media (max-width: 48rem) {
+  :root[data-theme="light"] { --hero: url("../images/starwars/hero-trooper.jpg") 50% 20%; }
+  :root[data-theme="dark"] { --hero: url("../images/starwars/hero-sith.jpg") 83% 30%; }
+  :root:is([data-theme="light"], [data-theme="dark"]) .hero {
+    background:
+      radial-gradient(ellipse 70% 60% at 50% 50%, color-mix(in srgb, var(--bg) 62%, transparent), color-mix(in srgb, var(--bg) 38%, transparent) 70%, color-mix(in srgb, var(--bg) 20%, transparent)),
+      var(--hero) / cover no-repeat, var(--bg);
+    box-shadow: inset 0 0 3rem color-mix(in srgb, var(--bg) 70%, transparent);
+  }
+  :root:is([data-theme="light"], [data-theme="dark"]) .hero-copy :is(h1, p, a, span, small) { text-shadow: 0 0 .6rem var(--bg), 0 0 1.2rem var(--bg); }
+}
+
+/* No esoteric emblems or masonry in this design (archive.css, "Hidden emblems"): the eye, compass, rose window,
+   templar cross, Horus, ankh and crucifix are left out; the gothic stonework, arcade frieze and tartan are replaced
+   above. The Imperial cog (images/seal.svg) stands where the six-pointed star did. Volume numerals stay. */
+body::after, .hero-copy::before, .sidebar::after, .site-footer::before, .site-footer::after,
+.archive-entry:not(.comment-entry)::after, .volume-card::after, .section-heading .rule::after,
+.page-heading:not([data-numeral])::after { content: none; }
+/* The sidebar's ornament (archive.css, "Sidebar fleuron": ❦, ⚖, ✠) becomes the Imperial cog, between its two rules,
+   in every theme: the cog and the rules are a mask over the accent. */
+:root:is([data-theme], :not([data-theme])) .article-nav:not(.article-nav + .article-nav)::before {
+  content: ""; height: 1.15rem; opacity: .9; mix-blend-mode: normal; text-shadow: none;
+  background: var(--accent);
+  -webkit-mask: url("../images/seal.svg") center / 1.15rem no-repeat, linear-gradient(#000, #000) left 50% / calc(50% - 1.1rem) 1px no-repeat, linear-gradient(#000, #000) right 50% / calc(50% - 1.1rem) 1px no-repeat;
+  mask: url("../images/seal.svg") center / 1.15rem no-repeat, linear-gradient(#000, #000) left 50% / calc(50% - 1.1rem) 1px no-repeat, linear-gradient(#000, #000) right 50% / calc(50% - 1.1rem) 1px no-repeat;
+}
+/* Hunter and Trooper: the Volumes button in the second accent, solid, white on it, and the chosen language in the
+   accent, solid, in the page's colour on it. */
+:root:is([data-theme="light"], :not([data-theme])) .hero-links a:first-child { background: var(--accent-2); border-color: var(--accent-2); color: #fff; }
+:root:is([data-theme="light"], :not([data-theme])) .language-switch button[aria-pressed="true"] { background: var(--accent); color: var(--bg); }
+/* Hunter: the switch sits over the header picture's pale sky, so it has the page's green behind it. */
+:root:not([data-theme]) .language-switch { background: color-mix(in srgb, var(--bg) 88%, transparent); }
+
+/* The comment cards' relief (archive.css, "A relief pressed into every frame's face"): the bounty hunter's helmet
+   belongs to Hunter here, in place of the Jolly Roger, and Force's cards are left plain. */
+:root:not([data-theme]) .carousel-frame::before { background-image: url("../images/emblems/helmet-emboss.svg"); opacity: .5; }
+:root[data-theme="dark"] .carousel-frame::before { content: none; }
+
+/* The LIVE sign's clock (archive.css, .led-clock): no dark window here; its glowing digits stand straight on the
+   button like the rest of the neon, the unlit segments faintly there. */
+.led-clock { background: none; border-color: transparent; box-shadow: none; }
+/* The sign's letters are the neon red itself in every theme (near white would fade into Trooper's light ground). */
+.hero-links .live-sign:not(.live-standby) { --live-neon-core: #e8101f; }
+
+/* The footer: a picture for each theme under its links and licence, veiled most at the top where they begin and least
+   at the foot, with the ruler frieze along its top edge. Hunter: Boba Fett on the battlefield (sky added above him, so
+   he stands low in the frame); Trooper: Vader at the
+   head of his stormtroopers; Force: Vader with the purple blade among the stars. */
+:root:not([data-theme]) { --foot: url("../images/starwars/foot-balance.jpg") 50% 0%; }
+:root[data-theme="light"] { --foot: url("../images/starwars/foot-trooper.jpg") 70% 40%; }
+:root[data-theme="dark"] { --foot: url("../images/starwars/foot-sith.jpg") 50% 22%; }
+.site-footer {
+  padding-inline: 1.5rem; border-top: 1px solid color-mix(in srgb, var(--accent) 40%, transparent);
+  background:
+    var(--arcade) 0 0 / 1.2rem 1.2rem repeat-x,
+    linear-gradient(var(--bg) 0, color-mix(in srgb, var(--bg) 86%, transparent) 30%, color-mix(in srgb, var(--bg) 55%, transparent) 100%),
+    var(--foot) / cover no-repeat, var(--bg);
+}
+/* Trooper: Vader's black armour sits behind the links, so the white veil is thicker. */
+:root[data-theme="light"] .site-footer {
+  background:
+    var(--arcade) 0 0 / 1.2rem 1.2rem repeat-x,
+    linear-gradient(var(--bg) 0, color-mix(in srgb, var(--bg) 88%, transparent) 30%, color-mix(in srgb, var(--bg) 74%, transparent) 100%),
+    var(--foot) / cover no-repeat, var(--bg);
+}
