@@ -33,4 +33,7 @@ so it is the design visitors see.
   - `share-hero-balance.jpg` and `share-foot-balance.jpg`: the link previews (1200 by 630, cut from Hunter's main and
     footer pictures, Hunter being the theme a first visit opens in): the home page shows its main picture, every other
     page the footer's. Set in `overlay.toml` (`params.link_preview`, `params.link_preview_home`), in place of the site's
-    Grand Fluff Auto card.
+    Grand Fluff Auto card. The archive's posts and comments show neither: each shows one of six cards (`share-*-balance.jpg`
+    and the four `share-hero-sith.jpg`, `share-hero-trooper.jpg`, `share-foot-sith.jpg`, `share-foot-trooper.jpg`, cropped
+    to 1200 by 630 round the focal points `starwars.css` gives those pictures), chosen by the post's address
+    (`params.link_preview_random`).

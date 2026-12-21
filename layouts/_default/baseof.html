@@ -1,13 +1,18 @@
 {{- /* A comment's own page (post_id set) is only a redirect to the comment inside its post's page, where the same text
        already is. The comment pages were 74% of the published site (126,186 pages, 4.7 GB of 6.4 GB; GitHub Pages
        stopped finishing deployments of it), and are noindex and left out of the sitemap and the search index. Their
-       addresses keep working. The comment's entry on the post's page is id="entry-<id>" (partials/entry.html). */ -}}
+       addresses keep working. The comment's entry on the post's page is id="entry-<id>" (partials/entry.html). A link
+       to a comment still shows a preview when shared: its text and a Star Wars card, in the few tags of partials/share-tags.html
+       (lean), since the crawlers of X and Facebook do not follow the redirect. */ -}}
 {{- if isset .Params "post_id" -}}
 {{- $post := .Parent -}}
 {{- $to := printf "%s#entry-%s" $post.RelPermalink (.Params.id | string) -}}
 <!doctype html>
 <html lang="{{ site.LanguageCode | default "en" }}">
-<head><meta charset="utf-8"><title>{{ site.Title }}: comment</title><meta name="robots" content="noindex, follow"><link rel="canonical" href="{{ $post.Permalink }}"><meta http-equiv="refresh" content="0; url={{ $to }}"></head>
+{{- $meta := partial "seo-meta.html" . -}}
+<head><meta charset="utf-8"><title>{{ site.Title }}: comment</title><meta name="robots" content="noindex, follow"><link rel="canonical" href="{{ $post.Permalink }}"><meta http-equiv="refresh" content="0; url={{ $to }}">
+{{- partial "share-tags.html" (dict "page" . "title" $meta.title "description" $meta.description "lean" true) -}}
+</head>
 <body><p><a href="{{ $to }}">Go to this comment on its post's page</a></p></body>
 </html>
 {{- else -}}

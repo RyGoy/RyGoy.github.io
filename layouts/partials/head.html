@@ -12,27 +12,9 @@
 <link rel="canonical" href="{{ .Permalink }}">
 {{ if or (isset .Params "post_id") (eq .Kind "404") .Params.noindex }}<meta name="robots" content="noindex, follow">{{ end }}
 {{ partial "structured-data.html" . }}
-{{/* Link previews when the page is shared: the page's own title and description (the same as its <title> and meta
-     description), with Grand Fluff Auto's card on every page (params.link_preview in config.toml, 1200 by 630, the
-     size Facebook and X show full width, so a "summary_large_image" card). A design can give the home page its own card
-     (params.link_preview_home, same fields: the Star Wars design's overlay.toml); the site's config sets none. */}}
-{{ $share := site.Params.link_preview }}
-{{ with and .IsHome site.Params.link_preview_home }}{{ $share = . }}{{ end }}
-{{ $img := dict "src" $share.image "w" $share.image_width "h" $share.image_height "alt" $share.image_alt }}
-<meta property="og:site_name" content="The Tender For Law">
-<meta property="og:type" content="{{ if $.IsPage }}article{{ else }}website{{ end }}">
-<meta property="og:title" content="{{ $title }}">
-<meta property="og:description" content="{{ $meta.description }}">
-<meta property="og:url" content="{{ $.Permalink }}">
-<meta property="og:image" content="{{ $img.src | absURL }}">
-<meta property="og:image:width" content="{{ $img.w }}">
-<meta property="og:image:height" content="{{ $img.h }}">
-<meta property="og:image:alt" content="{{ $img.alt }}">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="{{ $title }}">
-<meta name="twitter:description" content="{{ $meta.description }}">
-<meta name="twitter:image" content="{{ $img.src | absURL }}">
-<meta name="twitter:image:alt" content="{{ $img.alt }}">
+{{/* Link previews when the page is shared (partials/share-tags.html): the page's own title and description and its own
+     picture when it has one (partials/share-image.html); the archive's posts and comments, a random Star Wars card. */}}
+{{ partial "share-tags.html" (dict "page" . "title" $title "description" $meta.description "lean" false) }}
 <link rel="icon" href="{{ "images/favicon-shield.svg" | relURL }}" type="image/svg+xml">
 <link rel="icon" href="{{ "images/favicon-32.png" | relURL }}" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="{{ "images/apple-touch-icon.png" | relURL }}">

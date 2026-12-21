@@ -16,10 +16,11 @@ target = "static"
 source = "themes/starwars/static"
 target = "static"
 
-# Link previews when a page is shared (layouts/partials/head.html): the home page shows its main picture (Hunter's, the
-# theme a first visit opens in) and every other page, having none, the footer's. 1200 by 630 cards cut from the same
-# pictures as images/starwars/hero-balance.jpg and foot-balance.jpg. They replace the site's Grand Fluff Auto card in
-# this design only (the articles' structured data takes link_preview too).
+# Link previews when a page is shared (layouts/partials/head.html, partials/share-image.html): a page that has a picture of
+# its own (a post's picture, a book's cover, an article's first picture) shows that. The home page shows its main picture
+# (Hunter's, the theme a first visit opens in) and every other page, having none, the footer's. 1200 by 630 cards cut from
+# the same pictures as images/starwars/hero-balance.jpg and foot-balance.jpg. The site's config sets no card (the Grand
+# Fluff Auto cover is not a preview any more); the articles' structured data takes the same picture.
 [params.link_preview]
 image = "images/starwars/share-foot-balance.jpg"
 image_width = 1200
@@ -30,3 +31,38 @@ image = "images/starwars/share-hero-balance.jpg"
 image_width = 1200
 image_height = 630
 image_alt = "Boba Fett's helmet and armour before a white hexagon framing desert figures, under a starry dusk sky"
+
+# The archive's posts and comments never show a picture of their own when shared (the recovered photos are not previews):
+# each shows one of these, chosen by the post's address (layouts/partials/share-image.html), so a post and its comments show
+# the same one. 1200 by 630 cards cut from the pictures of the Hero and Footer places of every theme (the Sith and Trooper
+# ones cropped round the focal points starwars.css gives them).
+[[params.link_preview_random]]
+image = "images/starwars/share-hero-balance.jpg"
+image_width = 1200
+image_height = 630
+image_alt = "Boba Fett's helmet and armour before a white hexagon framing desert figures, under a starry dusk sky"
+[[params.link_preview_random]]
+image = "images/starwars/share-foot-balance.jpg"
+image_width = 1200
+image_height = 630
+image_alt = "Boba Fett in his green helmet and armour, blaster in hand, on a burnt battlefield under a smoky sky"
+[[params.link_preview_random]]
+image = "images/starwars/share-hero-sith.jpg"
+image_width = 1200
+image_height = 630
+image_alt = "Darth Vader in his black cloak stands over a kneeling man, a purple lightsaber in his hand, before a round window on the stars"
+[[params.link_preview_random]]
+image = "images/starwars/share-hero-trooper.jpg"
+image_width = 1200
+image_height = 630
+image_alt = "A white stormtrooper's helmet and armour breaking up into black and white ink splatter"
+[[params.link_preview_random]]
+image = "images/starwars/share-foot-sith.jpg"
+image_width = 1200
+image_height = 630
+image_alt = "Darth Vader in his black cape, a purple lightsaber in his hand, against a field of stars"
+[[params.link_preview_random]]
+image = "images/starwars/share-foot-trooper.jpg"
+image_width = 1200
+image_height = 630
+image_alt = "Darth Vader with a red lightsaber before ranks of stormtroopers and AT-ATs in the mist"

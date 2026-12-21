@@ -72,13 +72,11 @@ cloudflare_token = "61cac0fcf395456db40abe04b363fb3b"
 worker = "https://ttfl-stats.commentaryttfl.workers.dev"
 
 # Link previews when a page is shared (Open Graph and Twitter tags in layouts/partials/head.html, and the articles'
-# structured data): the one picture for every page, a 1200 by 630 card of the Grand Fluff Auto cover
-# (images/grand-fluff-auto.jpg, made with ImageMagick: the cover at full height over a blurred, darkened copy of itself).
-[params.link_preview]
-image = "images/share-card-gfa.jpg"
-image_width = 1200
-image_height = 630
-image_alt = "Grand Fluff Auto Five cover art: a girl with long dark hair in a school uniform stands between two men under the logo"
+# structured data): a page shows its own picture when it has one (layouts/partials/share-image.html: a post's recovered
+# picture, a Library book's cover, image in the front matter, the first picture in its text). The site sets no card of its
+# own; a design gives the pages that have no picture one (params.link_preview, 1200 by 630, with image_width, image_height
+# and image_alt; the Star Wars design's overlay.toml uses the footer's picture) and the home page, if it wants, another
+# (params.link_preview_home). With none, such a page has no preview picture. The Grand Fluff Auto cover is not a preview.
 
 # The Grand Fluff Auto pop-up's picture (layouts/partials/footer.html), shown 300 pixels wide. Its text is in the
 # template, with its links.

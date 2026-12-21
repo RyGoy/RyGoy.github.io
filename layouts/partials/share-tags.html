@@ -1,0 +1,26 @@
+{{/* The Open Graph and Twitter tags of a page that is shared: its title and description (partials/seo-meta.html, the
+     same as its <title> and meta description) and its picture (partials/share-image.html). Context: a dict with page,
+     title, description and lean. A "summary_large_image" card is the design's card, a random Star Wars one or a wide
+     picture; a small or tall picture is a "summary" card. lean leaves out what X and Facebook take from the Open Graph
+     tags anyway (the Twitter title, description and picture, the picture's description and the site name): a comment's
+     redirect page (layouts/_default/baseof.html) is one of 126,000 and each byte in it costs the site 126 kilobytes. */}}
+{{ $p := .page }}
+{{ $lean := .lean }}
+{{ $img := partial "share-image.html" $p }}
+{{ $large := false }}
+{{ with $img }}{{ $large = or (not .own) (not (and .w .h)) (and (ge .w 600) (ge .h 315) (ge (mul .w 10) (mul .h 13))) }}{{ end }}
+{{ if not $lean }}<meta property="og:site_name" content="The Tender For Law">
+<meta property="og:type" content="{{ if $p.IsPage }}article{{ else }}website{{ end }}">
+{{ end }}<meta property="og:title" content="{{ .title }}">
+<meta property="og:description" content="{{ .description }}">
+<meta property="og:url" content="{{ $p.Permalink }}">
+{{ with $img }}<meta property="og:image" content="{{ .src | absURL }}">
+{{ if and .w .h }}<meta property="og:image:width" content="{{ .w }}">
+<meta property="og:image:height" content="{{ .h }}">
+{{ end }}{{ if not $lean }}<meta property="og:image:alt" content="{{ .alt }}">
+{{ end }}{{ end }}<meta name="twitter:card" content="{{ cond $large "summary_large_image" "summary" }}">
+{{ if not $lean }}<meta name="twitter:title" content="{{ .title }}">
+<meta name="twitter:description" content="{{ .description }}">
+{{ with $img }}<meta name="twitter:image" content="{{ .src | absURL }}">
+<meta name="twitter:image:alt" content="{{ .alt }}">
+{{ end }}{{ end }}
