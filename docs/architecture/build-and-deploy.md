@@ -8,7 +8,7 @@ Every push to `main` rebuilds the whole site from scratch and publishes it on Gi
 
 1. **build**
    - Installs Hugo **0.152.2 extended**: the version that counts, so templates must not use anything newer. (It was 0.114 until November 2026, when 0.114 failed some builds with `readAndProcessContent: open …/public/_index.html: no such file or directory`.)
-   - Runs `hugo --minify`, taking the site address from the Pages settings.
+   - Runs `hugo --minify --config config.toml,themes/starwars/overlay.toml`, taking the site address from the Pages settings. The second config file lays the Star Wars design (`themes/starwars/README.md`) over the site's templates; the same command builds the self-hosted copy.
    - Builds the search index with Pagefind (`npx pagefind@1.5.2 --site public`). See [Search and SEO](search-and-seo.md).
    - Builds the concordance (`python3 scripts/concordance.py public/concordance`). See [Dictionary and concordance](dictionary-and-concordance.md).
    - Lists the pages that changed since the last deploy, for IndexNow.
@@ -22,7 +22,7 @@ A run takes about 12 minutes. Watch it with `gh run list --workflow hugo.yml`.
 ## Locally
 
 - **Preview:** `hugo server --renderToMemory`. Without that flag, newer Hugo versions write a full `public/` folder to disk, about 256,000 files, which once filled the drive's inodes.
-- **Production-like build:** `hugo --minify -d <a scratch folder>`. Delete the folder after checking it.
+- **Production-like build:** `hugo --minify --config config.toml,themes/starwars/overlay.toml -d <a scratch folder>`. Delete the folder after checking it.
 - **Build with the deploy's Hugo, 0.152.2.** If your local Hugo is another version, a template that works for you may not work in the deploy.
 - **Before changing the deploy's Hugo, compare the sitemap** (`public/sitemap.xml`) with the live one: a newer Hugo can change URLs. Moving from 0.114 to 0.152 changed one, the category "MAN ≠ PERSON" (`man-person` became `man--person`); `content/categories/man-≠-person/_index.md` sets it back with `url`.
 - **Search and the concordance are absent locally** unless you run their steps on a build folder. See [Search and SEO](search-and-seo.md) and [Dictionary and concordance](dictionary-and-concordance.md).

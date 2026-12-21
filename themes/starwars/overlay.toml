@@ -1,4 +1,4 @@
-# The Star Wars fan fiction design, laid over the site's own (themes/starwars/README.md). The Gitea deploy uses it; build
+# The Star Wars fan fiction design, laid over the site's own (themes/starwars/README.md). Both deploys (GitHub Pages and Gitea) use it; build
 # it with  hugo --minify --config config.toml,themes/starwars/overlay.toml
 # Each file in this design's layouts/ replaces the site's file at the same path; every other file is the site's own.
 [[module.mounts]]

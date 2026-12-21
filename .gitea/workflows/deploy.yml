@@ -23,7 +23,7 @@ jobs:
           extended: true
 
       # The self-hosted site wears the Star Wars design (themes/starwars/README.md): its overlay replaces the site's
-      # own templates and pictures. GitHub Pages (.github/workflows/hugo.yml) still builds the original design.
+      # own templates and pictures. GitHub Pages (.github/workflows/hugo.yml) builds it the same way.
       - run: hugo --minify --baseURL "https://thetenderforlaw.com" --config config.toml,themes/starwars/overlay.toml
 
       - name: Deploy

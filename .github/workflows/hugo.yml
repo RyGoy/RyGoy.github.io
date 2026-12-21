@@ -52,9 +52,12 @@ jobs:
           HUGO_ENVIRONMENT: production
           HUGO_ENV: production
         run: |
+          # The live design is the Star Wars one (themes/starwars/README.md): the second config file lays its templates,
+          # stylesheet and pictures over the site's own, as the Gitea deploy does. Leave it out to publish the original design.
           hugo \
             --minify \
-            --baseURL "${{ steps.pages.outputs.base_url }}/"
+            --baseURL "${{ steps.pages.outputs.base_url }}/" \
+            --config config.toml,themes/starwars/overlay.toml
       - name: Build search index
         # Indexes pages marked data-pagefind-body for /search/, in two bundles that the search page merges with
         # different weights: everything outside the volume folders (vol_*) into public/pagefind/, and the volumes'

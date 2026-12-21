@@ -2,10 +2,11 @@
 
 What if Vader was misunderstood and could bring balance to the Force? He has the full support of every stormtrooper,
 and they are ready to take back the Empire. A design of the site's own, laid over the site at build time: the Gitea
-deploy (`.gitea/workflows/deploy.yml`, the self-hosted site) builds with it; GitHub Pages builds the original design.
+deploy (`.gitea/workflows/deploy.yml`, the self-hosted site) and GitHub Pages (`.github/workflows/hugo.yml`) both build with it,
+so it is the design visitors see.
 
 - Build and preview: `rm -rf public && hugo --minify --quiet --config config.toml,themes/starwars/overlay.toml`
-  (`overlay.toml` lays this folder over the site). Build without the second file to go back to the live design.
+  (`overlay.toml` lays this folder over the site). Build without the second file to see the original design, which no deploy publishes now.
 - `layouts/`: any template here replaces the site's template at the same path (`layouts/...`); everything else stays
   the site's own. Copy a template here only to change it, since a copy no longer follows the original:
   - `partials/design-head.html` adds `css/starwars.css` after `archive.css` (the site's own copy is empty).
