@@ -2069,6 +2069,26 @@ a.book-cobra:focus-visible { outline: 2px solid var(--accent); outline-offset: 4
 .musical-recap-button span { filter: drop-shadow(0 1px 0 #fff3); }
 :root:not([data-theme="light"]) .musical-recap-button:hover { box-shadow: 0 0 0 1.5px var(--accent-pale-75-accent), 0 0 18px #b89a6330, 0 4px 10px var(--shadow-a65), inset 0 0 0 2px #0008; }
 
+/* Sidenotes (static/js/sidenotes.js; articles, subject pages and Library books with footnotes): each footnote copied beside the sentence that
+   cites it. On a narrow page the copy is hidden until its number is tapped, then opens under the line. Where the
+   article has room (its container 62rem or wider), the text keeps its usual measure on the left and the notes float
+   into a 14rem margin on the right, each level with its reference or just below the note before it, cut to six lines (a repeat to two) until opened. */
+.reading-column.has-sidenotes { max-width: 67rem; container: sidenotes / inline-size; }
+.has-sidenotes > * { max-width: 51rem; margin-inline: auto; }
+.prose .sidenote { display: none; margin: .5rem 0 1rem; padding: .5rem .85rem; font-size: .9rem; line-height: 1.55; color: var(--text-dim); border-left: 2px solid var(--line); overflow-wrap: break-word; }
+.prose .sidenote.is-open { display: block; }
+.prose .sidenote::before { content: attr(data-n) ". "; color: var(--accent-pale-55-accent); font-weight: 600; }
+.prose .sidenote a { color: inherit; text-decoration-color: var(--line); }
+.sidenotes-ready .footnotes { display: none; }
+@media print { .sidenotes-ready .footnotes { display: block; } .prose .sidenote { display: none !important; } }
+@container sidenotes (min-width: 62rem) {
+  .has-sidenotes > * { margin-left: 0; margin-right: 16rem; }
+  .prose .sidenote { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 6; overflow: hidden; float: right; clear: right; width: 14rem; margin: .35rem -16rem 1rem 0; padding: 0; border: 0; font-size: .82rem; line-height: 1.5; text-align: left; }
+  .prose .sidenote.is-repeat { -webkit-line-clamp: 2; }
+  .prose .sidenote.is-open { -webkit-line-clamp: unset; }
+  .prose blockquote .sidenote { margin-right: -17.5rem; }
+}
+
 /* Visitor statistics (/stats/, layouts/_default/stats.html, static/js/stats.js): the period buttons, the two totals,
    visits and page views over time as columns (page views pale behind, visits in front), the top lists with a bar for
    each row's share, and the visitor's own IP address and what Cloudflare reads from it. Theme roles only. */
