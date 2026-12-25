@@ -1,7 +1,7 @@
 +++
 author = "Ryan Wallace"
 cc_license = true
-title = "Debit and Credit Flash Cards"
+title = "Bringing Balance & Force"
 description = "Choose the accounts to debit and credit for each accounting transaction, starting from zero with a lemonade stand."
 layout = "flashcards"
 weight = 2
