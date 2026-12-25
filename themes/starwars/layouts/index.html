@@ -1,12 +1,12 @@
 {{ define "main" }}
-  {{/* The Star Wars design's home page (themes/starwars/README.md). */}}
-  {{ partial "body.html" . }}
-  {{/* The project's motto, shown as a banner: the words in wide brass capitals
+  {{/* The project's motto, shown as a banner between the header and the main picture: the words in wide bronze capitals
        with a slow glint (.home-quote in archive.css). The footer repeats it on every page (.footer-motto). */}}
   <figure class="home-quote">
     <blockquote><a href="{{ "library/philostratus-life-of-apollonius/" | relURL }}">Glory to Mankind</a></blockquote>
     <figcaption>— <a href="https://store.steampowered.com/app/524220/NieRAutomata/">NieR: Automata</a></figcaption>
   </figure>
+  {{/* The Star Wars design's home page (themes/starwars/README.md). */}}
+  {{ partial "body.html" . }}
   {{/* One idea to begin with: the dictionary's own words, and the lesson on it. */}}
   {{ range where site.Data.dictionary "id" "surety" }}{{ $term := . }}{{ with index .definitions 0 }}
   <section class="one-idea" aria-labelledby="idea-heading">
