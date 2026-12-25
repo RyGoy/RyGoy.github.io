@@ -15,6 +15,9 @@ The debit and credit game at `/accounting/flashcards/`. Each card describes a tr
 
 ## Progress
 
+- **The card:** each account has a Debit and a Credit button at least 48px tall (`.fc-pick`, a checkbox under the label), and the answer so far is written beside **Check answer**, which stays at the foot of the screen. After an answer the verdict comes above the accounts. A− and A+ set `--fc-size`, which scales the whole game. There is no timer.
+- **The sabers:** debit's lights on the left and credit's on the right as accounts are chosen. A right answer crosses them; after a wrong one they flicker and settle on the right accounts (`sabers()`, `.fc-duel`). The same is always said in words, and reduced motion shows still blades. Sounds are made in the browser and are off until asked for.
+- **Ranks:** counted from the decks finished, in the words of the reader's Allegiance (`RANKS`): Youngling to Master (Force), Cadet to Commander (Trooper), a growing bounty (Hunter). Nothing new is stored for them. Text size and sound are kept under `ttfl-flashcards-look`.
 - **In the browser:** progress is kept in `localStorage` (key `ttfl-flashcards`): where the player is in each deck, each deck's best score, and each card's last answer. **Practise my mistakes** deals the cards last answered wrong.
 - **What a rename resets:** a deck is known by its file name, and a card by its deck and prompt. Renaming a deck file or rewording a prompt starts it afresh for everyone. Rewording an explanation doesn't.
 - **On every device:** a player who signs in with Telegram keeps their progress in their account too. See [Flash card accounts](flash-card-accounts.md).

@@ -103,8 +103,11 @@
   const form = find('form.fc-card');
   const progress = find('.fc-progress');
   const prompt = find('.fc-prompt');
-  const table = find('.fc-accounts');
-  const rows = table.tBodies[0];
+  const rows = find('.fc-accounts');
+  const answerBar = find('.fc-answer-bar');
+  const answerLine = find('.fc-answer');
+  const duel = find('.fc-duel');
+  const rankLine = find('.fc-rank');
   const result = find('.fc-result');
   const checkButton = find('.fc-check');
   const nextButton = find('.fc-next');
@@ -151,6 +154,85 @@
     );
   };
 
+  // After an answer or a new card: the sabers at the top of the screen, and the keyboard and screen reader at the words
+  // under them. On a phone a new card itself goes to the top, to leave room for its accounts.
+  const phone = matchMedia('(max-width: 42rem)');
+  const toTop = target => {
+    target.focus({ preventScroll: true });
+    (phone.matches && card && target === prompt ? form : duel).scrollIntoView({ behavior: reducedMotion.matches ? 'auto' : 'smooth', block: 'start' });
+  };
+
+  // The sabers: a blade lights for each side once it has an account. A right answer crosses them in balance; after a wrong one
+  // they flicker and settle on the right accounts. archive.css (.fc-duel) draws them.
+  function sabers(debit, credit, state = '') {
+    duel.className = `fc-duel ${debit.length || state ? 'has-debit' : ''} ${credit.length || state ? 'has-credit' : ''} ${state}`;
+    find('.fc-side-debit').textContent = debit.join(', ') || '—';
+    find('.fc-side-credit').textContent = credit.join(', ') || '—';
+    if (state) sound(state === 'is-balanced' ? 'balance' : 'off');
+  }
+
+  // Ranks, by how many decks have been finished, in the words of the reader's Allegiance (navigation.js, data-theme).
+  const RANKS = {
+    dark: ['Youngling', 'Initiate', 'Padawan', 'Senior Padawan', 'Knight', 'Sentinel', 'Guardian', 'Master'],
+    light: ['Cadet', 'Trooper', 'Corporal', 'Sergeant', 'Lieutenant', 'Captain', 'Major', 'Commander'],
+    sepia: ['0', '500', '1,500', '3,000', '5,000', '8,000', '12,000', '20,000'],
+  };
+  const allegiance = () => (RANKS[document.documentElement.dataset.theme] ? document.documentElement.dataset.theme : 'sepia');
+  const rankAt = () => decks.filter(d => saved.decks[d.key]).length;
+  const rankName = n => {
+    const list = RANKS[allegiance()];
+    return n >= decks.length ? list.at(-1) : list[Math.min(n, list.length - 2)];
+  };
+  const rankNews = n => (allegiance() === 'sepia' ? `Your bounty is now ${rankName(n)}` : `You are now ${/^[AEIOU]/.test(rankName(n)) ? 'an' : 'a'} ${rankName(n)}`);
+  function showRank() {
+    const n = rankAt();
+    rankLine.textContent = `${allegiance() === 'sepia' ? 'Bounty' : 'Rank'}: ${rankName(n)} · ${n} of ${decks.length} decks finished`;
+  }
+  new MutationObserver(showRank).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+
+  // Text size and sound, remembered in this browser ("ttfl-flashcards-look").
+  const LOOK = 'ttfl-flashcards-look';
+  const SIZES = [1, 1.15, 1.3, 1.5];
+  let look = { size: 0, sound: false };
+  try { look = { ...look, ...JSON.parse(storage?.getItem(LOOK)) }; } catch { /* unreadable: as new */ }
+  const showLook = () => {
+    look.size = Math.min(SIZES.length - 1, Math.max(0, Number(look.size) || 0));
+    game.style.setProperty('--fc-size', SIZES[look.size]);
+    find('.fc-smaller').disabled = look.size === 0;
+    find('.fc-larger').disabled = look.size === SIZES.length - 1;
+    find('.fc-sound').textContent = `Sound: ${look.sound ? 'on' : 'off'}`;
+    find('.fc-sound').setAttribute('aria-pressed', String(Boolean(look.sound)));
+    try { storage?.setItem(LOOK, JSON.stringify(look)); } catch { /* not remembered */ }
+  };
+  find('.fc-smaller').addEventListener('click', () => { look.size -= 1; showLook(); });
+  find('.fc-larger').addEventListener('click', () => { look.size += 1; showLook(); });
+  find('.fc-sound').addEventListener('click', () => { look.sound = !look.sound; showLook(); sound('ignite'); });
+
+  // Short sounds made in the browser (no recordings): a blade lighting, two blades meeting, and one dying down.
+  let audio = null;
+  function sound(kind) {
+    const Context = window.AudioContext || window.webkitAudioContext;
+    if (!look.sound || !Context) return;
+    audio ||= new Context();
+    audio.resume();
+    const t = audio.currentTime;
+    const [notes, length] = { ignite: [[[70, 130]], 0.5], balance: [[[110, 110], [165, 165], [220, 220]], 1.1], off: [[[120, 60]], 0.7] }[kind];
+    for (const [from, to] of notes) {
+      const tone = audio.createOscillator();
+      const level = audio.createGain();
+      tone.type = kind === 'balance' ? 'triangle' : 'sawtooth';
+      tone.frequency.setValueAtTime(from, t);
+      tone.frequency.exponentialRampToValueAtTime(to, t + length * 0.6);
+      level.gain.setValueAtTime(0.0001, t);
+      level.gain.exponentialRampToValueAtTime(kind === 'balance' ? 0.12 : 0.06, t + 0.05);
+      level.gain.exponentialRampToValueAtTime(0.0001, t + length);
+      tone.connect(level).connect(audio.destination);
+      tone.start(t);
+      tone.stop(t + length);
+    }
+  }
+  showLook();
+
   // The Deck menu: each deck with its best score once finished, then all decks, then the mistakes while there are any
   // (or while they are being played).
   function fillDecks() {
@@ -163,6 +245,7 @@
       ...(missed || mode === 'mistakes' ? [element('option', { value: 'mistakes', textContent: `Practise my mistakes (${missed})` })] : []),
     );
     if ([...deckSelect.options].some(option => option.value === value)) deckSelect.value = value;
+    showRank();
   }
 
   // Deals the chosen deck: where it was left, when resume is set and the deck hasn't changed since, else afresh.
@@ -214,23 +297,38 @@
     progress.textContent = `Card ${position + 1} of ${queue.length}`;
     prompt.textContent = card.prompt;
     rows.replaceChildren(...[...answer, ...distractors].sort((a, b) => a.localeCompare(b)).map(accountRow));
-    table.hidden = false;
+    rows.hidden = false;
     result.hidden = true;
-    checkButton.hidden = false;
+    answerBar.hidden = false;
     nextButton.hidden = true;
+    showAnswer();
     deal();
   }
 
+  // What the player has marked so far, in words beside Check answer and on the sabers.
+  const chosen = side => [...rows.querySelectorAll(`input[name="${side}"]:checked`)].map(input => input.value);
+  function showAnswer(warning = '') {
+    const debit = chosen('debit');
+    const credit = chosen('credit');
+    answerLine.classList.toggle('is-warning', Boolean(warning));
+    answerLine.textContent = warning || (debit.length || credit.length
+      ? `Debit: ${debit.join(' and ') || 'not chosen yet'}. Credit: ${credit.join(' and ') || 'not chosen yet'}.`
+      : 'Choose at least one debit and one credit.');
+    sabers(debit, credit);
+  }
+
   function accountRow(name) {
-    const row = element('tr');
+    const row = element('li');
     row.dataset.account = name;
-    row.append(element('th', { scope: 'row', textContent: name }));
+    row.setAttribute('role', 'group');
+    row.setAttribute('aria-label', name);
+    row.append(element('span', { className: 'fc-account-name', textContent: name }));
     for (const side of ['debit', 'credit']) {
       const input = element('input', { type: 'checkbox', name: side, value: name });
       input.setAttribute('aria-label', `${side === 'debit' ? 'Debit' : 'Credit'} ${name}`);
-      row.append(element('td', {}, input));
+      row.append(element('label', { className: 'fc-pick' }, input, element('span', { textContent: side === 'debit' ? 'Debit' : 'Credit' })));
     }
-    row.append(element('td', { className: 'fc-mark' }));
+    row.append(element('span', { className: 'fc-mark' }));
     return row;
   }
 
@@ -244,11 +342,10 @@
   }
 
   function check() {
-    const chosen = side => [...rows.querySelectorAll(`input[name="${side}"]:checked`)].map(input => input.value);
     const debit = chosen('debit');
     const credit = chosen('credit');
     if (!debit.length || !credit.length) {
-      showResult('is-warning', 'Choose at least one debit and one credit.');
+      showAnswer(debit.length ? 'Choose at least one credit too.' : credit.length ? 'Choose at least one debit too.' : 'Choose at least one debit and one credit first.');
       return;
     }
     const right = sameAccounts(debit, card.debit) && sameAccounts(credit, card.credit);
@@ -256,7 +353,7 @@
     if (right) correct += 1;
     score.textContent = `Score: ${correct} / ${answered}`;
 
-    for (const row of rows.rows) {
+    for (const row of rows.children) {
       const name = row.dataset.account;
       const expected = card.debit.includes(name) ? 'debit' : card.credit.includes(name) ? 'credit' : '';
       const picked = row.querySelector('input:checked')?.name || '';
@@ -264,15 +361,16 @@
       if (!expected && !picked) continue;
       const ok = expected === picked;
       row.classList.add(ok ? 'is-right' : 'is-wrong');
-      row.querySelector('.fc-mark').textContent = ok ? '✓' : expected ? `Should be ${expected}` : 'Not used';
+      row.querySelector('.fc-mark').textContent = ok ? '✓ Right' : expected ? `Should be ${expected}` : 'Not used';
     }
     showResult(
       right ? 'is-right' : 'is-wrong',
-      right ? 'Correct' : 'Not quite',
+      right ? 'Correct: the two sides balance' : 'Not quite',
       `Debit: ${card.debit.join(', ')}. Credit: ${card.credit.join(', ')}.`,
       card.explain,
     );
     post(card);
+    sabers(card.debit, card.credit, right ? 'is-balanced' : 'is-off');
 
     const record = saved.cards[card.key] || { right: 0, wrong: 0 };
     record[right ? 'right' : 'wrong'] += 1;
@@ -283,9 +381,9 @@
     fillDecks();
     noteSaved('');
 
-    checkButton.hidden = true;
+    answerBar.hidden = true;
     nextButton.hidden = false;
-    nextButton.focus();
+    toTop(result);
   }
 
   // A story deck's books. Each account's balance is kept on its own side: debits less credits for what the business
@@ -353,6 +451,7 @@
     const index = deck ? decks.indexOf(deck) : -1;
     const following = index >= 0 ? decks[index + 1] : null;
     delete saved.playing[mode];
+    const rankBefore = rankAt();
     const best = saved.decks[mode];
     if (mode !== 'mistakes' && answered && (!best || correct / answered > best.correct / best.answered)) {
       saved.decks[mode] = { correct, answered };
@@ -361,10 +460,14 @@
     const left = mistakes().length;
     progress.textContent = 'Deck complete';
     prompt.textContent = `You got ${correct} of ${answered} right.${mode === 'mistakes' ? (left ? ` ${left} still to practise.` : ' No mistakes left.') : ''}`;
-    table.hidden = true;
+    rows.hidden = true;
     rows.replaceChildren();
     result.hidden = true;
-    checkButton.hidden = true;
+    answerBar.hidden = true;
+    const now = rankAt();
+    const rose = now > rankBefore;
+    if (rose) showResult('is-right', rankNews(now));
+    sabers([], [], rose ? 'is-balanced' : '');
     if (following) {
       nextButton.textContent = `Next deck: ${following.title}`;
       nextButton.dataset.deck = String(index + 1);
@@ -378,7 +481,7 @@
     }
     fillDecks();
     nextButton.hidden = false;
-    nextButton.focus();
+    toTop(prompt);
     deal();
   }
 
@@ -387,8 +490,9 @@
     const input = event.target;
     if (!input.checked) return;
     const other = input.name === 'debit' ? 'credit' : 'debit';
-    input.closest('tr').querySelector(`input[name="${other}"]`).checked = false;
+    input.closest('li').querySelector(`input[name="${other}"]`).checked = false;
   });
+  rows.addEventListener('change', event => { showAnswer(); if (event.target.checked) sound('ignite'); });
 
   form.addEventListener('submit', event => {
     event.preventDefault();
@@ -408,15 +512,15 @@
       }
       start();
     }
-    if (card) prompt.focus();
+    if (card) toTop(prompt);
   });
   againButton.addEventListener('click', () => {
     start();
-    prompt.focus();
+    toTop(prompt);
   });
   find('.fc-restart').addEventListener('click', () => {
     start();
-    prompt.focus();
+    toTop(prompt);
   });
   find('.fc-forget').addEventListener('click', () => {
     if (!confirm(`Forget your scores, your mistakes and where you are in every deck${account ? ', here and in your Telegram account' : ''}?`)) return;
@@ -590,7 +694,7 @@
       : String(Math.max(0, decks.findIndex(d => d.key === saved.mode)));
     start(true);
   }
-  toolbar.hidden = false;
+  toolbar.hidden = duel.hidden = find('.fc-status').hidden = false;
   form.hidden = false;
   openLast();
   sync();

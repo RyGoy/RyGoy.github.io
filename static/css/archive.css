@@ -1222,11 +1222,37 @@ iframe.video-embed { border: 1px solid var(--line); }
 /* Flash card game (layouts/_default/flashcards.html, static/js/flashcards.js) */
 .flashcards { margin-bottom: 3rem; }
 .flashcards [hidden] { display: none !important; }
-.fc-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem 1.5rem; margin-bottom: 1.25rem; font-size: .9rem; color: var(--text-dim); }
-.fc-toolbar label { display: flex; align-items: center; gap: .6rem; max-width: 100%; }
-.fc-toolbar select { flex: 1 1 auto; min-width: 0; }
-.fc-score { margin: 0; font-variant-numeric: tabular-nums; }
-.fc-toolbar select, .fc-actions button { font: inherit; font-size: .9rem; color: var(--text); background: var(--bg-raised); border: 1px solid var(--line); padding: .45rem .9rem; max-width: 100%; }
+/* Sizes here are in em, so the player's A− and A+ (--fc-size, js/flashcards.js) scale the whole game. Buttons are at least 48px tall. */
+.flashcards { font-size: calc(1.125rem * var(--fc-size, 1)); }
+.fc-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem 1.5rem; margin-bottom: 1rem; }
+.fc-toolbar label { display: flex; flex-wrap: wrap; flex: 1 1 18rem; align-items: center; gap: .3rem .6rem; min-width: 0; max-width: 100%; }
+.fc-toolbar select { flex: 1 1 14rem; min-width: 0; }
+.fc-look, .fc-size { display: flex; gap: .5rem; }
+.fc-toolbar :is(select, button) { font: inherit; color: var(--text); background: var(--bg-raised); border: 1px solid var(--text-dim); padding: .4rem .9rem; min-height: 3rem; min-width: 3rem; max-width: 100%; }
+.fc-toolbar button { cursor: pointer; }
+.fc-toolbar button:disabled { opacity: .45; cursor: default; }
+.fc-toolbar button[aria-pressed="true"] { border-width: 2px; font-weight: 700; }
+.fc-status { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem 1.5rem; margin: 0 0 1rem; font-variant-numeric: tabular-nums; }
+/* The two sabers: debit's hilt at the left edge and credit's at the right, on a patch of night whatever the theme. */
+.fc-duel { margin-bottom: .75rem; scroll-margin-top: .5rem; color: #f2f5fa; background: radial-gradient(ellipse at 50% 40%, #1a2438, #05070d 75%); border: 1px solid #39445c; border-radius: 6px; overflow: hidden; }
+.fc-stage { position: relative; height: 5rem; }
+.fc-saber { position: absolute; top: 50%; left: 1rem; width: calc(50% - 1.1rem); height: .5rem; margin-top: -.25rem; transform-origin: 0 50%; transition: transform .5s ease-out, width .5s ease-out; }
+.fc-saber.is-credit { left: auto; right: 1rem; transform: translateY(0) rotate(0deg) translateX(-100%) scaleX(-1); transform-origin: 100% 50%; }
+.fc-saber::before { content: ""; position: absolute; left: 0; top: -.15rem; width: 3rem; height: .8rem; background: repeating-linear-gradient(90deg, #3b4048 0 .3rem, #8d949e .3rem .45rem) .9rem 0 / 1.2rem 100% no-repeat, linear-gradient(#d5d9df, #6c737d 55%, #3b4048); border-radius: 2px; }
+.fc-saber i { position: absolute; left: 3rem; right: 0; top: 0; bottom: 0; background: #fff; border-radius: 0 1rem 1rem 0; box-shadow: 0 0 .3rem .15rem var(--blade), 0 0 1.2rem .3rem var(--blade); transform: scaleX(0); transform-origin: 0 50%; opacity: 0; transition: transform .35s ease-out, opacity .1s; }
+.fc-saber.is-debit { --blade: #3d9bff; } .fc-saber.is-credit { --blade: #35d05f; }
+.has-debit .is-debit i, .has-credit .is-credit i { transform: none; opacity: 1; }
+.is-balanced .is-debit { width: calc(50% + 1rem); transform: translateY(1.1rem) rotate(calc(-1 * var(--cross, 4deg))); }
+.is-balanced .is-credit { width: calc(50% + 1rem); transform: translateY(1.1rem) rotate(var(--cross, 4deg)) translateX(-100%) scaleX(-1); }
+.fc-spark { position: absolute; left: 50%; top: 50%; width: 5rem; height: 5rem; margin: -2.9rem 0 0 -2.5rem; background: radial-gradient(circle, #fff 0 12%, #fff8 22%, transparent 65%); opacity: 0; transform: scale(.3); transition: opacity .3s .35s, transform .4s .35s; }
+.is-balanced .fc-spark { opacity: .9; transform: none; }
+.is-off .fc-saber i { animation: fc-flicker 1.2s ease-in-out; }
+@keyframes fc-flicker { 0%, 100% { opacity: 1; } 25% { opacity: .15; } 50% { opacity: .9; } 75% { opacity: .3; } }
+@media (prefers-reduced-motion: reduce) { .fc-saber, .fc-saber i, .fc-spark { transition: none; animation: none !important; } }
+.fc-sides { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 0; padding: 0 1rem .7rem; }
+.fc-sides div:last-child { text-align: right; }
+.fc-sides dt { font-weight: 700; }
+.fc-sides dd { margin: 0; overflow-wrap: anywhere; }
 /* The card is a cream index card on a small stack, so the game stands apart from the dark archive
    panels: a red rule under the column headings, blue ruled lines between the accounts. */
 .fc-card {
@@ -1241,60 +1267,81 @@ iframe.video-embed { border: 1px solid var(--line); }
 .fc-card :focus-visible { outline-color: var(--card-rule); outline-offset: 3px; }
 .fc-progress, .fc-books-title { font-family: var(--display); font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--card-rule); }
 .fc-actions { display: flex; flex-wrap: wrap; gap: .75rem; }
-.fc-actions button { cursor: pointer; color: var(--card); background: var(--card-ink); border: 0; border-radius: 3px; padding: .55rem 1.2rem; }
+.fc-actions button { min-height: 3.25rem; font: inherit; font-weight: 700; cursor: pointer; color: var(--card); background: var(--card-ink); border: 0; border-radius: 3px; padding: .6rem 1.6rem; }
+.fc-after { margin-bottom: 1.5rem; }
+.fc-after:not(:has(> :not([hidden]))) { display: none; }
+/* The answer in words and its button stay at the foot of the screen while the accounts scroll. */
+.fc-answer-bar { position: sticky; bottom: 0; z-index: 2; align-items: center; justify-content: space-between; margin-inline: -.75rem; padding: .75rem; background: var(--card); border-top: 2px solid var(--card-line); }
+/* Its top edge is a small pair of blades, lit with the sabers above, which may have scrolled away. */
+.fc-answer-bar::before, .fc-answer-bar::after { content: ""; position: absolute; top: -4px; width: 50%; height: 5px; border-radius: 3px; background: var(--blade); box-shadow: 0 0 .5rem var(--blade); transform: scaleX(0); transition: transform .35s ease-out; }
+.fc-answer-bar::before { left: 0; transform-origin: 0 50%; --blade: #3d9bff; }
+.fc-answer-bar::after { right: 0; transform-origin: 100% 50%; --blade: #35d05f; }
+.has-debit ~ .fc-card .fc-answer-bar::before, .has-credit ~ .fc-card .fc-answer-bar::after { transform: none; }
+@media (max-height: 36rem) { .fc-answer-bar { position: relative; } }
+@media (prefers-reduced-motion: reduce) { .fc-answer-bar::before, .fc-answer-bar::after { transition: none; } }
+.fc-answer { flex: 1 1 16rem; margin: 0; }
+.fc-answer.is-warning { font-weight: 700; color: var(--card-wrong); }
 .fc-actions button:hover { background: var(--accent-deep-62-shadow); }
-.fc-prompt { font-size: clamp(1.45rem, 3vw, 2rem); font-weight: 600; margin-bottom: 1.5rem; }
-.fc-prompt:focus { outline: none; }
-.fc-accounts { width: 100%; border-collapse: collapse; margin-bottom: 1.5rem; font-size: .95rem; }
-.fc-accounts th, .fc-accounts td { padding: .45rem .5rem; border-bottom: 1px solid var(--card-line); text-align: left; font-weight: 400; }
-.fc-accounts thead th { font-family: var(--display); font-size: .85rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--card-muted); border-bottom: 2px solid var(--card-rule); }
-.fc-accounts thead th:nth-child(2), .fc-accounts thead th:nth-child(3), .fc-accounts td:nth-child(2), .fc-accounts td:nth-child(3) { width: 5.5rem; text-align: center; }
-.fc-accounts input { width: 1.15rem; height: 1.15rem; margin: 0; vertical-align: middle; accent-color: var(--card-ink); cursor: pointer; }
-.fc-accounts input:disabled { cursor: default; }
-.fc-mark { width: 7.5rem; font-size: .8rem; color: var(--card-muted); }
-/* Phones: narrower Debit/Credit/mark columns so the answer table, and the card, fit the screen. */
+.fc-prompt { font-family: var(--body); font-size: 1.4em; font-weight: 600; line-height: 1.4; letter-spacing: normal; margin-bottom: 1.25rem; }
+.fc-card { scroll-margin-top: .5rem; }
+.fc-progress { font-size: .9em; }
+.fc-prompt:focus, .fc-result:focus { outline: none; }
+.fc-accounts { margin: 0 0 1rem; padding: 0; list-style: none; }
+.fc-accounts li { display: grid; grid-template-columns: minmax(0, 1fr) 7em 7em; align-items: center; gap: .3rem .6rem; padding: .45rem .5rem; border-bottom: 1px solid var(--card-line); }
+.fc-account-name { font-size: 1.05em; }
+.fc-pick { position: relative; display: flex; align-items: center; justify-content: center; min-height: 3rem; border: 2px solid var(--card-muted); border-radius: 4px; background: #fffaf0; cursor: pointer; user-select: none; }
+.fc-pick input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: inherit; }
+.fc-pick:hover { border-color: var(--card-ink); }
+.fc-pick:has(:checked) { color: #fff; font-weight: 700; border-color: transparent; background: #14508c; }
+.fc-pick:has([name="credit"]:checked) { background: #1c6130; }
+.fc-pick:has(:checked) span::before { content: "✓ "; }
+.fc-pick:has(:focus-visible) { outline: 3px solid var(--card-rule); outline-offset: 2px; }
+.fc-pick:has(:disabled) { cursor: default; }
+.fc-pick:has(:disabled:not(:checked)) { visibility: hidden; }
+.fc-mark { grid-column: 1 / -1; font-weight: 700; }
+.fc-mark:empty { display: none; }
 @media (max-width: 42rem) {
   /* Each card deals in from the right (js/flashcards.js); keep that from scrolling the page sideways. */
   .flashcards { overflow-x: clip; overflow-clip-margin: 1rem; }
-  .fc-card { margin-right: .6rem; padding-inline: 1rem; }
-  .fc-accounts { font-size: .88rem; }
-  .fc-accounts th, .fc-accounts td { padding: .4rem .3rem; }
-  .fc-accounts thead th { font-size: .72rem; letter-spacing: .06em; }
-  .fc-accounts thead th:nth-child(2), .fc-accounts thead th:nth-child(3), .fc-accounts td:nth-child(2), .fc-accounts td:nth-child(3) { width: 3.4rem; }
-  .fc-mark { width: 4.5rem; font-size: .75rem; }
+  .fc-accounts li { grid-template-columns: 1fr 1fr; padding-inline: 0; }
+  .fc-account-name { grid-column: 1 / -1; font-weight: 600; }
+  .fc-card { margin-right: .6rem; padding-inline: 1rem; box-shadow: .3rem .3rem 0 -1px #d2c6aa, .6rem .6rem 0 -2px #b3a688, 0 1rem 2rem #000b; }
+  .fc-stage { height: 4rem; --cross: 7deg; }
+  .fc-answer-bar { gap: .4rem; padding-block: .6rem .5rem; }
+  .fc-answer { flex-basis: 100%; line-height: 1.35; }
+  .fc-check, .fc-next, .fc-again { width: 100%; }
 }
-.fc-accounts .is-right th, .fc-accounts .is-right .fc-mark { color: var(--card-right); }
-.fc-accounts .is-wrong th, .fc-accounts .is-wrong .fc-mark { color: var(--card-wrong); }
-.fc-accounts .is-right .fc-mark, .fc-accounts .is-wrong .fc-mark { font-weight: 600; }
+.fc-accounts .is-right :is(.fc-account-name, .fc-mark) { color: var(--card-right); }
+.fc-accounts .is-wrong :is(.fc-account-name, .fc-mark) { color: var(--card-wrong); }
 .fc-result { margin-bottom: 1.5rem; padding: 1rem 1.25rem; border-left: 3px solid var(--card-muted); background: var(--bg-raised-a05); }
 .fc-result p { margin-bottom: .4rem; }
 .fc-result p:last-child { margin-bottom: 0; }
 .fc-result.is-right { border-color: var(--card-right); }
 .fc-result.is-wrong { border-color: var(--card-wrong); }
-.fc-verdict { font-family: var(--display); font-size: 1.4rem; font-weight: 700; }
+.fc-verdict { font-family: var(--body); font-size: 1.3em; font-weight: 700; }
 /* The page's title picture (front matter image, layouts/_default/flashcards.html). */
 .fc-title-image { display: block; width: 100%; height: auto; margin: 0 0 1.5rem; border: 1px solid var(--line); }
 /* A story deck's books (js/flashcards.js), a second index card under the question: what the business has, against
    what it owes and its owner's stake, each account's change from the last answer marked, and the two totals. */
 .fc-books { padding-block: 1.5rem; }
-.fc-books-title { margin-bottom: 1rem; font-size: .85rem; }
+.fc-books-title { margin-bottom: 1rem; font-size: .9em; }
 .fc-books-sides { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
 @media (max-width: 42rem) { .fc-books-sides { grid-template-columns: 1fr; gap: 1rem; } }
 .fc-books-side { display: flex; flex-direction: column; }
 .fc-books-heading { margin: 0 0 .4rem; padding-bottom: .3rem; font-family: var(--display); font-weight: 700; border-bottom: 2px solid var(--card-rule); }
-.fc-books h3 { margin: .5rem 0 .2rem; font-family: inherit; font-size: .75rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--card-muted); }
+.fc-books h3 { margin: .5rem 0 .2rem; font-family: inherit; font-size: .9em; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--card-muted); }
 .fc-books ul { margin: 0; padding: 0; list-style: none; }
 .fc-books li { display: flex; gap: .5rem; padding: .25rem .35rem; border-bottom: 1px solid var(--card-line); font-variant-numeric: tabular-nums; }
 .fc-books li > :first-child { flex: 1; }
 .fc-books li.is-changed { background: color-mix(in srgb, var(--card-rule) 12%, transparent); font-weight: 600; }
-.fc-books-change { font-size: .8rem; color: var(--card-rule); align-self: center; }
+.fc-books-change { font-size: .9em; color: var(--card-rule); align-self: center; }
 .fc-books-amount { min-width: 4rem; text-align: right; }
 .fc-books-empty { margin: .25rem .35rem; font-style: italic; color: var(--card-muted); }
 .fc-books-total { display: flex; justify-content: space-between; margin: auto 0 0; padding: .45rem .35rem 0; border-top: 2px solid var(--card-ink); font-weight: 700; font-variant-numeric: tabular-nums; }
-.fc-books-check { margin: 1rem 0 0; font-size: .95rem; color: var(--card-muted); }
-.fc-saved { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; margin-top: 1.25rem; font-size: .85rem; color: var(--text-dim); }
+.fc-books-check { margin: 1rem 0 0; color: var(--card-muted); }
+.fc-saved { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; margin-top: 1.25rem; font-size: .95em; color: var(--text-dim); }
 .fc-saved-note { flex: 1 1 16rem; margin: 0; }
-.fc-saved button { cursor: pointer; font: inherit; color: var(--text); background: transparent; border: 1px solid var(--line); padding: .3rem .75rem; }
+.fc-saved button { cursor: pointer; font: inherit; color: var(--text); background: transparent; border: 1px solid var(--text-dim); padding: .5rem 1rem; min-height: 3rem; }
 .fc-saved button:hover { background: var(--bg-raised); }
 .fc-account { flex: 1 1 100%; display: grid; gap: .5rem; border-top: 1px solid var(--line); padding-top: .75rem; }
 .fc-account p { margin: 0; }
@@ -1305,14 +1352,6 @@ iframe.video-embed { border: 1px solid var(--line); }
 .fc-account-privacy { font-size: .78rem; }
 .is-right > .fc-verdict { color: var(--card-right); }
 .is-wrong > .fc-verdict { color: var(--card-wrong); }
-@media (max-width: 42rem) {
-  .fc-card { margin-right: .6rem; box-shadow: .3rem .3rem 0 -1px #d2c6aa, .6rem .6rem 0 -2px #b3a688, 0 1rem 2rem #000b; }
-  .fc-accounts { font-size: .88rem; }
-  .fc-accounts th, .fc-accounts td { padding-inline: .3rem; }
-  .fc-accounts thead th:nth-child(2), .fc-accounts thead th:nth-child(3), .fc-accounts td:nth-child(2), .fc-accounts td:nth-child(3) { width: 3.4rem; }
-  .fc-accounts thead th { font-size: .72rem; letter-spacing: .04em; }
-  .fc-mark { width: 5.5rem; }
-}
 
 /* First-visit terms pop-up (static/js/terms-gate.js) */
 html:has(.terms-gate[open]) { overflow: hidden; }

@@ -35,10 +35,7 @@
   <p class="eyebrow"><a href="{{ .Parent.RelPermalink }}">{{ .Parent.Title }}</a></p>
   <h1>{{ .Title }}</h1>
   {{ with .Params.author }}<p class="article-author">{{ . }}</p>{{ end }}
-  {{ with .Params.image }}{{ $size := imageConfig (printf "static%s" .) }}
-  <img class="fc-title-image" src="{{ . | relURL }}" width="{{ $size.Width }}" height="{{ $size.Height }}" alt="{{ $.Params.image_alt }}">
-  {{ end }}
-  {{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
+  <p>Read the card. Press Debit or Credit beside each account that changes, then press Check answer. There is no time limit.</p>
 </header>
 {{/* With params.telegram.accounts (the bot's address, wherever it runs: docs/hosting.md) and the bot's username, players can
      sign in with Telegram to keep their progress on every device and get reminders (js/flashcards.js). */}}
@@ -47,21 +44,30 @@
   <noscript><p>The flash card game needs JavaScript.</p></noscript>
   <div class="fc-toolbar" hidden>
     <label>Deck <select class="fc-deck"></select></label>
-    <p class="fc-score" aria-live="polite"></p>
+    <div class="fc-look">
+      <span class="fc-size" role="group" aria-label="Text size"><button type="button" class="fc-smaller" aria-label="Smaller text">A−</button><button type="button" class="fc-larger" aria-label="Larger text">A+</button></span>
+      <button type="button" class="fc-sound" aria-pressed="false">Sound: off</button>
+    </div>
   </div>
+  {{/* Balance the Force: a lightsaber for each side of the entry (js/flashcards.js, "The sabers"), debit on the left and
+       credit on the right. The words beneath say the same as the blades. */}}
+  <div class="fc-duel" hidden>
+    <div class="fc-stage" aria-hidden="true"><span class="fc-saber is-debit"><i></i></span><span class="fc-saber is-credit"><i></i></span><b class="fc-spark"></b></div>
+    <dl class="fc-sides"><div><dt>Debit</dt><dd class="fc-side-debit"></dd></div><div><dt>Credit</dt><dd class="fc-side-credit"></dd></div></dl>
+  </div>
+  <p class="fc-status" hidden><span class="fc-rank"></span><span class="fc-score" aria-live="polite"></span></p>
   <form class="fc-card" hidden>
     <p class="eyebrow fc-progress"></p>
     <h2 class="fc-prompt" tabindex="-1"></h2>
-    <table class="fc-accounts">
-      <caption class="sr-only">Mark each account as a debit, a credit, or neither</caption>
-      <thead><tr><th scope="col">Account</th><th scope="col">Debit</th><th scope="col">Credit</th><th scope="col"><span class="sr-only">Result</span></th></tr></thead>
-      <tbody></tbody>
-    </table>
-    <div class="fc-result" aria-live="polite" hidden></div>
-    <div class="fc-actions">
-      <button type="submit" class="fc-check">Check answer</button>
+    <div class="fc-result" tabindex="-1" hidden></div>
+    <div class="fc-actions fc-after">
       <button type="button" class="fc-next" hidden>Next card</button>
       <button type="button" class="fc-again" hidden>Play again</button>
+    </div>
+    <ul class="fc-accounts" aria-label="Accounts"></ul>
+    <div class="fc-actions fc-answer-bar">
+      <p class="fc-answer" aria-live="polite"></p>
+      <button type="submit" class="fc-check">Check answer</button>
     </div>
   </form>
   {{/* A story deck's books: what the business has, against what it owes and its equity holder's stake, after each answer. */}}
@@ -92,6 +98,13 @@
     {{ end }}
   </div>
 </div>
+<section class="reading-column fc-about" aria-labelledby="fc-about">
+  <h2 id="fc-about">About the game</h2>
+  {{ with .Params.image }}{{ $size := imageConfig (printf "static%s" .) }}
+  <img class="fc-title-image" src="{{ . | relURL }}" width="{{ $size.Width }}" height="{{ $size.Height }}" alt="{{ $.Params.image_alt }}">
+  {{ end }}
+  {{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
+</section>
 <div class="reading-column">{{ partial "cc-license.html" . }}</div>
 <script type="application/json" id="fc-data">{{ $decks | jsonify | safeJS }}</script>
 <script src="{{ "js/flashcards.js" | relURL }}" defer></script>
