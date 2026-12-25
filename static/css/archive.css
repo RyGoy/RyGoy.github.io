@@ -794,10 +794,11 @@ instead of stopping at them. */
 .led-colon { animation: led-colon-blink 1s steps(1, end) infinite; }
 @keyframes led-colon-blink { 50% { opacity: .15; } }
 @media (prefers-reduced-motion: reduce) { .led-colon { animation: none; } }
-/* The motto between the home page's header and its main picture (layouts/index.html). Bronze in every theme, a deeper one on
-   Trooper's pale ground so it reads. */
-.home-quote { --bronze: #dc9857; position: relative; margin: 1.25rem auto 0; padding: .5rem 0 .25rem; text-align: center; }
-:root[data-theme="light"] .home-quote { --bronze: #8a5220; }
+/* The motto, between the home page's header and its main picture (layouts/index.html) and in every page's footer.
+   Bronze in every theme, a deeper one on Trooper's pale ground so it reads. */
+:root { --bronze: #dc9857; }
+:root[data-theme="light"] { --bronze: #8a5220; }
+.home-quote { position: relative; margin: 1.25rem auto 0; padding: .5rem 0 .25rem; text-align: center; }
 /* A wide bronze glow behind the motto. */
 .home-quote::before { content: ""; position: absolute; inset: 0 10%; z-index: -1; pointer-events: none; background: radial-gradient(ellipse at 50% 60%, color-mix(in srgb, var(--bronze) 12%, transparent), transparent 70%); }
 .home-quote blockquote { margin: 0; font-family: var(--display); font-weight: 700; text-transform: uppercase; letter-spacing: .32em; font-size: clamp(1.1rem, 2.4vw, 2rem); line-height: 1.1; white-space: nowrap; padding-left: .32em; animation: motto-in 1.6s cubic-bezier(.2, .7, .2, 1) .3s both; }
@@ -807,8 +808,8 @@ instead of stopping at them. */
    spacing. All still under reduced motion. */
 @keyframes motto-in { from { opacity: 0; letter-spacing: .7em; filter: blur(4px); } to { opacity: 1; letter-spacing: .32em; filter: none; } }
 @media (prefers-reduced-motion: reduce) { .home-quote blockquote { animation: none; } }
-.footer-motto { margin: .4rem 0 .2rem; font-family: var(--display); font-weight: 700; text-transform: uppercase; letter-spacing: .3em; font-size: 1.35rem; text-shadow: 0 0 .8rem color-mix(in srgb, var(--accent) 45%, transparent); }
-.footer-motto a { color: var(--accent); text-decoration: none; }
+.footer-motto { margin: .4rem 0 .2rem; font-family: var(--display); font-weight: 700; text-transform: uppercase; letter-spacing: .3em; font-size: 1.35rem; text-shadow: 0 0 .8rem color-mix(in srgb, var(--bronze) 45%, transparent); }
+.footer-motto a { color: var(--bronze); text-decoration: none; }
 .footer-motto a:hover, .footer-motto a:focus-visible { color: var(--text-bright); }
 .home-quote figcaption { margin-top: .6rem; font-size: .8rem; letter-spacing: .18em; text-transform: uppercase; color: var(--bronze); }
 .home-quote figcaption a { color: inherit; text-decoration: none; }
