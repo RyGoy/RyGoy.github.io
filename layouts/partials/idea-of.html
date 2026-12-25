@@ -1,0 +1,4 @@
+{{- /* The idea a page stands for (partials/ideas.html), or false. Context: the page. */ -}}
+{{- $idea := false }}{{ $here := .RelPermalink -}}
+{{- range partialCached "ideas.html" "all" }}{{ if eq .page.RelPermalink $here }}{{ $idea = . }}{{ end }}{{ end -}}
+{{- return $idea -}}

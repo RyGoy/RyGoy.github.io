@@ -26,6 +26,7 @@
   const more = $('.poster-filter-more');
   const none = $('.poster-filter-none');
   const status = $('.poster-filter-status');
+  const only = counts.has(panel.dataset.person) && panel.parentElement.querySelector('.poster-filter-author');
   const element = (tag, props, ...children) => {
     const node = Object.assign(document.createElement(tag), props);
     node.append(...children);
@@ -34,12 +35,29 @@
 
   const visible = (name) => !selected.size || (mode === 'only' ? selected.has(name) : !selected.has(name));
 
+  // Comments only: with a filter on, each comment shown has a button that clears it and shows the comment among the rest.
+  const inContext = (entry) => {
+    const footer = entry.querySelector('.entry-footer') || entry;
+    if (footer.querySelector('.show-in-context')) return;
+    const button = element('button', { type: 'button', className: 'show-in-context' }, 'Show in context');
+    button.addEventListener('click', () => {
+      selected.clear();
+      update();
+      location.hash = entry.id;
+      entry.scrollIntoView({ block: 'center' });
+    });
+    footer.append(button);
+  };
+
   const applyFilter = () => {
     let shown = 0;
     for (const entry of entries) {
       entry.hidden = !visible(entry.dataset.author);
       if (!entry.hidden) shown += 1;
+      if (!entry.hidden && selected.size && noun === 'comments') inContext(entry);
     }
+    document.documentElement.classList.toggle('is-filtered', selected.size > 0);
+    if (only) only.setAttribute('aria-pressed', String(mode === 'only' && selected.size === 1 && selected.has(panel.dataset.person)));
     // Volume pages and Most Discussed: hide sections (months, places) left empty, and their links in the index.
     for (const section of document.querySelectorAll('.month-section')) {
       section.hidden = !entries.some((entry) => !entry.hidden && section.contains(entry));
@@ -56,8 +74,11 @@
     next.delete('mode');
     for (const name of selected) next.append('poster', name);
     if (selected.size && mode === 'hide') next.set('mode', 'hide');
+    const address = next.toString();
+    history.replaceState(history.state, '', `${location.pathname}${address ? `?${address}` : ''}${location.hash}`);
+    if (noun === 'comments') return;
+    next.delete('sort'); // the order of the posts (volume-sort.js) stays with its volume
     const query = next.toString();
-    history.replaceState(null, '', `${location.pathname}${query ? `?${query}` : ''}${location.hash}`);
     for (const link of document.querySelectorAll('.volume-pagination a:not([href*="#"])')) {
       link.dataset.href ??= link.getAttribute('href');
       link.setAttribute('href', `${link.dataset.href}${query ? `?${query}` : ''}`);
@@ -122,6 +143,22 @@
   });
   more.addEventListener('click', () => { expanded = !expanded; renderList(); });
   $('.poster-filter-clear').addEventListener('click', () => { selected.clear(); search.value = ''; update(); });
+
+  // The button beside the panel: only the replies of the post's own author, or everyone's again.
+  if (only) {
+    only.hidden = false;
+    only.addEventListener('click', () => {
+      const on = only.getAttribute('aria-pressed') !== 'true';
+      selected.clear();
+      mode = 'only';
+      panel.querySelector('input[value="only"]').checked = true;
+      if (on) selected.add(panel.dataset.person);
+      update();
+    });
+  }
+  // A link to an entry that the filter hides (thread.js), and rows put in another order (volume-sort.js).
+  document.addEventListener('poster-filter:clear', () => { selected.clear(); update(); });
+  document.addEventListener('entries-moved', applyFilter);
 
   panel.hidden = false;
   panel.open = selected.size > 0;

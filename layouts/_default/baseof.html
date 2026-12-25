@@ -25,13 +25,19 @@
   {{ if eq .Section "articles" }}{{ $navigationKey = .CurrentSection.RelPermalink }}{{ end }}
   {{/* Pages at the top level (/search/, /terms/) have no section of their own: key them by address. */}}
   {{ if and (eq .Section "") (not .IsHome) }}{{ $navigationKey = .RelPermalink }}{{ end }}
+  {{/* The Star Wars design's sidebar tells the lessons and flash cards from the rest of Accounting. */}}
+  {{ if eq .Section "accounting" }}{{ $navigationKey = .RelPermalink }}{{ end }}
+  {{/* A section's own page is marked in the sidebar as the page the reader is on. */}}
+  {{ if and .IsSection (in (slice "articles" "library") .Section) }}{{ $navigationKey = printf "%s own" .RelPermalink }}{{ end }}
+  {{/* An idea's page (data/ideas.toml) is marked in the sidebar's Ideas; its section's other pages are not. */}}
+  {{ if partial "idea-of.html" . }}{{ $navigationKey = printf "%s idea" .RelPermalink }}{{ end }}
   {{ partialCached "navbar.html" . $navigationKey }}
   <div class="site-shell">
     <header class="masthead">
       <a href="{{ site.Home.RelPermalink }}">The Tender For Law</a>
-      {{ if not .IsHome }}{{ partial "breadcrumbs.html" . }}{{ end }}
       {{ partialCached "language-switch.html" . }}
     </header>
+    {{ if not .IsHome }}{{ partial "breadcrumbs.html" . }}{{ end }}
     <main id="main" tabindex="-1">{{ block "main" . }}{{ end }}</main>
     {{ partialCached "footer.html" . }}
     {{ if .IsNode }}<a class="back-to-top" href="#main"><span aria-hidden="true">↑</span> Back to top</a>{{ end }}

@@ -1,0 +1,10 @@
+{{- /* Under a post's title: how many comments, from how many people, over which dates. A few comments recovered from the
+       Anthology have no date, or no name, and are only counted. Context: the comments (partials/anthology-comments.html). */ -}}
+{{- $people := slice }}{{ $times := slice -}}
+{{- range . -}}
+  {{- $name := "" }}{{ with .page }}{{ $name = .Params.from_name }}{{ else }}{{ $name = (partial "anthology-names.html" (dict "export" "" "printed" (.c.name | default ""))).main }}{{ end -}}
+  {{- with $name }}{{ $people = $people | append . }}{{ end -}}
+  {{- with .time }}{{ $times = $times | append . }}{{ end -}}
+{{- end -}}
+{{- $people = len (uniq $people) }}{{ $n := len . -}}
+<p class="thread-summary" data-pagefind-ignore><a href="#comments">{{ lang.FormatNumber 0 $n }} {{ cond (eq $n 1) "comment" "comments" }}</a>{{ with $people }} from {{ . }} {{ cond (eq . 1) "person" "people" }}{{ end }}{{ with $times }}{{ $first := (time.AsTime (index . 0)).Format "Jan 2, 2006" }}{{ $last := (time.AsTime (index . (sub (len .) 1))).Format "Jan 2, 2006" }}, {{ $first }}{{ if ne $first $last }} to {{ $last }}{{ end }}{{ end }}</p>

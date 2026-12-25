@@ -1,6 +1,8 @@
 {{/* Filter the entries matched by .target (CSS selector) by who posted them. static/js/poster-filter.js builds
-     the list of names from the entries' data-author attributes; without JavaScript the panel stays hidden. */}}
-<details class="poster-filter" data-target="{{ .target }}" data-noun="{{ .noun }}" data-pagefind-ignore="all" hidden>
+     the list of names from the entries' data-author attributes; without JavaScript the panel stays hidden.
+     .author (optional, a post's author) adds a button to show only that person's entries. */}}
+{{ with .author }}<button type="button" class="poster-filter-author" aria-pressed="false" data-pagefind-ignore hidden>Only {{ . }}'s replies</button>{{ end }}
+<details class="poster-filter" data-target="{{ .target }}" data-noun="{{ .noun }}"{{ with .author }} data-person="{{ . }}"{{ end }} data-pagefind-ignore="all" hidden>
   <summary><span class="poster-filter-title">Filter by poster</span> <span class="poster-filter-status" aria-live="polite"></span></summary>
   <div class="poster-filter-body">
     <fieldset class="poster-filter-mode">

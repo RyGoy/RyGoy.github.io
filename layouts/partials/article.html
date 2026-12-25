@@ -18,13 +18,19 @@
       {{ $face := cond (isset $avatars $byline) $byline $folder }}
       {{ with .Params.author }}<p class="article-author">{{ partial "author-avatar.html" $face }}<span data-pagefind-filter="Author">{{ . }}</span></p>{{ end }}
       {{ with .Params.date }}<time datetime="{{ . }}">{{ (time.AsTime .).Format "Jan 02, 2006" }}</time>{{ end }}
-      {{ if $writing }}{{ partial "listen.html" . }}<button type="button" class="share-button" data-pagefind-ignore aria-live="polite">Share</button>{{ end }}
+      {{ if and $writing (gt .WordCount 400) }}<span class="reading-time">{{ .ReadingTime }} min read</span>{{ end }}
+      {{ if $writing }}{{ partial "listen.html" . }}<a class="copy-link" href="{{ .RelPermalink }}" data-pagefind-ignore aria-live="polite">Copy link</a><button type="button" class="share-button" data-pagefind-ignore aria-live="polite">Share</button>{{ end }}
     </div>{{ end }}
     {{ partial "page-emblem.html" . }}
     {{ if or .Params.tags .Params.categories }}<details class="article-metadata"><summary>Tags &amp; categories</summary>{{ range slice "tags" "categories" }}{{ with $.GetTerms . }}<p>{{ range $i, $term := . }}{{ if $i }} · {{ end }}<a href="{{ $term.RelPermalink }}">{{ upper $term.LinkTitle }}</a>{{ end }}</p>{{ end }}{{ end }}</details>{{ end }}
+    {{ if $writing }}{{ partial "article-contents.html" . }}{{ end }}
   </header>
+  {{/* Bills of Exchange is one of the ideas (data/ideas.toml) as well as an article. */}}
+  {{ $idea := partial "idea-of.html" . }}
+  {{ with $idea }}<div class="idea" data-pagefind-ignore>{{ partial "idea-top.html" . }}</div>{{ end }}
   <div class="prose">{{ partial "mention-links.html" (string .Content) | safeHTML }}</div>
   {{ partial "cc-license.html" . }}
+  {{ with $idea }}<div class="idea" data-pagefind-ignore>{{ partial "idea-more.html" . }}</div>{{ else }}{{ if $writing }}{{ partial "article-next.html" . }}{{ end }}{{ end }}
   {{ if $writing }}{{ partial "commentary-panel.html" . }}{{ end }}
 </article>
 {{ if $sidenotes }}<script src="{{ "js/sidenotes.js" | relURL }}" defer></script>{{ end }}

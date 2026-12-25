@@ -1,0 +1,5 @@
+{{ define "main" }}
+{{/* /ideas/: the ten ideas of data/ideas.toml. */}}
+<header class="page-heading"><p class="eyebrow">The Tender For Law</p><h1>{{ .Title }}</h1><div class="prose"><p>{{ .Description }}</p></div></header>
+{{ partial "idea-grid.html" "h2" }}
+{{ end }}

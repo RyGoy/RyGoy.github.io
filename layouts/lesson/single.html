@@ -8,4 +8,12 @@
 {{ partial "lesson-pager.html" (dict "page" . "where" "top") }}
 <div class="reading-column prose lesson">{{ partial "lesson-content.html" . }}</div>
 {{ partial "lesson-pager.html" (dict "page" . "where" "bottom") }}
+<nav class="reading-column read-next" aria-label="Read next">
+  <h2>Read next</h2>
+  <ul>
+    {{ partial "related-ideas.html" . }}
+    {{ with site.GetPage "/accounting/flashcards" }}<li><a href="{{ .RelPermalink }}">Practise with the {{ lower .LinkTitle }}</a></li>{{ end }}
+    {{ with site.GetPage "/ideas" }}<li><a href="{{ .RelPermalink }}">All ten ideas</a></li>{{ end }}
+  </ul>
+</nav>
 {{ end }}

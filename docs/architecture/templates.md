@@ -29,6 +29,12 @@ A few pages have their own layouts: the dictionary, concordance, search, flash c
 | `partials/anthology-*.html` | Printout copies and recovered comments. See [Anthology](anthology.md) |
 | `partials/archive-links.html`, `entry-photos.html`, `youtube-embeds.html` | Added material under posts and comments. See [Recovered records](recovered-records.md) |
 | `partials/poster-filter.html` | Filter by poster, on volumes and posts |
+| `partials/volume-list.html`, `volume-row.html` | A volume: one card per post, by month; the full text is on the post's page |
+| `static/js/book.js`, `_default/bookmarks.html` (volumes listed in `params.reading_view`) | The reading view: a volume as contents, numbered posts and comments in one column, bookmarks, citations and the reader's place, all kept in the visitor's browser |
+| `partials/thread-summary.html`, `date-jump.html`, `post-order.html` | A post's page: counts and dates, links to each day, posts before and after |
+| `partials/article-contents.html`, `article-next.html` | An article's contents list, and what to read next |
+| `partials/resume.html` (with `static/js/resume.js`) | "Continue reading" on the home page, kept in the visitor's browser only |
+| `partials/ideas.html`, `idea-*.html`, `related-ideas.html` | The ten ideas of `data/ideas.toml`: checked, then shown on their pages, on `/ideas/`, on the home page and under articles and lessons |
 
 ## Settings
 

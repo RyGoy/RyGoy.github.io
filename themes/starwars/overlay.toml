@@ -7,6 +7,14 @@ target = "layouts"
 [[module.mounts]]
 source = "layouts"
 target = "layouts"
+# Content: this file's list of mounts replaces config.toml's whole list, so the lessons (guide/lens) must be named here too.
+# Without these two the lessons are missing from the site.
+[[module.mounts]]
+source = "content"
+target = "content"
+[[module.mounts]]
+source = "guide/lens"
+target = "content/accounting/lens"
 # Static files: here the later mount wins, so a file in the design's static/ replaces the site's file at the same path
 # (images/seal.svg, the home page poster); its other files (stylesheet, fonts, pictures) are added beside the site's.
 [[module.mounts]]

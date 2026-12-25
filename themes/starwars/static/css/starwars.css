@@ -232,6 +232,12 @@
 }
 /* mixes: end */
 
+/* The words on an accent-coloured button, count or tag, readable in each theme (4.5 to 1 or better): the darkest shade on
+   Hunter's and Force's bright accents (Force's buttons stop at the accent, not darker), white on Trooper's black. */
+:root:is([data-theme], :not([data-theme])) { --shadow-68-accent-pale: var(--shadow); --shadow-70-accent-pale: var(--shadow); --shadow-72-accent: var(--shadow); }
+:root[data-theme="dark"] { --accent-64-accent-deep: var(--accent); }
+:root[data-theme="light"] { --shadow-68-accent-pale: #fff; --shadow-70-accent-pale: #fff; --shadow-72-accent: #fff; }
+
 /* The page: stars, with the theme's cool colour (--info) rising on the left and its second accent on the right. */
 body {
   background:
@@ -240,6 +246,8 @@ body {
     var(--stone), var(--bg);
   background-attachment: fixed;
 }
+/* The stars and specks stay on the home page: elsewhere they would lie behind the words. */
+body:not(.home) { --stone: linear-gradient(transparent, transparent); }
 h1, h2, h3, h4 { font-weight: 600; letter-spacing: .04em; }
 
 /* The sidebar: a command panel over its picture, veiled where the menus are and clear at the foot. */
@@ -345,10 +353,10 @@ body::after, .hero-copy::before, .sidebar::after, .site-footer::before, .site-fo
 }
 /* Hunter and Trooper: the Volumes button in the second accent, solid, white on it, and the chosen language in the
    accent, solid, in the page's colour on it. */
-:root:is([data-theme="light"], :not([data-theme])) .hero-links a:first-child { background: var(--accent-2); border-color: var(--accent-2); color: #fff; }
+:root:is([data-theme="light"], :not([data-theme])) .hero-links a:first-child:not(.hero-cdd) { background: var(--accent-2); border-color: var(--accent-2); color: #fff; }
 :root:is([data-theme="light"], :not([data-theme])) .language-switch button[aria-pressed="true"] { background: var(--accent); color: var(--bg); }
-/* Hunter: the switch sits over the header picture's pale sky, so it has the page's green behind it. */
-:root:not([data-theme]) .language-switch { background: color-mix(in srgb, var(--bg) 88%, transparent); }
+/* The switch sits over the header picture, so it has the page's colour behind it. */
+.language-switch { background: color-mix(in srgb, var(--bg) 88%, transparent); }
 
 /* The comment cards' relief (archive.css, "A relief pressed into every frame's face"): the bounty hunter's helmet
    belongs to Hunter here, in place of the Jolly Roger, and Force's cards are left plain. */
@@ -381,4 +389,82 @@ body::after, .hero-copy::before, .sidebar::after, .site-footer::before, .site-fo
     var(--arcade) 0 0 / 1.2rem 1.2rem repeat-x,
     linear-gradient(var(--bg) 0, color-mix(in srgb, var(--bg) 88%, transparent) 30%, color-mix(in srgb, var(--bg) 74%, transparent) 100%),
     var(--foot) / cover no-repeat, var(--bg);
+}
+
+/* The front door (layouts/partials/home-front.html, doors.html): what the site is, and three ways in. */
+.home .hero { min-height: 0; padding-block: 2rem; overflow: clip; }
+.home .hero-copy { max-width: 66rem; width: 100%; }
+.home .hero-seal { display: none; }
+.home .hero #site-title { font-size: clamp(2.1rem, 5vw, 4.2rem); margin-bottom: .9rem; }
+.hero .front-scale { margin-top: 1rem; font-size: .9rem; }
+.doors { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; text-align: left; }
+.door { display: flex; flex-direction: column; gap: .6rem; padding: 1.1rem 1.2rem; background: color-mix(in srgb, var(--bg) 90%, transparent); border: 1px solid var(--line); border-top: 2px solid var(--accent); }
+.door h2 { margin: 0; font-size: 1.15rem; letter-spacing: .06em; color: var(--text-bright); }
+.door p, .hero .door p { max-width: none; margin: 0; font-size: 1rem; line-height: 1.5; color: var(--text); text-align: left; }
+.door-ways { display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; margin-top: auto !important; }
+.door-ways a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+.door-ways .door-main, .door-search button { justify-content: center; min-height: 2.75rem; padding: .4rem 1.1rem; font: inherit; font-size: 1rem; font-weight: 600; text-decoration: none; cursor: pointer; border: 1px solid var(--accent-2); border-radius: 0; }
+.door-ways .door-main { color: #fff; background: var(--door-fill, var(--accent-2)); }
+.door-ways .door-main:hover { text-decoration: underline; }
+:root[data-theme="dark"] { --door-fill: #b3202f; }
+:root[data-theme="dark"] .door-ways .door-main { border-color: #b3202f; }
+.door-search { display: flex; }
+.door-search input { flex: 1; min-width: 0; min-height: 2.75rem; padding: .4rem .7rem; font: inherit; font-size: 1rem; color: var(--text); background: var(--bg); border: 1px solid var(--accent-deep); border-right: 0; border-radius: 0; }
+.door-search button { color: var(--text-bright); background: transparent; border-color: var(--accent-deep); }
+.error-page .doors { margin-top: 2rem; }
+:root .hero-copy .door :is(p, a, button) { text-shadow: none; }
+/* Force: the menus' red a shade lighter, to be read on their dark red. */
+:root[data-theme="dark"] .article-nav > .nav-heading { color: color-mix(in srgb, var(--accent) 88%, white); }
+.article-nav + .commentary-controls { margin-top: 1.5rem; }
+
+/* One idea to start with. */
+.one-idea { max-width: 46rem; margin: 2.5rem auto; padding: .5rem 1.5rem; background: var(--bg); border-left: 3px solid var(--accent-2); }
+.one-idea h2 { margin-bottom: .6rem; font-size: 1.6rem; }
+.one-idea blockquote { margin: 0 0 .5rem; font-size: clamp(1.3rem, 2.6vw, 1.75rem); line-height: 1.4; color: var(--text-bright); }
+.one-idea-source { font-size: .95rem; color: var(--text-dim); }
+.one-idea-next { display: flex; flex-wrap: wrap; gap: .4rem 1.5rem; margin: 0; }
+
+/* The volumes as a timeline: columns side by side on a wide page, rows on a narrow one (container width, as the
+   sidebar takes its share). */
+.volume-library { container-type: inline-size; }
+.timeline { display: grid; grid-template-columns: repeat(19, minmax(0, 1fr)); gap: .35rem; margin: 0; padding: 0; list-style: none; }
+.timeline a { display: grid; grid-template-rows: 11rem auto auto auto; gap: .3rem; height: 100%; padding: .3rem .1rem; text-align: center; text-decoration: none; }
+.timeline a:hover, .timeline a:focus-visible { background: var(--accent-a08); }
+.timeline-bar { grid-row: 1; align-self: end; height: max(3px, var(--share)); background: var(--accent); }
+.timeline a:hover .timeline-bar { background: var(--accent-2); }
+.timeline-name { grid-row: 2; font-family: var(--display); font-size: .85rem; font-weight: 700; color: var(--text-bright); }
+.timeline-dates, .timeline-count { font-size: .75rem; line-height: 1.3; color: var(--text-dim); }
+.timeline-more { margin-top: 1.25rem; }
+@container (max-width: 62rem) {
+  .timeline { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .timeline a { grid-template: auto / 3.2rem 8.5rem minmax(0, 1fr) 5rem; align-items: center; gap: .6rem; height: auto; min-height: 2.75rem; padding: .3rem .2rem; text-align: left; border-bottom: 1px solid var(--line); }
+  .timeline-name, .timeline-dates, .timeline-bar, .timeline-count { grid-row: 1; }
+  .timeline-dates { font-size: .9rem; }
+  .timeline-bar { grid-column: 3; align-self: center; width: max(3px, var(--share)); height: .7rem; }
+  .timeline-count { grid-column: 4; font-size: .9rem; text-align: right; }
+}
+
+@media (max-width: 67.999rem) {
+  .sidebar { padding-block: .8rem; }
+  .brand { margin-bottom: .7rem; }
+  .brand .seal { width: 2.4rem; height: 2.4rem; }
+  .navigation > summary, .navigation[open] > summary { top: .75rem; padding: .5rem; font-size: 1rem; }
+  .site-search { margin-bottom: 0; }
+  .site-search input { min-height: 2.75rem; font-size: 1rem; }
+  .sidebar li a { min-height: 2.75rem; align-items: center; }
+}
+/* The home page of a phone or tablet: its title and search are in the front door, so the header does not repeat them. */
+@media (max-width: 48rem) {
+  .home .site-search, .home .masthead > a { display: none; }
+  .home .brand { margin-bottom: 0; }
+  .home .masthead { min-height: 0; padding-block: .5rem; justify-content: flex-end; }
+  .home .hero { margin-top: .75rem; padding: 1rem 0; }
+  .home .hero-copy { padding-inline: .8rem; }
+  .home .hero-copy > :is(.hero-rule, .hero-exp, .hero-waves, .hero-saber) { margin-bottom: .6rem; }
+  .home .hero-copy > .hero-waves { margin-bottom: 1.3rem; }
+  .home .hero-copy > .hero-exp { max-width: 68%; margin-inline: auto; } /* room for its Play button */
+  .home { --stone: linear-gradient(transparent, transparent); } /* no margins here for the stars to lie in */
+  .home .hero #site-title { margin-bottom: .6rem; font-size: clamp(1.6rem, 7.4vw, 2.6rem); }
+  .doors { grid-template-columns: minmax(0, 1fr); gap: .6rem; }
+  .door { gap: .3rem; padding: .7rem .9rem; }
 }

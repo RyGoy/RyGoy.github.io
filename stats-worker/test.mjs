@@ -1,6 +1,7 @@
 // node test.mjs: the Worker against a stand-in for Cloudflare's GraphQL API.
 import assert from 'node:assert/strict';
-import worker, { query } from './worker.js';
+import { DatabaseSync } from 'node:sqlite';
+import worker, { query, CopyCounter } from './worker.js';
 
 const env = { CF_API_TOKEN: 'secret', ACCOUNT_ID: 'a'.repeat(32), SITE_TAG: 'b'.repeat(32) };
 let asked = 0;
@@ -63,4 +64,31 @@ assert.equal(mine.city, 'Toronto');
 assert.equal(mine.network, 'Example ISP');
 r = await worker.fetch(new Request('https://w/me', { headers: { Origin: 'https://elsewhere.example' } }), {});
 assert.equal(r.headers.get('Access-Control-Allow-Origin'), null);
+
+// The counts of copies saved and loaded: only the site's pages add to them, and only "save", "saved" or "load".
+const db = new DatabaseSync(':memory:');
+const sql = { exec: (q, ...v) => (/^SELECT/.test(q) ? db.prepare(q).all(...v) : db.prepare(q).run(...v)) };
+const object = new CopyCounter({ storage: { sql } });
+let allowed = true;
+const site = 'https://thetenderforlaw.com';
+const env2 = { COUNT_ORIGIN: site, COUNT_LIMIT: { limit: async () => ({ success: allowed }) }, COPIES: { idFromName: (n) => n, get: () => ({ fetch: (u, i) => object.fetch(new Request(u, i)) }) } };
+const press = async (body, origin = site, e = env2) => (await worker.fetch(new Request('https://w/count', { method: 'POST', body, headers: origin ? { Origin: origin } : {} }), e)).status;
+const read = async (range) => (await worker.fetch(new Request(`https://w/counts?range=${range}`), env2)).json();
+assert.deepEqual(await read('7d'), { range: '7d', save: { period: 0, all: 0 }, saved: { period: 0, all: 0 }, load: { period: 0, all: 0 } });
+assert.equal(await press('save'), 204);
+assert.equal(await press('save'), 204);
+assert.equal(await press('saved'), 204);
+assert.equal(await press('load'), 204);
+assert.equal(await press('save', 'http://127.0.0.1:8791'), 403);
+assert.equal(await press('save', null), 403);
+assert.equal(await press('other'), 400);
+assert.equal(await press('save'.repeat(5)), 400);
+allowed = false; assert.equal(await press('save'), 429); allowed = true;
+assert.equal(await press('save', site, {}), 403);
+// A press ten days ago is in 30 days and all time, not in 7.
+await object.fetch(new Request('https://c/', { method: 'POST', body: JSON.stringify({ kind: 'save', hour: new Date(Date.now() - 864e6).toISOString().slice(0, 13) }) }));
+assert.deepEqual(await read('1d'), { range: '1d', save: { period: 2, all: 3 }, saved: { period: 1, all: 1 }, load: { period: 1, all: 1 } });
+assert.equal((await read('7d')).save.period, 2);
+assert.equal((await read('30d')).save.period, 3);
+assert.equal((await worker.fetch(new Request('https://w/counts'), {})).status, 503);
 console.log('stats worker: all tests passed');

@@ -12,14 +12,22 @@ const flash = (button, text) => {
   button.flashTimer = setTimeout(() => { button.textContent = button.dataset.label; }, 2000);
 };
 
-// The page being visited; a Share button on a post or comment adds that entry's anchor (#entry-…),
-// so the link opens the current page at that entry.
-const shareUrl = (button) => {
-  const url = new URL(location.href);
-  const entry = button.closest('.archive-entry');
-  if (entry) url.hash = entry.id;
-  return url.href;
-};
+// The address on the "Copy link" beside the Share button: the article's, post's or comment's own.
+const shareUrl = (button) => (button.closest('.entry-footer') ?? button.parentElement).querySelector('.copy-link')?.href ?? location.href;
+
+// "Copy link" (partials/entry-tools.html, article.html) copies the address it points to. Where the browser can't copy, or the
+// click asks for a new tab or window, it stays an ordinary link.
+if (canCopy) {
+  document.addEventListener('click', (event) => {
+    const link = event.target.closest('.copy-link');
+    if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    navigator.clipboard.writeText(link.href).then(
+      () => flash(link, 'Link copied'),
+      () => flash(link, "Couldn't copy"),
+    );
+  });
+}
 
 if (canShare || canCopy) {
   document.documentElement.classList.add('can-share');

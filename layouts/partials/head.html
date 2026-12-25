@@ -26,6 +26,7 @@
 <script src="{{ "js/navigation.js" | relURL }}" defer></script>
 <script src="{{ "js/share.js" | relURL }}" defer></script>
 <script src="{{ "js/listen.js" | relURL }}" defer></script>
+{{ if not .IsHome }}<script src="{{ "js/resume.js" | relURL }}" defer></script>{{ end }}
 <script src="{{ "js/youtube-embed.js" | relURL }}" defer></script>
 <script src="{{ "js/ripple.js" | relURL }}" defer></script>
 <script src="{{ "js/musical-recap.js" | relURL }}" defer></script>

@@ -1,0 +1,12 @@
+{{- /* A contents list for an article of more than 1,200 words with at least three headings. Folded, so the article still
+       starts near the top. Context: the page. */ -}}
+{{- if gt .WordCount 1200 -}}
+{{- $items := slice -}}
+{{- range findRESubmatch `(?s)<h([2-3]) id="([^"]+)"[^>]*>(.*?)</h[2-3]>` (string .Content) }}{{ $items = $items | append (dict "level" (index . 1) "id" (index . 2) "text" (index . 3 | plainify)) }}{{ end -}}
+{{- if ge (len $items) 3 -}}
+<details class="article-contents-list" data-pagefind-ignore>
+  <summary>Contents</summary>
+  <ol>{{ range $items }}<li class="level-{{ .level }}"><a href="#{{ .id }}">{{ .text | htmlUnescape }}</a></li>{{ end }}</ol>
+</details>
+{{- end -}}
+{{- end -}}

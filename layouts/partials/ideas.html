@@ -1,0 +1,48 @@
+{{- /* The ideas of data/ideas.toml with every address and quote checked, in order; use via partialCached. Each: "data" (its
+       entry), "page", "lesson", "terms" (dictionary entries), "quotes" (dicts "text", "by", "date", "url", "kind"),
+       "articles", "threads", "books" (pages) and "other" (dicts "title", "url", "note"). */ -}}
+{{- $ideas := slice -}}
+{{- $squash := `\s+` -}}
+{{- range site.Data.ideas.ideas -}}
+  {{- $idea := . -}}
+  {{- $lists := dict -}}
+  {{- range $list := slice "articles" "threads" "books" -}}
+    {{- $pages := slice -}}
+    {{- range index $idea $list }}{{ $pages = $pages | append (partial "idea-target.html" (dict "at" . "idea" $idea.slug)).page }}{{ end -}}
+    {{- $lists = merge $lists (dict $list $pages) -}}
+  {{- end -}}
+  {{- $terms := slice -}}
+  {{- range .terms -}}
+    {{- $id := . -}}
+    {{- $found := where site.Data.dictionary "id" $id -}}
+    {{- if not $found }}{{ errorf "data/ideas.toml, %s: no term %q in data/dictionary.json" $idea.slug $id }}{{ end -}}
+    {{- range $found }}{{ $terms = $terms | append . }}{{ end -}}
+  {{- end -}}
+  {{- $quotes := slice -}}
+  {{- range .quotes -}}
+    {{- $quote := . -}}
+    {{- $target := partial "idea-target.html" (dict "at" .at "idea" $idea.slug) -}}
+    {{- with $target.page -}}
+      {{- /* Posts and comments keep their words in "message"; articles in their Markdown, less its bold and italics. */ -}}
+      {{- $post := isset .Params "message" -}}
+      {{- $source := .Params.message | default (replaceRE `[*\\]` "" .RawContent) -}}
+      {{- $source = replaceRE $squash " " $source -}}
+      {{- range split (replaceRE $squash " " $quote.text) " … " -}}
+        {{- if not (in $source .) }}{{ errorf "data/ideas.toml, %s: these words are not at %s: %s" $idea.slug $quote.at . }}{{ end -}}
+      {{- end -}}
+      {{- $quotes = $quotes | append (dict "text" $quote.text "url" $target.url
+            "by" (cond $post (.Params.from_name | default "A member") (.Params.author | default ""))
+            "date" (cond $post .Params.created_time .Params.date) "title" (cond $post "" .LinkTitle)) -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $other := slice -}}
+  {{- range .other_side -}}
+    {{- $target := partial "idea-target.html" (dict "at" .at "idea" $idea.slug) -}}
+    {{- $title := "" }}{{ with $target.page }}{{ $title = cond (isset .Params "message") (printf "%s's comment" .Params.from_name) .LinkTitle }}{{ end -}}
+    {{- $other = $other | append (dict "title" $title "url" $target.url "note" .note) -}}
+  {{- end -}}
+  {{- $ideas = $ideas | append (merge $lists (dict "data" $idea "terms" $terms "quotes" $quotes "other" $other
+        "page" (partial "idea-target.html" (dict "at" .page "idea" .slug)).page
+        "lesson" (partial "idea-target.html" (dict "at" .lesson "idea" .slug)).page)) -}}
+{{- end -}}
+{{- return $ideas -}}

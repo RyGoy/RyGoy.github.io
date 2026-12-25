@@ -1,0 +1,17 @@
+{{- /* The line under a post, comment or volume card: "Copy link" (its own address; static/js/share.js copies it, and without
+       JavaScript it is an ordinary link to it), Share, its Unique ID with the export's details, and, beside a name with a
+       Facebook link, "Notify admin of mistake" (the commentary bot's "Ask a question", partials/commentary-links.html).
+       On a volume's cards ("brief") the ID alone: the rest is on the post's page.
+       Context: dict "url", "id", "name", "brief", and "page" (none for a comment recovered from the Anthology).
+       In the reading view "place" is its number ("Post 12, comment 4"): shown first, with Bookmark (static/js/book.js), and all
+       but Copy link goes under "More", with Copy citation and "copy", the printed copy. */ -}}
+{{- $links := "" }}{{ if and .page .name (not .brief) }}{{ if index (site.Data.facebook_profiles | default dict) .name }}{{ $links = partial "commentary-links.html" .page }}{{ end }}{{ end -}}
+{{- with .place }}<span class="entry-place" data-pagefind-ignore>{{ . }}</span>
+<button type="button" class="bookmark-button" aria-pressed="false" data-pagefind-ignore hidden>Bookmark</button>{{ end }}
+<a class="copy-link" href="{{ .url }}" data-pagefind-ignore aria-live="polite">Copy link</a>
+{{ if .place }}<details class="entry-more" data-pagefind-ignore><summary>More<span class="sr-only"> about {{ .place }}</span></summary><div>
+<button type="button" class="cite-button" aria-live="polite" hidden>Copy citation</button>
+{{ end }}<button type="button" class="share-button" data-pagefind-ignore aria-live="polite">Share</button>
+{{ if .brief }}<span class="entry-id">Unique ID: <a href="{{ .url }}">{{ .id }}</a></span>{{ else }}{{ with .page }}{{ partial "entry-metadata.html" . }}{{ end }}{{ end }}
+{{- with $links }}<span class="profile-mistake" data-pagefind-ignore><a href="{{ .ask | default .add | safeURL }}" target="_blank" rel="noopener noreferrer" aria-describedby="mistake-tip-{{ $.id }}">Notify admin of mistake</a><span class="profile-mistake-tip" id="mistake-tip-{{ $.id }}" role="tooltip">If you believe there has been a mistake, please <em>ask a question</em> and provide the link</span></span>{{ end }}
+{{- if .place }}{{ with .copy }}{{ replace (string .) "<details class" "<details open class" 1 | safeHTML }}{{ end }}</div></details>{{ end }}

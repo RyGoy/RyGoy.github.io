@@ -1,0 +1,31 @@
+{{- /* A post in its volume's list, as a card: its author's picture and name, when, its opening words (the archive's own, cut
+       at 420 characters), the page it shares, its first picture, its comments, and its own link to copy. Read in full on
+       its own page. Context: the post; or, in the reading view, dict "page"
+       and "n", its number in its month. The id is the one the post's full entry had here (#entry-<id>), so old links
+       still land on it. */ -}}
+{{- $post := . }}{{ $n := 0 }}{{ if reflect.IsMap . }}{{ $post = .page }}{{ $n = .n }}{{ end -}}
+{{- with $post -}}
+{{- $found := partial "anthology-entry.html" . -}}
+{{- $printed := "" }}{{ $scan := "" }}{{ with $found.entry }}{{ $printed = .name | default "" }}{{ $scan = .text | default "" }}{{ end -}}
+{{- $export := .Params.from_name | default "" }}{{ if .Params.anthology }}{{ $printed = $export }}{{ $export = "" }}{{ end -}}
+{{- $names := partial "anthology-names.html" (dict "export" $export "printed" $printed) -}}
+{{- $photo := "" }}{{ with site.Data.photos }}{{ with index .entries $post.Params.id }}{{ $photo = index . 0 }}{{ end }}{{ end -}}
+{{- $opening := .Params.message | default $scan | default .Params.anthology_text -}}
+{{- $comments := len (partial "anthology-comments.html" .) -}}
+<li class="archive-entry volume-row" id="entry-{{ .Params.id }}" data-author="{{ $names.main }}" data-comments="{{ $comments }}">
+{{ with $n }}<a class="row-number" href="{{ $post.RelPermalink }}" data-pagefind-ignore>Post {{ . }}</a>{{ end }}
+{{ partial "entry-header.html" . }}
+{{ with $opening }}{{ $cut := truncate 420 "…" . }}<p class="row-opening">{{ $cut }}{{ if gt (len .) 420 }}{{ if strings.HasSuffix (string $cut) "…" }} <a href="{{ $post.RelPermalink }}">Read the whole post</a>{{ end }}{{ end }}</p>
+{{ else }}{{ if not (or $photo .Params.name .Params.link .Params.description) }}<p class="row-opening">{{ if eq .Params.type "photo" }}A picture, with no words{{ else if eq .Params.type "video" }}A video, with no words{{ else }}A post with no words in the archive{{ end }}</p>{{ end }}{{ end }}
+{{ with $photo }}<a class="row-photo" href="{{ $post.RelPermalink }}"><img src="{{ .src | relURL }}" width="{{ .w }}" height="{{ .h }}" alt="Picture shared in this post" loading="lazy"></a>{{ end }}
+{{ if or .Params.name .Params.link .Params.description }}<div class="source-card">
+  {{ with .Params.link }}<a class="source-link" href="{{ . }}">{{ $post.Params.name | default . }}</a>{{ else }}{{ with .Params.name }}<p class="source-title">{{ . }}</p>{{ end }}{{ end }}
+  {{ with .Params.caption }}<p class="source-caption">{{ . }}</p>{{ end }}
+  {{ with .Params.description }}<p>{{ truncate 160 "…" . }}</p>{{ end }}
+</div>{{ end }}
+<footer class="entry-footer">
+  {{ partial "lpGo.html" . }}
+  {{ partial "entry-tools.html" (dict "url" .RelPermalink "id" .Params.id "brief" true) }}
+</footer>
+</li>
+{{- end }}

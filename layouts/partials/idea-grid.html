@@ -1,0 +1,5 @@
+{{- /* The ten ideas as cards, each its name and its question: /ideas/ and the home page. Context: "h2" or "h3", the names' tag. */ -}}
+{{- $tag := . -}}
+<ul class="idea-grid">
+  {{ range partialCached "ideas.html" "all" }}<li><a href="{{ .page.RelPermalink }}">{{ printf "<%s>%s</%s>" $tag (htmlEscape .data.title) $tag | safeHTML }}<p>{{ .data.question }}</p></a></li>{{ end }}
+</ul>

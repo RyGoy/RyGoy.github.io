@@ -1,0 +1,20 @@
+{{ define "main" }}
+{{/* The reader's bookmarks, notes and places, all kept in their own browser and listed by static/js/book.js. The copy is a
+     file they save and load themselves: their bookmarks are sent nowhere. The ttfl-stats Worker (stats-worker/) is told only that a copy was saved or loaded, for
+     the counts on /stats/. */}}
+<header class="page-heading reading-column"><h1>{{ .Title }}</h1><p>The posts and comments you marked, with your notes. They are kept in this browser only: clearing its data erases them, so save a copy now and then.</p></header>
+<div class="reading-column bookmarks" data-worker="{{ site.Params.stats.worker }}" data-pagefind-ignore="all">
+  <noscript><p>Bookmarks need JavaScript.</p></noscript>
+  <p class="bookmarks-none" hidden>Nothing marked yet. Under each post and comment of a volume in the reading view, such as <a href="{{ "vol_iii/" | relURL }}">Volume 3</a>, press Bookmark.</p>
+  <ol class="bookmark-list"></ol>
+  <section class="bookmarks-copy" aria-labelledby="copy-heading" hidden>
+    <h2 id="copy-heading">Your copy</h2>
+    <p>The file holds your bookmarks, notes, places and the posts you have read. Load it on another device to carry on there; what is already there is kept.</p>
+    <button type="button" class="bookmarks-save">Save a copy</button>
+    <label class="bookmarks-load">Load a copy <input type="file" accept="application/json,.json"></label>
+    <p class="bookmarks-status" role="status"></p>
+    {{ with site.Params.stats.worker }}<p class="bookmark-place">We count how many copies are saved and loaded, not who does it or what is in them. The <a href="{{ "stats/" | relURL }}">totals</a> are public.</p>{{ end }}
+  </section>
+</div>
+<script src="{{ "js/book.js" | relURL }}" defer></script>
+{{ end }}

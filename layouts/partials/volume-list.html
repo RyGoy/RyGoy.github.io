@@ -1,17 +1,34 @@
+{{/* A volume: one card per post (partials/volume-row.html), by month; a post is read in full on its own page. The bar
+     of months stays in view (.volume-bar); static/js/volume-sort.js adds the order by number of comments. */}}
+{{/* The reading view (params.reading_view in config.toml): the page opens as the volume's contents, one short line per post with its
+     number, and the buttons switch to the full cards. static/js/book.js adds the reader's place and marks the posts read. */}}
+{{ $book := in site.Params.reading_view.volumes .Section }}
+{{ $order := partialCached "post-order.html" . .RelPermalink }}
 <header class="page-heading reading-column" data-numeral="{{ upper (strings.TrimPrefix "vol_" .FirstSection.Section) }}">
   <p class="eyebrow"><a href="{{ site.Home.RelPermalink }}#volumes">Volumes</a></p>
   <h1>{{ .Title }}</h1>
   {{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
-  {{ $groups := .Pages.GroupByParamDate "created_time" "January 2006" "asc" }}
-  {{ if $groups }}<nav class="date-index" aria-label="{{ .Title }}"><ul>{{ range $groups }}<li><a href="#{{ .Key | anchorize }}">{{ .Key }}</a></li>{{ end }}</ul></nav>{{ end }}
 </header>
-<div class="reading-column">
-{{ partial "poster-filter.html" (dict "target" ".month-section > .archive-entry" "noun" "posts") }}
-{{ range .Pages.GroupByParamDate "created_time" "January 2006" "asc" }}
+{{ $groups := .Pages.GroupByParamDate "created_time" "January 2006" "asc" }}
+{{ if $book }}<section class="book-start reading-column" aria-label="Reading this volume" data-volume="{{ .Section }}" data-total="{{ len $order }}">
+  {{ with index $groups 0 }}{{ with index (.Pages.ByParam "created_time") 0 }}<a class="book-continue" href="{{ .RelPermalink }}">Start reading</a>{{ end }}{{ end }}
+  <p class="book-progress">{{ len $groups }} chapters, {{ len $order }} posts</p>
+  <a href="{{ "bookmarks/" | relURL }}">My bookmarks</a>
+</section>{{ end }}
+<div class="reading-column volume-posts{{ if $book }} is-contents{{ end }}">
+{{ if $groups }}<div class="volume-bar">
+  <nav class="date-index" aria-label="{{ .Title }}"><ul>{{ range $groups }}<li><a href="#{{ .Key | anchorize }}">{{ .Key }}</a></li>{{ end }}</ul></nav>
+  {{ if $book }}<div class="volume-view" role="group" aria-label="How the posts are listed" hidden><button type="button" data-view="contents" aria-pressed="true">Contents</button><button type="button" data-view="cards" aria-pressed="false">Cards</button></div>{{ end }}
+  <div class="volume-sort" role="group" aria-label="Order of the posts" hidden><button type="button" data-sort="date" aria-pressed="true">By date</button><button type="button" data-sort="discussed" aria-pressed="false">Most discussed</button></div>
+</div>{{ end }}
+{{ partial "poster-filter.html" (dict "target" ".volume-row" "noun" "posts") }}
+{{ range $groups }}
   <section class="month-section" aria-labelledby="{{ .Key | anchorize }}">
     <div class="section-heading"><h2 id="{{ .Key | anchorize }}">{{ .Key }}</h2><span class="rule" aria-hidden="true"></span></div>
-    {{ range .Pages }}{{ partial "entry.html" . }}{{ end }}
+    <ol class="volume-rows">{{ range (cond $book (.Pages.ByParam "created_time") .Pages) }}{{ partial "volume-row.html" (cond $book (dict "page" . "n" (index $order (string .Params.id)).n) .) }}{{ end }}</ol>
   </section>
 {{ end }}
 </div>
+{{ if $book }}<script src="{{ "js/book.js" | relURL }}" defer></script>{{ end }}
+<script src="{{ "js/volume-sort.js" | relURL }}" defer></script>
 {{ partial "volume-navigation.html" . }}

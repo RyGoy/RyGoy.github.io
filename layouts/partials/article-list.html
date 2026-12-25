@@ -1,13 +1,18 @@
+{{ $idea := partial "idea-of.html" . }}
+{{/* A subject that is one of the ideas (data/ideas.toml) has the idea's parts around its own articles. */}}
 <header class="page-heading">{{ partial "eyebrow.html" . }}<h1>{{ .Title }}</h1>{{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}</header>
+{{ with $idea }}<div class="reading-column idea" data-pagefind-body data-pagefind-filter="Section:Ideas" data-pagefind-meta="title:{{ $.Title }}">{{ partial "idea-top.html" . }}</div>
+<h2 class="idea-own">Pages on {{ lower $.Title }}</h2>{{ end }}
 {{/* A card without a contents list is a single link: the whole card is clickable (.article-card.is-link). A contents list
      longer than 12 (Corporate Registration's 64 jurisdictions) runs in columns. */}}
 <div class="article-grid">
 {{ range .Pages.ByWeight }}
   <article class="article-card{{ if not .IsSection }} is-link{{ end }}">
     {{ with .Params.author }}<p class="eyebrow">{{ . }}</p>{{ end }}
-    <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+    {{ $h := cond (ne $idea false) "h3" "h2" }}{{ printf "<%s>" $h | safeHTML }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ printf "</%s>" $h | safeHTML }}
     {{ with .Params.date }}<time datetime="{{ . }}">{{ (time.AsTime .).Format "Jan 02, 2006" }}</time>{{ end }}
     {{ if .IsSection }}<ul class="article-contents{{ if gt (len .Pages) 12 }} is-columns{{ end }}">{{ range .Pages.ByWeight }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}</ul>{{ end }}
   </article>
 {{ end }}
 </div>
+{{ with $idea }}<div class="reading-column idea">{{ partial "idea-more.html" . }}</div>{{ end }}

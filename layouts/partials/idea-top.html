@@ -1,0 +1,11 @@
+{{- /* The first half of an idea's page: the question, a short answer in someone's own words, the lesson, the key terms and
+       more quotes. The page's own articles or text come next, then partials/idea-more.html. Context: an idea of partials/ideas.html. */ -}}
+<section class="idea-top" aria-label="The idea">
+  <p class="idea-question">{{ .data.question }}</p>
+  {{ partial "idea-quote.html" (index .quotes 0) }}
+  {{ with .lesson }}<p class="idea-lesson door-ways"><a class="door-main" href="{{ .RelPermalink }}">Start with lesson {{ .Weight }}: {{ .LinkTitle }}</a></p>{{ end }}
+  <h2>Key terms</h2>
+  <ul class="idea-terms">{{ range .terms }}<li><a href="{{ "dictionary/" | relURL }}#{{ .id }}">{{ .term }}</a></li>{{ end }}</ul>
+  <h2>In their words</h2>
+  {{ range after 1 .quotes }}{{ partial "idea-quote.html" . }}{{ end }}
+</section>

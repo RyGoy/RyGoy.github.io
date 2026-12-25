@@ -1,0 +1,15 @@
+{{- /* The end of an article or subject page: the post it was made from, with its comments, the idea it belongs to, and the next one in its folder
+       (in the order its folder lists them; after the last, the folder). Context: the page. */ -}}
+{{- $post := "" -}}
+{{- with findRE `(?m)^\*(First posted|First appeared|Posted to|Shared to) [^\n]*?\]\(/vol_[a-z]+/[0-9_]+/(#entry-[0-9]+)?\)` .RawContent 1 }}{{ $post = replaceRE `(?s).*\]\((/vol_[a-z]+/[0-9_]+/(#entry-[0-9]+)?)\)$` "$1" (index . 0) }}{{ end -}}
+{{- $next := "" }}{{ $found := false -}}
+{{- range .CurrentSection.RegularPages.ByWeight }}{{ if and $found (not $next) }}{{ $next = . }}{{ end }}{{ if eq . $ }}{{ $found = true }}{{ end }}{{ end -}}
+<nav class="read-next" aria-label="Read next" data-pagefind-ignore>
+  <h2>Read next</h2>
+  <ul>
+    {{ with $post }}<li><a href="{{ . | relURL }}">The original {{ cond (in . "#entry-") "comment, in its thread" "post and its comments" }}</a></li>{{ end }}
+    {{ partial "related-ideas.html" . }}
+    {{ with $next }}<li><a href="{{ .RelPermalink }}">Next: {{ .LinkTitle }}</a></li>{{ end }}
+    {{ if ne .CurrentSection . }}<li><a href="{{ .CurrentSection.RelPermalink }}">All of {{ .CurrentSection.LinkTitle }}</a></li>{{ end }}
+  </ul>
+</nav>

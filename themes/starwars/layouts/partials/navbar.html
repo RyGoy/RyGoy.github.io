@@ -3,19 +3,74 @@
     <span class="seal" aria-hidden="true"></span>
     <span>TTFL</span>
   </a>
+  {{/* Outside the folding menu, so that phones show it too. */}}
+  <form class="site-search" action="{{ "search/" | relURL }}" role="search">
+    <label class="sr-only" for="site-search-query">Search articles and volumes</label>
+    <input id="site-search-query" type="search" name="q" placeholder="Search the archive" required>
+  </form>
   <details class="navigation" id="navigation">
-    <summary>Open sidebar</summary>
-    <nav aria-label="Sidebar">
-      <form class="site-search" action="{{ "search/" | relURL }}" role="search">
-        <label class="sr-only" for="site-search-query">Search articles and volumes</label>
-        <input id="site-search-query" type="search" name="q" placeholder="Search the archive" required>
-      </form>
-      {{/* The sidebar's Webamp player (its script is loaded in partials/head.html): [params.webamp_dock] in config.toml. */}}
-      {{ if site.Params.webamp_dock.on }}{{ with site.Data.webamp.tracks }}
-        {{ $tracks := slice }}
-        {{ range . }}{{ $tracks = $tracks | append (dict "title" .title "artist" (.artist | default "") "url" (.url | relURL)) }}{{ end }}
-        <button class="webamp-open" id="webamp-open" type="button" data-tracks="{{ $tracks | jsonify }}">Open Webamp</button>
-      {{ end }}{{ end }}
+    <summary>Menu</summary>
+    <nav aria-label="Main">
+      {{/* The ways in, in the order of the home page. Only the part of the site the reader is in shows its own list. The
+           navbar is cached under the key in _default/baseof.html. */}}
+      {{ $here := .RelPermalink }}
+      {{ $start := slice "/accounting/lens" "/accounting/start-here" "/accounting/flashcards" }}
+      {{ $inStart := false }}{{ range $start }}{{ with site.GetPage . }}{{ if hasPrefix $here .RelPermalink }}{{ $inStart = true }}{{ end }}{{ end }}{{ end }}
+      {{ $lens := site.GetPage "/accounting/lens" }}
+      <div class="nav-group article-nav">
+        <a class="nav-heading" href="{{ $lens.RelPermalink }}"{{ if eq $here $lens.RelPermalink }} aria-current="page"{{ end }}>Start</a>
+        {{ if $inStart }}
+        <ul>
+          {{ range $start }}{{ with site.GetPage . }}<li><a href="{{ .RelPermalink }}"{{ if hasPrefix $here .RelPermalink }} aria-current="page"{{ end }}>{{ .Title }}</a></li>{{ end }}{{ end }}
+        </ul>
+        {{ end }}
+      </div>
+      {{ $inIdeas := or (eq .Section "ideas") (ne (partial "idea-of.html" .) false) }}
+      {{ with site.GetPage "/ideas" }}
+      <div class="nav-group article-nav">
+        <a class="nav-heading" href="{{ .RelPermalink }}"{{ if eq $here .RelPermalink }} aria-current="page"{{ end }}>{{ .Title }}</a>
+        {{ if $inIdeas }}
+        <ul>
+          {{ range partialCached "ideas.html" "all" }}<li><a href="{{ .page.RelPermalink }}"{{ if eq $here .page.RelPermalink }} aria-current="page"{{ end }}>{{ .data.title }}</a></li>{{ end }}
+        </ul>
+        {{ end }}
+      </div>
+      {{ end }}
+      {{ $inArchive := or (hasPrefix .Section "vol_") (eq .Section "most-discussed") }}
+      <div class="nav-group article-nav">
+        <a class="nav-heading" href="{{ site.Home.RelPermalink }}#volumes">Archive</a>
+        {{ if $inArchive }}
+        <ol class="volume-nav">
+        {{ range partialCached "volumes.html" . }}
+          <li><a href="{{ .RelPermalink }}"{{ if eq $.FirstSection.RelPermalink .RelPermalink }} aria-current="page"{{ end }}><span class="volume-number" aria-hidden="true">{{ .Params.symbol | default (upper (strings.TrimPrefix "vol_" .Section)) }}</span>{{ .Title }}</a></li>
+        {{ end }}
+        </ol>
+        {{ end }}
+      </div>
+      {{ with site.GetPage "/articles" }}
+      <div class="nav-group article-nav">
+        <a class="nav-heading" href="{{ .RelPermalink }}"{{ if eq $here .RelPermalink }} aria-current="page"{{ end }}>{{ .Title }}</a>
+        {{ if eq $.Section "articles" }}
+        <ul>
+          {{ range .Sections.ByWeight }}<li><a href="{{ .RelPermalink }}"{{ if eq $.CurrentSection.RelPermalink .RelPermalink }} aria-current="page"{{ end }}>{{ .Title }}</a></li>{{ end }}
+        </ul>
+        {{ end }}
+      </div>
+      {{ end }}
+      {{/* Library: the subject pages listed in content/library/_index.md, with the dictionary and concordance. */}}
+      {{ with site.GetPage "/library" }}
+      {{ $books := slice "/dictionary" "/concordance" }}
+      {{ $open := eq $.Section "library" }}
+      {{ range .Params.subjects | append $books }}{{ with site.GetPage . }}{{ if hasPrefix $here .RelPermalink }}{{ $open = true }}{{ end }}{{ end }}{{ end }}
+      <div class="nav-group article-nav library-nav">
+        <a class="nav-heading" href="{{ .RelPermalink }}"{{ if eq $here .RelPermalink }} aria-current="page"{{ end }}>{{ .Title }}</a>
+        {{ if and $open (not $inStart) (not $inIdeas) }}
+        <ul>
+          {{ range .Params.subjects | append $books }}{{ with site.GetPage . }}<li><a href="{{ .RelPermalink }}"{{ if hasPrefix $here .RelPermalink }} aria-current="page"{{ end }}>{{ .Title }}</a></li>{{ end }}{{ end }}
+        </ul>
+        {{ end }}
+      </div>
+      {{ end }}
       <div class="commentary-controls">
         <a class="nav-heading" href="{{ "commentary/" | relURL }}"{{ if eq $.Section "commentary" }} aria-current="page"{{ end }}>Commentary</a>
         <button class="commentary-toggle" id="commentary-toggle" type="button" aria-pressed="false">
@@ -32,37 +87,12 @@
           <button type="button" data-theme-choice="dark" aria-pressed="false">Force</button>
         </span>
       </div>
-      {{ with site.GetPage "/articles" }}
-      <details class="nav-group article-nav"{{ if eq $.Section "articles" }} open{{ end }}>
-        <summary>Articles</summary>
-        <ul>
-          <li><a href="{{ .RelPermalink }}"{{ if eq $.RelPermalink .RelPermalink }} aria-current="page"{{ end }}>{{ .Title }}</a></li>
-          {{ range .Sections.ByWeight }}<li><a href="{{ .RelPermalink }}"{{ if eq $.CurrentSection.RelPermalink .RelPermalink }} aria-current="page"{{ end }}>{{ .Title }}</a></li>{{ end }}
-        </ul>
-      </details>
-      {{ end }}
-      {{/* Library: the subject pages listed in content/library/_index.md. */}}
-      {{ with site.GetPage "/library" }}
-      {{/* A subject is current when this page is the subject page or inside it (the subject's page, or a page in its section). */}}
-      {{ $open := eq $.Section "library" }}
-      {{ range .Params.subjects }}{{ with site.GetPage . }}{{ if hasPrefix $.RelPermalink .RelPermalink }}{{ $open = true }}{{ end }}{{ end }}{{ end }}
-      <details class="nav-group article-nav library-nav"{{ if $open }} open{{ end }}>
-        <summary>Library</summary>
-        <ul>
-          <li><a href="{{ .RelPermalink }}"{{ if eq $.Section "library" }} aria-current="page"{{ end }}>{{ .Title }}</a></li>
-          {{ range .Params.subjects }}{{ with site.GetPage . }}<li><a href="{{ .RelPermalink }}"{{ if hasPrefix $.RelPermalink .RelPermalink }} aria-current="page"{{ end }}>{{ .Title }}</a></li>{{ end }}{{ end }}
-        </ul>
-      </details>
-      {{ end }}
-      {{/* Volumes: last of the links, open by default; a reader can fold it away. */}}
-      <details class="nav-group article-nav volume-group" open>
-        <summary>Volumes</summary>
-        <ol class="volume-nav">
-        {{ range partialCached "volumes.html" . }}
-          <li><a href="{{ .RelPermalink }}"{{ if eq $.FirstSection.RelPermalink .RelPermalink }} aria-current="page"{{ end }}><span class="volume-number" aria-hidden="true">{{ .Params.symbol | default (upper (strings.TrimPrefix "vol_" .Section)) }}</span>{{ .Title }}</a></li>
-        {{ end }}
-        </ol>
-      </details>
+      {{/* The sidebar's Webamp player (its script is loaded in partials/head.html): [params.webamp_dock] in config.toml. */}}
+      {{ if site.Params.webamp_dock.on }}{{ with site.Data.webamp.tracks }}
+        {{ $tracks := slice }}
+        {{ range . }}{{ $tracks = $tracks | append (dict "title" .title "artist" (.artist | default "") "url" (.url | relURL)) }}{{ end }}
+        <button class="webamp-open" id="webamp-open" type="button" data-tracks="{{ $tracks | jsonify }}">Open Webamp</button>
+      {{ end }}{{ end }}
       {{/* Musical Recap: play/pause for static/audio/the-sound-of-violence.mp3, which keeps playing from page to page
            (static/js/musical-recap.js, which shows it; hidden without JavaScript). The words round it are decoration: the
            button's own name says the same. Its lyrics, if static/audio/the-sound-of-violence.lrc exists, show in a floating

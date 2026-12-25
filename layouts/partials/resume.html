@@ -1,0 +1,29 @@
+{{- /* The home page's "Continue reading": the last page and the last lesson this browser stopped at (static/js/resume.js).
+       Filled in place, before the page is drawn; nothing without JavaScript or a stopping place. */ -}}
+<section class="resume" aria-labelledby="resume-heading" hidden>
+  <h2 id="resume-heading">Continue reading</h2>
+  <ul></ul>
+  <a href="{{ "bookmarks/" | relURL }}">My bookmarks</a>
+  <button type="button">Forget</button>
+</section>
+<script>
+(() => {
+  const box = document.currentScript.previousElementSibling, list = box.querySelector('ul');
+  const fill = () => {
+    let all = {};
+    try { all = JSON.parse(localStorage.getItem('ttfl-reading')) || {}; } catch {}
+    const items = [all.page, all.lesson].filter((x) => x && /^\/(?!\/)/.test(x.url)).sort((a, b) => b.time - a.time);
+    list.replaceChildren(...items.map((x) => {
+      const li = document.createElement('li'), a = document.createElement('a');
+      a.href = x.url + '#resume';
+      a.textContent = x.title;
+      li.append(a, ' · ' + x.part);
+      return li;
+    }));
+    box.hidden = !items.length;
+  };
+  box.querySelector('button').addEventListener('click', () => { try { localStorage.removeItem('ttfl-reading'); } catch {} fill(); });
+  addEventListener('pageshow', fill);
+  fill();
+})();
+</script>

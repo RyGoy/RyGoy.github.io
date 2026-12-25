@@ -10,3 +10,19 @@ compatibility_date = "2026-10-01"
 # site is open: ...?siteTag~in=<tag>). Neither is secret.
 ACCOUNT_ID = "8220f0a21af59622cc2a67dec38b6180"
 SITE_TAG = "51a92530ee084bccac7f3b75afa8354a"
+# The only site whose pages add to the counts of copies saved and loaded.
+COUNT_ORIGIN = "https://thetenderforlaw.com"
+
+# The counts of reading progress copies saved and loaded (/bookmarks/): one Durable Object, made by the first deploy.
+[[durable_objects.bindings]]
+name = "COPIES"
+class_name = "CopyCounter"
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["CopyCounter"]
+
+# At most 60 presses a minute of each kind (in each Cloudflare location) are counted.
+[[ratelimits]]
+name = "COUNT_LIMIT"
+namespace_id = "1001"
+simple = { limit = 60, period = 60 }

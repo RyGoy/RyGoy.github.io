@@ -13,6 +13,13 @@ enableRobotsTXT = true
 # (layouts/partials/seo-meta.html).
 description = "An archive of THE TENDER FOR LAW Facebook group, 2013 to 2018: its posts and comments on surety, accounting, agency, bills of exchange, insurance and title, with articles by its members and a library of the books behind them."
 
+# The reading view (docs/architecture/templates.md): volumes that read like a book. The volume's page is its contents, by
+# month; a post and its comments run on in one column, each with its number ("Post 12, comment 4"), Bookmark, Copy link and
+# Copy citation; a long thread comes in parts; the reader's place, posts read and bookmarks stay in their own browser
+# (static/js/book.js). Folder names; a volume not listed keeps its cards and boxed comments.
+[params.reading_view]
+volumes = ["vol_iii"]
+
 # The Telegram bot (telegram-bot/README.md; where it runs: docs/hosting.md).
 [params.telegram]
 # The bot's Telegram username, without the @.
@@ -89,6 +96,7 @@ image_alt = "Grand Fluff Auto cover art: a girl with long dark hair in a school 
 # Where Hugo finds content: content/, plus the beginner's guide's lessons (guide/lens/, also an Obsidian vault:
 # guide/README.md), published as /accounting/lens/ with layouts/lesson/. Each lesson is `draft: true` until it is
 # approved: `hugo server -D` previews them, and the deploy (without -D) leaves them out.
+# themes/starwars/overlay.toml has its own list, which replaces this one: change both.
 [module]
 [[module.mounts]]
 source = "content"

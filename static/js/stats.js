@@ -73,6 +73,21 @@
     }
   };
 
+  // Copies of reading progress saved and loaded on /bookmarks/. Left out when they can't be read.
+  const copies = async (range) => {
+    const box = root.querySelector('.stats-copies');
+    try {
+      const res = await fetch(`${worker}/counts?range=${range}`);
+      const data = await res.json();
+      if (!res.ok || !['save', 'saved', 'load'].every((k) => data[k])) throw new Error();
+      for (const dd of box.querySelectorAll('[data-copies]')) {
+        const { period, all } = data[dd.dataset.copies];
+        dd.replaceChildren(number(period), el('small', '', `${number(all)} in all`));
+      }
+      box.hidden = false;
+    } catch { box.hidden = true; }
+  };
+
   const start = new URLSearchParams(location.search).get('range');
   let range = buttons.some((b) => b.dataset.range === start) ? start : '7d';
   buttons.forEach((b) => b.addEventListener('click', () => {
@@ -81,8 +96,10 @@
     url.searchParams.set('range', range);
     history.replaceState(null, '', url);
     load(range);
+    copies(range);
   }));
   load(range);
+  copies(range);
 
   // The visitor's own request, as Cloudflare saw it.
   (async () => {

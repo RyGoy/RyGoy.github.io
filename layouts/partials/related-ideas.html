@@ -1,0 +1,10 @@
+{{- /* The ideas an article or lesson belongs to, as list items: those that name it (data/ideas.toml), else its section's idea,
+       else, for a tagged article, those with one of its tags among their terms. Three at most. Context: the page. */ -}}
+{{- $page := . }}{{ $ideas := partialCached "ideas.html" "all" }}{{ $found := slice -}}
+{{- range $ideas }}{{ $idea := . }}{{ range (slice .lesson) | append .articles }}{{ if eq .RelPermalink $page.RelPermalink }}{{ $found = $found | append $idea }}{{ end }}{{ end }}{{ end -}}
+{{- if not $found }}{{ with .CurrentSection }}{{ with partial "idea-of.html" . }}{{ $found = slice . }}{{ end }}{{ end }}{{ end -}}
+{{- if not $found -}}
+  {{- $tags := slice }}{{ range .Params.tags }}{{ $tags = $tags | append (lower .) }}{{ end -}}
+  {{- range $ideas }}{{ $idea := . }}{{ $hit := false }}{{ range .terms }}{{ if in $tags (lower .term) }}{{ $hit = true }}{{ end }}{{ end }}{{ if $hit }}{{ $found = $found | append $idea }}{{ end }}{{ end -}}
+{{- end -}}
+{{- range first 3 $found }}{{ if ne .page.RelPermalink $page.RelPermalink }}<li><a href="{{ .page.RelPermalink }}">The idea: {{ .data.title }}</a></li>{{ end }}{{ end -}}

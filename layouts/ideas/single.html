@@ -1,0 +1,12 @@
+{{ define "main" }}
+{{/* An idea with no subject page of its own (content/ideas/); the others show the same parts on theirs
+     (partials/article-list.html, partials/article.html). */}}
+{{ $idea := partial "idea-of.html" . }}
+{{ if not $idea }}{{ errorf "%s: no idea in data/ideas.toml has this page" .File.Path }}{{ else }}
+<article class="reading-column idea" data-pagefind-body data-pagefind-filter="Section:Ideas">
+  <header class="page-heading">{{ partial "eyebrow.html" . }}<h1>{{ .Title }}</h1></header>
+  {{ partial "idea-top.html" $idea }}
+  {{ partial "idea-more.html" $idea }}
+</article>
+{{ end }}
+{{ end }}

@@ -1,0 +1,6 @@
+{{- /* One quote of an idea with its source. Context: a quote of partials/ideas.html. An article with no author is named
+       by its title alone. */ -}}
+<blockquote class="idea-quote">
+  <p>{{ .text }}</p>
+  <footer>{{ with .by }}{{ . }}, {{ end }}{{ with .title }}{{ . }}, {{ end }}{{ with .date }}<time datetime="{{ . }}">{{ (time.AsTime .).Format "Jan 2, 2006" }}</time> {{ end }}<a href="{{ .url }}">{{ cond (eq .title "") "Read it in its thread" "Read the article" }}</a></footer>
+</blockquote>

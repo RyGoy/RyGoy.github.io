@@ -1,0 +1,5 @@
+{{- /* Under the home page's title (partials/body.html): the three ways in. */ -}}
+{{- $n := partialCached "archive-counts.html" . -}}
+{{ partial "doors.html" (dict "page" . "heading" "h2") }}
+{{ partial "resume.html" . }}
+<p class="front-scale">{{ lang.FormatNumber 0 $n.posts }} posts · {{ lang.FormatNumber 0 $n.comments }} comments · {{ len site.Data.dictionary }} terms defined</p>

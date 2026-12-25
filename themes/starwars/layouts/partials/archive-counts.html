@@ -1,0 +1,7 @@
+{{- /* Returns the size of the archive: posts, comments, volumes, and most (the posts in the fullest volume). Use partialCached. */ -}}
+{{- $posts := 0 }}{{ $comments := 0 }}{{ $volumes := 0 }}{{ $most := 0 -}}
+{{- range partialCached "volumes.html" . }}{{ if hasPrefix .Section "vol_" -}}
+  {{- $volumes = add $volumes 1 }}{{ $here := len .Sections }}{{ $posts = add $posts $here }}{{ if gt $here $most }}{{ $most = $here }}{{ end -}}
+  {{- range .Sections }}{{ $comments = add $comments (len .RegularPages) }}{{ end -}}
+{{- end }}{{ end -}}
+{{- return dict "posts" $posts "comments" $comments "volumes" $volumes "most" $most -}}

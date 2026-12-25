@@ -1,0 +1,20 @@
+{{- /* Links to the first comment of each day, or of each month when there are more than 31 days. Nothing for a thread
+       of one day or under 20 comments. Context: the comments (partials/anthology-comments.html). */ -}}
+{{- $comments := . }}{{ $jumps := slice -}}
+{{- if ge (len $comments) 20 -}}
+  {{- range $format := slice "Jan 2, 2006" "January 2006" -}}
+    {{- if or (eq (len $jumps) 0) (gt (len $jumps) 31) -}}
+      {{- $jumps = slice }}{{ $seen := "" -}}
+      {{- range $c := $comments }}{{ with $c.time -}}
+        {{- $day := (time.AsTime .).Format $format -}}
+        {{- if ne $day $seen }}{{ $seen = $day }}{{ $id := "" }}{{ with $c.page }}{{ $id = .Params.id }}{{ else }}{{ $id = $c.c.id }}{{ end }}{{ $jumps = $jumps | append (dict "label" $day "id" $id) }}{{ end -}}
+      {{- end }}{{ end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- if gt (len $jumps) 1 -}}
+<details class="date-jump" data-pagefind-ignore>
+  <summary>Jump to a date</summary>
+  <ul>{{ range $jumps }}<li><a href="#entry-{{ .id }}">{{ .label }}</a></li>{{ end }}</ul>
+</details>
+{{- end -}}

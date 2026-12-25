@@ -1,22 +1,43 @@
 {{ define "main" }}
 {{ if .Params.id }}
-  <header class="page-heading thread-heading reading-column" data-numeral="{{ upper (strings.TrimPrefix "vol_" .FirstSection.Section) }}"><p class="eyebrow"><a href="{{ .FirstSection.RelPermalink }}">{{ .FirstSection.Title }}</a></p><h1>{{ .Params.from_name | default "Post" }}{{ with .Params.created_time }}<span class="thread-date">{{ (time.AsTime .).Format (cond ($.Params.time_unknown | default false) "Jan 02, 2006" "Jan 02, 2006 3:04 PM") }}</span>{{ end }}</h1></header>
+  {{ $near := index (partialCached "post-order.html" .Parent .Parent.RelPermalink) (string .Params.id) }}
+  {{/* The reading view (params.reading_view in config.toml): each entry gets its number, and a bar stays in view saying where the reader is. */}}
+  {{ $book := in site.Params.reading_view.volumes .Section }}
+  {{ $place := cond $book (printf "Post %d" $near.n) "" }}
+  {{ $numeral := upper (strings.TrimPrefix "vol_" .Section) }}
+  {{/* Comments from the export, and those recovered from the Anthology (partials/anthology-comments.html), in time order. */}}
+  {{ $comments := partial "anthology-comments.html" . }}
+  <header class="page-heading thread-heading reading-column" data-numeral="{{ $numeral }}"><p class="eyebrow"><a href="{{ .FirstSection.RelPermalink }}">{{ .FirstSection.Title }}</a>{{ if $book }} · {{ $near.month }} · {{ $place }} of {{ $near.of }}{{ end }}</p><h1>{{ .Params.from_name | default "Post" }}{{ with .Params.created_time }}<span class="thread-date">{{ (time.AsTime .).Format (cond ($.Params.time_unknown | default false) "Jan 02, 2006" "Jan 02, 2006 3:04 PM") }}</span>{{ end }}</h1>{{ with $comments }}{{ partial "thread-summary.html" . }}{{ end }}</header>
   {{ $searchTitle := partial "page-label.html" . }}
-  <div class="reading-column" data-pagefind-body data-pagefind-filter="Section:Volumes" data-pagefind-meta="title:{{ replace $searchTitle "," "" }}">
+  {{ if $book }}<nav class="book-bar reading-column" aria-label="Place in the volume" data-volume="{{ .Section }}" data-id="{{ .Params.id }}" data-reference="Vol. {{ $numeral }}, {{ $near.month }}, " data-pagefind-ignore>
+    <a href="{{ .Parent.RelPermalink }}#entry-{{ .Params.id }}">Contents</a>
+    <span class="book-where">{{ $near.month }}, post {{ $near.n }} of {{ $near.of }}</span>
+    <a href="{{ "bookmarks/" | relURL }}">Bookmarks</a>
+  </nav>{{ end }}
+  <div class="reading-column{{ if $book }} book-page{{ end }}" data-pagefind-body data-pagefind-filter="Section:Volumes" data-pagefind-meta="title:{{ replace $searchTitle "," "" }}">
     {{ partial "search-filters.html" (dict "date" .Params.created_time "volume" .FirstSection) }}
-    {{ partial "entry.html" . }}
+    {{ partial "entry.html" (cond $book (dict "page" . "place" $place) .) }}
     {{ partial "commentary-panel.html" . }}
     <section id="comments" aria-label="Read Comments">
-      {{/* Comments from the export, and those recovered from the Anthology (partials/anthology-comments.html), in
-           time order. */}}
-      {{ $comments := partial "anthology-comments.html" . }}
       {{ if $comments }}
-        {{ partial "poster-filter.html" (dict "target" ".comment-thread > .archive-entry" "noun" "comments") }}
         <div class="section-heading" data-pagefind-ignore><h2>Read Comments <span class="comment-count">{{ len $comments }}</span></h2><span class="rule" aria-hidden="true"></span></div>
-        <div class="comment-thread">{{ range $comments }}{{ with .page }}{{ partial "entry.html" . }}{{ else }}{{ partial "anthology-comment.html" . }}{{ end }}{{ end }}</div>
+        {{ $entry := (partial "anthology-entry.html" .).entry | default dict }}
+        {{ $names := partial "anthology-names.html" (dict "export" (.Params.from_name | default "") "printed" ($entry.name | default "")) }}
+        <div class="thread-tools">
+          {{ partial "date-jump.html" $comments }}
+          {{ partial "poster-filter.html" (dict "target" ".comment-thread > .archive-entry" "noun" "comments" "author" $names.main) }}
+        </div>
+        <div class="comment-thread">{{ range $i, $c := $comments }}{{ $spot := "" }}{{ if $book }}{{ $spot = printf "%s, comment %d" $place (add $i 1) }}{{ end }}{{ with $c.page }}{{ partial "entry.html" (cond $book (dict "page" . "place" $spot) .) }}{{ else }}{{ partial "anthology-comment.html" (merge $c (dict "place" $spot)) }}{{ end }}{{ end }}</div>
       {{ end }}
     </section>
   </div>
+  <nav class="volume-pagination reading-column" aria-label="Posts">
+    {{ with $near.prev }}<a href="{{ .RelPermalink }}" rel="prev"><span aria-hidden="true">←</span> {{ cond $book "Previous post" "Post before" }}</a>{{ end }}
+    <a href="{{ .Parent.RelPermalink }}#entry-{{ .Params.id }}">{{ .Parent.Title }}</a>
+    {{ with $near.next }}<a href="{{ .RelPermalink }}" rel="next"{{ if $book }} data-title="{{ partial "page-label.html" . }}"{{ end }}>{{ if $book }}Next post{{ with .Params.from_name }}: {{ . }}{{ end }}{{ else }}Post after{{ end }} <span aria-hidden="true">→</span>{{ if $book }}{{ with .Params.message | default .Params.name }}<span class="next-opening">{{ truncate 110 "…" . }}</span>{{ end }}{{ end }}</a>{{ end }}
+  </nav>
+  {{ if $book }}<script src="{{ "js/book.js" | relURL }}" defer></script>{{ end }}
+  <script src="{{ "js/thread.js" | relURL }}" defer></script>
 {{ else if hasPrefix .Section "vol_" }}
   {{ partial "volume-list.html" . }}
 {{ else }}

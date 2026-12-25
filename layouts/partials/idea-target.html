@@ -1,0 +1,20 @@
+{{- /* What an address in data/ideas.toml points at, checked: a page, a comment on a post's page (#entry-<id>) or a heading
+       of a page (#<id>). Returns dict "page" (for a comment, the comment's own page) and "url" (to link to). Fails the
+       build when there is no such thing. Context: dict "at" and "idea" (its slug, for the message). */ -}}
+{{- $parts := split .at "#" -}}
+{{- $path := strings.TrimSuffix "/" (index $parts 0) -}}
+{{- $anchor := cond (gt (len $parts) 1) (index $parts 1) "" -}}
+{{- $page := site.GetPage $path -}}
+{{- if not $page }}{{ errorf "data/ideas.toml, %s: no page at %s" .idea .at }}{{ end -}}
+{{- $url := "" -}}
+{{- with $page -}}
+  {{- $url = .RelPermalink -}}
+  {{- if $anchor }}{{ $url = printf "%s#%s" $url $anchor }}{{ end -}}
+{{- end -}}
+{{- if and $page (hasPrefix $anchor "entry-") -}}
+  {{- $page = site.GetPage (printf "%s/%s-%s" $path (path.Base $path) (strings.TrimPrefix "entry-" $anchor)) -}}
+  {{- if not $page }}{{ errorf "data/ideas.toml, %s: no comment at %s" .idea .at }}{{ end -}}
+{{- else if and $page $anchor -}}
+  {{- if not ($page.Fragments.Identifiers.Contains $anchor) }}{{ errorf "data/ideas.toml, %s: no heading at %s" .idea .at }}{{ end -}}
+{{- end -}}
+{{- return dict "page" $page "url" $url -}}

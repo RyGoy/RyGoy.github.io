@@ -1,0 +1,8 @@
+{{ define "main" }}
+<div class="page-heading error-page">
+  <p class="eyebrow">404</p>
+  <h1>Page not found</h1>
+  <p>There is no page at this address. Here are three ways to find what you were after.</p>
+  {{ partial "doors.html" (dict "page" . "heading" "h2") }}
+</div>
+{{ end }}

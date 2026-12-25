@@ -20,6 +20,17 @@ so it is the design visitors see.
   - `images/seal.svg`: the Imperial crest in place of the six-pointed star (sidebar, its ornament, hero, footer),
     drawn by `crest.py` (redrawn after a reference picture; run it to change the shape).
   - The tab and phone icon stay the site's own (the Canadian shield).
+- Words on accent-coloured buttons, counts and tags: the darkest shade in Hunter and Force, white in Trooper (its accent
+  is black), set just after the mixes in `starwars.css`. Keep them at 4.5 to 1 or better.
+- The stars and specks show on the home page only, so they never lie behind text. The breadcrumbs have their own line
+  under the header (`layouts/_default/baseof.html`), off its picture.
+- The home page opens on what the site is and three ways in (Learn it, Look it up, Read the archive): `partials/home-front.html`
+  fills the empty hook of the same name in `layouts/partials/body.html`, and `partials/doors.html` is also on `404.html`.
+  All three are to be seen without scrolling at 1440 by 900 and 390 by 844. Below them: one idea from the dictionary, the
+  carousel, and the volumes as a timeline, each bar the volume's number of posts (`index.html`, `partials/archive-counts.html`).
+- `partials/navbar.html`: Start, Ideas, Archive, Articles, Library, each with its list only on its own pages; the search box is
+  outside the folding menu, so phones show it. A new part of the site that needs its own marking needs its own cache key
+  in `layouts/_default/baseof.html`.
 - No esoteric emblems or masonry: `starwars.css` leaves out archive.css's faint emblems (eye, compass, rose window,
   templar cross, Horus, ankh, crucifix) and replaces its stonework, arcade frieze and tartan with stars and a ruler. The sidebar's ornament (❦, ⚖, ✠) is the crest.
   - `images/starwars/`: one picture per theme in each of four places, cut from the pictures in the brief. Hunter's

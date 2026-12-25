@@ -1,0 +1,66 @@
+{{ define "main" }}
+  {{/* The Star Wars design's home page (themes/starwars/README.md). */}}
+  {{ partial "body.html" . }}
+  {{/* The project's motto, shown as a banner: the words in wide brass capitals
+       with a slow glint (.home-quote in archive.css). The footer repeats it on every page (.footer-motto). */}}
+  <figure class="home-quote">
+    <blockquote><a href="{{ "library/philostratus-life-of-apollonius/" | relURL }}">Glory to Mankind</a></blockquote>
+    <figcaption>— <a href="https://store.steampowered.com/app/524220/NieRAutomata/">NieR: Automata</a></figcaption>
+  </figure>
+  {{/* One idea to begin with: the dictionary's own words, and the lesson on it. */}}
+  {{ range where site.Data.dictionary "id" "surety" }}{{ $term := . }}{{ with index .definitions 0 }}
+  <section class="one-idea" aria-labelledby="idea-heading">
+    <p class="eyebrow">One idea to start with</p>
+    <h2 id="idea-heading">{{ $term.term }}</h2>
+    <blockquote>{{ .text }}</blockquote>
+    <p class="one-idea-source"><a href="{{ .url | relURL }}">{{ .where }}</a>, {{ .date }}</p>
+    <p class="one-idea-next">{{ with site.GetPage "/accounting/lens/05-surety-the-responsible-party" }}<a href="{{ .RelPermalink }}">Read the lesson</a>{{ end }} {{ with site.GetPage "/ideas/surety" }}<a href="{{ .RelPermalink }}">Everything on surety</a>{{ end }}</p>
+  </section>
+  {{ end }}{{ end }}
+  {{ partial "carousel.html" . }}
+  {{ with site.GetPage "/ideas" }}
+  <section class="idea-library" aria-labelledby="ideas-heading">
+    <div class="section-heading"><h2 id="ideas-heading"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2><span class="rule" aria-hidden="true"></span></div>
+    {{ partial "idea-grid.html" "h3" }}
+  </section>
+  {{ end }}
+  {{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
+  {{/* The archive as a timeline: a bar for each volume, as long as its share of posts. */}}
+  {{ $n := partialCached "archive-counts.html" . }}
+  <section class="volume-library" id="volumes" aria-labelledby="volumes-heading">
+    <div class="section-heading"><h2 id="volumes-heading">Volumes</h2><span class="rule" aria-hidden="true"></span></div>
+    <ol class="timeline">
+    {{ range partialCached "volumes.html" . }}{{ if hasPrefix .Section "vol_" }}
+      {{ $posts := sort .Sections "Params.created_time" }}
+      {{ $first := time.AsTime (index $posts 0).Params.created_time }}
+      {{ $last := time.AsTime (index $posts (sub (len $posts) 1)).Params.created_time }}
+      <li><a href="{{ .RelPermalink }}" style="--share: {{ div (mul 100.0 (len $posts)) $n.most | printf "%.1f" }}%">
+        <span class="timeline-name"><span class="sr-only">Volume </span>{{ upper (strings.TrimPrefix "vol_" .Section) }}</span>
+        <span class="timeline-bar" aria-hidden="true"></span>
+        <span class="timeline-dates">{{ $first.Format "Jan" }}{{ if ne $first.Year $last.Year }} {{ $first.Year }}{{ end }}{{ if ne ($first.Format "Jan 2006") ($last.Format "Jan 2006") }} – {{ $last.Format "Jan" }}{{ end }} {{ $last.Format "2006" }}</span>
+        <span class="timeline-count">{{ len $posts }} {{ cond (eq (len $posts) 1) "post" "posts" }}</span>
+      </a></li>
+    {{ end }}{{ end }}
+    </ol>
+    {{ with site.GetPage "/most-discussed" }}<p class="timeline-more"><a href="{{ .RelPermalink }}">Most discussed: the hundred posts with the most comments →</a></p>{{ end }}
+  </section>
+  {{ with site.GetPage "/articles" }}
+  <section class="article-library" aria-labelledby="articles-heading">
+    <div class="section-heading"><h2 id="articles-heading"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2><span class="rule" aria-hidden="true"></span></div>
+    <div class="author-grid">{{ range .Sections.ByWeight }}<a class="author-card" href="{{ .RelPermalink }}"><h3>{{ .Title }}</h3><span aria-hidden="true">↗</span></a>{{ end }}</div>
+  </section>
+  {{ end }}
+  {{ with site.GetPage "/library" }}
+  <section class="article-library" aria-labelledby="library-heading">
+    <div class="section-heading"><h2 id="library-heading"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2><span class="rule" aria-hidden="true"></span></div>
+    <div class="author-grid">{{ range .Params.subjects }}{{ with site.GetPage . }}<a class="author-card" href="{{ .RelPermalink }}"><h3>{{ .Title }}</h3><span aria-hidden="true">↗</span></a>{{ end }}{{ end }}</div>
+  </section>
+  {{ end }}
+  {{/* Telegram comments (comments.app), keyed to the home page's address. Visitors log in with Telegram. */}}
+  {{ with site.Params.comments_app.website }}
+  <section class="article-library" aria-labelledby="comments-heading">
+    <div class="section-heading"><h2 id="comments-heading">Comments</h2><span class="rule" aria-hidden="true"></span></div>
+    <script async src="https://comments.app/js/widget.js?3" data-comments-app-website="{{ . }}" data-page-url="{{ site.Home.Permalink }}" data-limit="5" data-color="B89A63" data-dark="1" data-outlined="1"></script>
+  </section>
+  {{ end }}
+{{ end }}

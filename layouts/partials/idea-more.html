@@ -1,0 +1,24 @@
+{{- /* The second half of an idea's page: where to read on, and who disagrees. Context: an idea of partials/ideas.html. */ -}}
+{{- $idea := . -}}
+<div class="idea-more">
+  <section>
+    <h2>Articles</h2>
+    <ul>{{ range .articles }}<li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ with .Params.author }}<span class="idea-meta">{{ . }}</span>{{ end }}</li>{{ end }}</ul>
+  </section>
+  <section>
+    <h2>Threads</h2>
+    <ul>{{ range .threads }}{{ $n := len (partial "anthology-comments.html" .) }}<li><a href="{{ .RelPermalink }}">{{ truncate 110 "…" (partial "seo-text.html" .) }}</a><span class="idea-meta">{{ .Params.from_name | default "A member" }}, {{ (time.AsTime .Params.created_time).Format "Jan 2, 2006" }} · {{ lang.FormatNumber 0 $n }} {{ cond (eq $n 1) "comment" "comments" }}</span></li>{{ end }}</ul>
+  </section>
+  <section>
+    <h2>Books</h2>
+    <ul>{{ range .books }}<li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ with .Params.author }}<span class="idea-meta">{{ . }}</span>{{ end }}</li>{{ end }}</ul>
+  </section>
+  <section class="idea-other">
+    <h2>The other side</h2>
+    <p>The quotes above are their authors' claims, not legal advice. These pages dispute them, or give the ordinary meaning.</p>
+    <ul>
+      {{ range .other }}<li><a href="{{ .url }}">{{ .title }}</a><span class="idea-meta">{{ .note }}</span></li>{{ end }}
+      {{ with where .terms "tfd" "ne" nil }}<li>In a legal dictionary: {{ range $i, $t := . }}{{ if $i }}, {{ end }}<a href="{{ $t.tfd }}">{{ $t.term }}</a>{{ end }}<span class="idea-meta">The Free Dictionary's legal dictionary, another site</span></li>{{ end }}
+    </ul>
+  </section>
+</div>

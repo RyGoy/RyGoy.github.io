@@ -1,0 +1,271 @@
+# The ten ideas (/ideas/, layouts/partials/idea.html), in the order they are listed. Chosen by hand from the archive.
+# - page: the idea's address. The subjects that had a page before keep it; the rest are in content/ideas/.
+# - question: what a newcomer would ask. The first quote stands as the short answer.
+# - lesson: a lesson of guide/lens. terms: ids in data/dictionary.json. articles, books, threads: addresses on this site.
+# - quotes: "at" is the post, comment (#entry-<id>) or article; "text" is its exact words (" … " for words left out). The
+#   author and date are read from the page. A quote that is not there word for word, or an unknown address, fails the build.
+# - other_side: who disputes or judges the claim ("at": a page, a comment or a heading of a page). "note" is this site's own summary, never put in anyone's mouth.
+#   Ordinary legal definitions of the terms are added by the template.
+
+[[ideas]]
+slug = "accounting"
+title = "Accounting"
+page = "/accounting"
+question = "Why does the archive say everything comes down to accounting?"
+lesson = "/accounting/lens/01-it-all-comes-down-to-accounting"
+terms = ["accounting", "account", "credit", "debt", "surety"]
+articles = ["/articles/chris-schulte/an-article-about-accounting", "/articles/chris-schulte/as-dumbed-down-as-i-can-make-it", "/articles/various-authors/for-there-to-be-an-accounting-there-must-be-a-contract", "/articles/scott-duncan/putting-it-all-together"]
+threads = ["/vol_ii/462493170453287_513428608693076", "/vol_vi/462493170453287_656985224337413", "/vol_xiii/462493170453287_964533816915884"]
+books = ["/library/the-accounting-game"]
+[[ideas.quotes]]
+at = "/articles/scott-duncan/lies-and-lying-liars-who-lie-about-the-liaes-they-tell/"
+text = 'LEGAL is simply the LAW of SURETY and ACCOUNTING.'
+[[ideas.quotes]]
+at = "/vol_xiii/462493170453287_955376827831583/"
+text = 'It all comes down to money. What you know as "law" is the by-product of money.'
+[[ideas.quotes]]
+at = "/articles/chris-schulte/who-does-the-world-owe-53-trillion-dollars-to/"
+text = 'The accounting is how you follow the money.'
+[[ideas.other_side]]
+at = "/library/netolitzky-opca-magic-and-ceremony/"
+note = "Donald Netolitzky, a lawyer at the Alberta court, on what courts call pseudolaw: rules that copy the look of law but come from no source a court recognises."
+[[ideas.other_side]]
+at = "/library/quatloosers/"
+note = "What the Quatloos forum answered to Scott Duncan's claims, post by post."
+
+[[ideas]]
+slug = "surety"
+title = "Surety"
+page = "/ideas/surety"
+question = "Who has to pay when what is owed isn't paid?"
+lesson = "/accounting/lens/05-surety-the-responsible-party"
+terms = ["surety", "liability", "liable", "limited-liability", "bond"]
+articles = ["/articles/scott-duncan/surety-for-idiots", "/articles/various-authors/transferring-responsibility", "/articles/various-authors/whos-on-first-for-idiots"]
+threads = ["/vol_i/462493170453287_490608044308466", "/vol_i/462493170453287_480688621967075", "/vol_iv/462493170453287_604456696256933"]
+books = ["/library/netolitzky-opca-magic-and-ceremony"]
+[[ideas.quotes]]
+at = "/articles/scott-duncan/what-is-the-diffrence-between-legal-and-lawful/"
+text = 'Surety simply means “responsible party”.'
+[[ideas.quotes]]
+at = "/vol_i/462493170453287_490608044308466/"
+text = 'In any courtroom proceeding in the western world, SURETY IS PRESUMED, and it must be deflected from you.'
+[[ideas.quotes]]
+at = "/vol_vi/462493170453287_682875428415059/#entry-683430905026178"
+text = 'Liability is PASSED in BUSINESS channels.'
+[[ideas.other_side]]
+at = "/library/quatloosers/#surety"
+note = "A Quatloos poster says this is Robert Menard's “security of the person” theory again. The page sets the two side by side."
+[[ideas.other_side]]
+at = "/library/netolitzky-opca-magic-and-ceremony/"
+note = "Netolitzky counts getting out of debts and charges among the usual aims of pseudolaw in Canada's courts."
+
+[[ideas]]
+slug = "agency"
+title = "Agency"
+page = "/agency"
+question = "When you act for someone else, who is responsible?"
+lesson = "/accounting/lens/07-trust-and-the-trustee"
+terms = ["agency", "agent", "person", "undertaking"]
+articles = ["/articles/scott-duncan/agency-for-idiots", "/articles/scott-duncan/persons-for-idiots", "/agency/the-law-of-agency"]
+threads = ["/vol_viii/462493170453287_740369072665694", "/vol_viii/462493170453287_731600073542594", "/vol_vii/462493170453287_714163491952919"]
+books = ["/library/weiss-concise-trustee-handbook"]
+[[ideas.quotes]]
+at = "/vol_iv/462493170453287_604456696256933/#entry-756494814386453"
+text = 'The Principal is SURETY, not the AGENT.'
+[[ideas.quotes]]
+at = "/vol_viii/462493170453287_731600073542594/#entry-786330924736175"
+text = 'If the PRINCIPAL claims the AGENT acted without AUTHORIZATION, the AGENT MOST CERTAINLY has surety!'
+[[ideas.quotes]]
+at = "/vol_viii/462493170453287_734033383299263/#entry-750070815028853"
+text = "It's not YOUR NAME. It's THEIRS. Legally YOU are the only PARTY AUTHORIZED to use it, but you are NOT the principal. You are merely AGENT."
+[[ideas.quotes]]
+at = "/articles/scott-duncan/agency-for-idiots/"
+text = 'The sole purpose of a PERSON is to act as a LEGAL AGENT.'
+[[ideas.other_side]]
+at = "/library/netolitzky-opca-magic-and-ceremony/"
+note = "Netolitzky finds no precedent at all for the “Strawman”, a second legal self that can be cut away from you."
+[[ideas.other_side]]
+at = "/library/quatloosers/#measured-against-the-opca-article"
+note = "Whether Scott Duncan's PERSON is that same strawman: the forum says it is, and this page argues it is not."
+
+[[ideas]]
+slug = "trusts"
+title = "Trusts"
+page = "/ideas/trusts"
+question = "Who holds the property, and who is it held for?"
+lesson = "/accounting/lens/07-trust-and-the-trustee"
+terms = ["trust", "trustee", "beneficiary", "grantor", "public-trust"]
+articles = ["/articles/various-authors/trustees-in-commerce", "/articles/various-authors/those-who-mis-trust", "/articles/chris-schulte/trust-but-verify", "/title&property/maxims-of-equity"]
+threads = ["/vol_iv/462493170453287_596194293749840", "/vol_iv/462493170453287_573236309378972", "/vol_v/462493170453287_609146079121328"]
+books = ["/library/weiss-concise-trustee-handbook"]
+[[ideas.quotes]]
+at = "/articles/scott-duncan/obiter-dictum-meades-v-meads-for-idiots/"
+text = 'There are three PARTIES in a TRUST'
+[[ideas.quotes]]
+at = "/vol_i/462493170453287_485784274790843/#entry-490499764319294"
+text = 'When you create a LIMITED LIABILITY CORPORATION, you and the Governmaent are acting as GRANTORS - This ends upon creation and the GRANTORS have no further say.'
+[[ideas.quotes]]
+at = "/vol_viii/462493170453287_756770651025536/#entry-759182050784396"
+text = 'AN AGENT IS ALWAYS A TRUSTEE! ALWAYS!'
+[[ideas.other_side]]
+at = "/title&property/ownership-control-and-dispute-resolution/"
+note = "Trusts as the ordinary law describes them: the trustee holds legal title, and the beneficiary holds the benefit."
+[[ideas.other_side]]
+at = "/library/netolitzky-opca-magic-and-ceremony/"
+note = "Netolitzky on homemade documents that copy the look of legal power."
+
+[[ideas]]
+slug = "title-and-property"
+title = "Title and Property"
+page = "/title&property"
+question = "What do you own when you hold title?"
+lesson = "/accounting/lens/04-title-is-all-that-is-sold"
+terms = ["title", "property", "ownership", "owner", "lien", "public-record"]
+articles = ["/articles/scott-duncan/lien-your-name", "/title&property/ownership-control-and-dispute-resolution", "/title&property/maxims-of-equity"]
+threads = ["/vol_iv/462493170453287_595173040518632", "/vol_iii/462493170453287_563950750307528", "/vol_xiii/462493170453287_948042318565034"]
+books = ["/library/locke-two-treatises-of-government"]
+[[ideas.quotes]]
+at = "/vol_i/462493170453287_481479325221338/#entry-481489625220308"
+text = 'Title is all that is sold.'
+[[ideas.quotes]]
+at = "/vol_i/462493170453287_488326607869943/#entry-489908367711767"
+text = '''"Property is mere TITLE". You are only a "tennant". You don't OWN it like other property.'''
+[[ideas.quotes]]
+at = "/vol_iv/462493170453287_573236309378972/#entry-576416412394295"
+text = 'You REGISTER (transfer title) your VEHICLE, and it becomes Government (Trust) property. You still OWN it, but it is FIDUCIARY OWNERSHIP.'
+[[ideas.other_side]]
+at = "/title&property/ownership-control-and-dispute-resolution/"
+note = "Title as the ordinary law describes it: the formal, recorded ownership, with registration as the evidence of who owns what."
+
+[[ideas]]
+slug = "bills-of-exchange"
+title = "Bills of Exchange"
+page = "/bills-of-exchange"
+question = "How does a written order move a debt?"
+lesson = "/accounting/lens/08-tender-and-discharge"
+terms = ["bill", "drawer", "drawee", "payee", "endorsed", "negotiable-instrument", "remittance"]
+articles = ["/articles/scott-duncan/proper-notice-for-idiots", "/articles/various-authors/show-me-the-money"]
+threads = ["/vol_ii/462493170453287_525443440824926", "/vol_vi/462493170453287_682710385098230", "/vol_xiv/462493170453287_1011965588839373"]
+books = ["/library/uncitral-bills-of-exchange-convention", "/library/uniform-commercial-code"]
+[[ideas.quotes]]
+at = "/vol_iii/462493170453287_548223475213589/#entry-548291748540095"
+text = '''
+PAYEE = BENEFICIARY
+DRAWER = TRUSTEE
+DRAWEE = SURETY'''
+[[ideas.quotes]]
+at = "/vol_iii/462493170453287_532937380075532/#entry-532943700074900"
+text = 'REMITTANCE - Advice to a SECURED PARTY on how to DISCHARGE the debt.'
+[[ideas.quotes]]
+at = "/vol_xi/462493170453287_877352718967328/#entry-877410125628254"
+text = "One thing I KNOW to be very important with bills of exchange is; if it doesn't come back as being refused, then it is ACCEPTED."
+[[ideas.other_side]]
+at = "/vol_xv/462493170453287_1046664428702822/#entry-1046678428701422"
+note = "Pete Daoust reports a judge telling him in court that his documents were not bills of exchange, because the Act asks for two signatures."
+[[ideas.other_side]]
+at = "/library/netolitzky-opca-magic-and-ceremony/"
+note = "Netolitzky on silence as consent: courts answer that a contract can't be forced on someone who simply doesn't reply."
+
+[[ideas]]
+slug = "insurance"
+title = "Insurance"
+page = "/insurance"
+question = "What are you buying when you buy insurance?"
+lesson = "/accounting/lens/05-surety-the-responsible-party"
+terms = ["insurance", "underwrite", "surety", "social-insurance-number"]
+articles = ["/articles/scott-duncan/insurance-for-the-inept", "/insurance/someone-else-does-the-time"]
+threads = ["/vol_iii/462493170453287_535384496497487", "/vol_vii/462493170453287_700649493304319", "/vol_xi/462493170453287_861638530538747"]
+books = ["/library/hamburg-rules"]
+[[ideas.quotes]]
+at = "/insurance/someone-else-does-the-time/"
+text = 'Your insurer is a surety for your accidents and your liability.'
+[[ideas.quotes]]
+at = "/vol_iii/462493170453287_535384496497487/"
+text = 'They socially-engineer concepts like INSURANCE so they are elevated from blatant unethical FRAUD to a necessity for daily life, and they will say you are foolish, or a bad person, for not having INSURANCE.'
+[[ideas.quotes]]
+at = "/vol_vi/462493170453287_662464663789469/#entry-662486657120603"
+text = 'Certification is the INSURANCE for a BILL OF EXCHANGE'
+[[ideas.other_side]]
+at = "/insurance/someone-else-does-the-time/#what-your-insurer-actually-is"
+note = "Not everyone here calls it fraud: this article explains insurance as a promise to pay on your behalf, and where insurers draw the line."
+
+[[ideas]]
+slug = "money"
+title = "Money"
+page = "/ideas/money"
+question = "What is money, and what does it record?"
+lesson = "/accounting/lens/06-money-is-debt-in-transit"
+terms = ["money", "money-of-account", "money-of-exchange", "legal-tender", "currency", "cash"]
+articles = ["/articles/tara-duncan/a-few-words-on-legal-tender", "/articles/scott-duncan/its-not-bitcoin-its-the-blockchain", "/articles/chris-schulte/who-does-the-world-owe-53-trillion-dollars-to", "/articles/various-authors/attorney-general-money"]
+threads = ["/vol_i/462493170453287_462528253783112", "/vol_viii/462493170453287_736283879740880", "/vol_iii/462493170453287_532494196786517"]
+books = ["/library/macmillan-commission-1933", "/library/private-enterprise-money"]
+[[ideas.quotes]]
+at = "/articles/scott-duncan/lien-your-name/"
+text = 'money is simply DEBT IN TRANSIT.'
+[[ideas.quotes]]
+at = "/vol_xiii/462493170453287_948042318565034/#entry-948089958560270"
+text = 'Your money is only as good as your law, and your law is only as good as your money.'
+[[ideas.quotes]]
+at = "/vol_vi/462493170453287_685294971506438/"
+text = 'LEGAL TENDER is NOT MONEY, NOR is it CURRENCY. It is ATTACHED to money/currency.'
+[[ideas.quotes]]
+at = "/vol_xiv/462493170453287_981483405220925/#entry-985202784848987"
+text = "If you can buy good/services with it, it's MONEY OF EXCHANGE. The rest is MONEY OF ACCOUNT."
+[[ideas.other_side]]
+at = "/library/navigating-ai/#what-it-got-right"
+note = "Scott Duncan says statutes bind you when you use money. The courts hold that they bind by Parliament's authority, whether or not you use money."
+[[ideas.other_side]]
+at = "/library/quatloosers/#tender"
+note = "How the Quatloos forum answered his definition of tender."
+
+[[ideas]]
+slug = "legal-and-lawful"
+title = "Legal and Lawful"
+page = "/ideas/legal-and-lawful"
+question = "Is there a difference between legal and lawful?"
+lesson = "/accounting/lens/01-it-all-comes-down-to-accounting"
+terms = ["legal", "lawful", "law", "legalese", "unlawful"]
+articles = ["/articles/scott-duncan/what-is-the-diffrence-between-legal-and-lawful", "/articles/scott-duncan/legalese-for-idiots", "/articles/tara-duncan/a-few-words-on-language"]
+threads = ["/vol_v/462493170453287_606995862669683", "/vol_iii/462493170453287_548603348508935", "/vol_xii/462493170453287_888758267826773"]
+books = ["/library/bastiat-the-law"]
+[[ideas.quotes]]
+at = "/vol_v/462493170453287_606995862669683/"
+text = 'In Western society LEGAL means Acts and Statutes enacted by Parliament/Congress with the FORCE OF LAW, and with the consent of the governed.'
+[[ideas.quotes]]
+at = "/vol_v/462493170453287_606995862669683/"
+text = "If you're not killing somebody, and you're not robbing somebody, and you're not deceiving somebody, it is safe to presume that whatever you do is, in fact, LAWFUL."
+[[ideas.quotes]]
+at = "/vol_xii/462493170453287_888166014552665/"
+text = 'Legalese is a massive forest of redefined words.'
+[[ideas.other_side]]
+at = "/library/navigating-ai/#what-it-got-right"
+note = "The courts hold that legislation binds by Parliament's authority. Consent is his reason, not theirs."
+[[ideas.other_side]]
+at = "/articles/various-authors/the-origins-of-pseudo-law/"
+note = "Where the label “pseudolaw” comes from, and whether it fits."
+
+[[ideas]]
+slug = "jurisdiction"
+title = "Jurisdiction"
+page = "/ideas/jurisdiction"
+question = "When do a court's rules apply to you?"
+lesson = "/accounting/lens/08-tender-and-discharge"
+terms = ["jurisdiction", "consent", "joinder", "admiralty"]
+articles = ["/articles/various-authors/understanding-jurisdiction", "/articles/scott-duncan/joinder-for-idiots", "/articles/scott-duncan/omnijurisdictional-notice"]
+threads = ["/vol_i/462493170453287_481209285248342", "/vol_i/462493170453287_484745448228059", "/vol_i/462493170453287_488326607869943", "/vol_i/462493170453287_496959180340019"]
+books = ["/library/stone-canadas-admiralty-court"]
+[[ideas.quotes]]
+at = "/articles/various-authors/understanding-jurisdiction/"
+text = 'Jurisdiction (oath spoken) is a pretty simple matter. Either you are subject to jurisdiction, by having really sworn an oath, or you are not.'
+[[ideas.quotes]]
+at = "/vol_i/462493170453287_481209285248342/"
+text = "The court offers you the right to claim sovereignty IN THEIR JURISDICTION, WITH FULL SOVEREIGN STATUS all the time. There's a catch; you MUST wait for them to offer it."
+[[ideas.quotes]]
+at = "/vol_xii/462493170453287_888758267826773/#entry-888769297825670"
+text = "It doesn't matter which jurisdiction. If it doesn't fit into THAT SPECIFIC MODEL, then IT'S WRONG."
+[[ideas.other_side]]
+at = "/library/navigating-ai/#what-it-got-right"
+note = "The courts hold that legislation binds by Parliament's authority. The oath is the article's reason, not theirs."
+[[ideas.other_side]]
+at = "/library/netolitzky-opca-magic-and-ceremony/"
+note = "Netolitzky on people who claim special authority, or immunity from the state, and what courts answer."

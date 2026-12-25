@@ -1,0 +1,25 @@
+{{- /* The three ways into the site: learn it, look it up, read the archive. On the home page (partials/home-front.html) and
+   the page for a wrong address (404.html). Context: dict "page" and "heading" (the headings' tag, h2 or h3). */ -}}
+{{- $n := partialCached "archive-counts.html" .page -}}
+{{- $lens := site.GetPage "/accounting/lens" -}}
+<div class="doors">
+  <section class="door">
+    {{ printf "<%s>Learn it</%s>" .heading .heading | safeHTML }}
+    <p>{{ len $lens.RegularPages }} short lessons, about ten minutes each. No accounting needed.</p>
+    <p class="door-ways"><a class="door-main" href="{{ $lens.RelPermalink }}">Start the lessons</a></p>
+  </section>
+  <section class="door">
+    {{ printf "<%s>Look it up</%s>" .heading .heading | safeHTML }}
+    <form class="door-search" action="{{ "search/" | relURL }}" role="search">
+      <label class="sr-only" for="door-query">Search the archive</label>
+      <input id="door-query" type="search" name="q" placeholder="surety, trust…" required>
+      <button type="submit">Search</button>
+    </form>
+    <p class="door-ways"><a href="{{ "dictionary/" | relURL }}">Browse the dictionary</a></p>
+  </section>
+  <section class="door">
+    {{ printf "<%s>Read the archive</%s>" .heading .heading | safeHTML }}
+    <p>{{ $n.volumes }} volumes of the original posts, in order.</p>
+    <p class="door-ways"><a href="{{ site.Home.RelPermalink }}#volumes">Choose a date</a> <a href="{{ "most-discussed/" | relURL }}">Most discussed</a></p>
+  </section>
+</div>

@@ -1,0 +1,17 @@
+{{- /* Returning partial (use via partialCached, keyed by volume): post ID → dict "prev" and "next", the posts before and
+       after it in its volume by time; "month" ("July 2013"), "n" and "of", its number among that month's posts. The numbers are
+       the ones readers cite ("Vol. III, July 2013, post 12"): adding a post to a volume would renumber the ones after it in its
+       month. Context: the volume's page. */ -}}
+{{- $order := newScratch -}}
+{{- $posts := (where .Pages "Params.id" "!=" nil).ByParam "created_time" -}}
+{{- range $posts }}{{ $m := (time.AsTime .Params.created_time).Format "January 2006" }}{{ $order.SetInMap "months" $m (add 1 (index ($order.Get "months" | default dict) $m | default 0)) }}{{ end -}}
+{{- $month := "" }}{{ $n := 0 -}}
+{{- range $i, $post := $posts -}}
+  {{- $m := (time.AsTime .Params.created_time).Format "January 2006" -}}
+  {{- $n = cond (eq $m $month) (add $n 1) 1 }}{{ $month = $m -}}
+  {{- $near := dict "month" $m "n" $n "of" (index ($order.Get "months") $m) -}}
+  {{- if gt $i 0 }}{{ $near = merge $near (dict "prev" (index $posts (sub $i 1))) }}{{ end -}}
+  {{- if lt (add $i 1) (len $posts) }}{{ $near = merge $near (dict "next" (index $posts (add $i 1))) }}{{ end -}}
+  {{- $order.SetInMap "posts" (string $post.Params.id) $near -}}
+{{- end -}}
+{{- return ($order.Get "posts" | default dict) -}}
