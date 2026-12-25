@@ -1,7 +1,6 @@
-// Share buttons on each article (partials/article.html) and on each post and comment
-// (partials/entry.html). They open the browser's share sheet, or copy the link
-// where there is none. They stay hidden without JavaScript, or when the browser can do neither (the
-// clipboard needs https or localhost).
+// Share buttons on each article (partials/article.html) and on each post and comment (partials/entry.html). They open the
+// browser's share menu, and stay hidden where it has none: there "Copy link" beside them does the same. Copying needs https
+// or localhost.
 const canShare = typeof navigator.share === 'function';
 const canCopy = Boolean(navigator.clipboard && navigator.clipboard.writeText);
 
@@ -29,22 +28,12 @@ if (canCopy) {
   });
 }
 
-if (canShare || canCopy) {
+if (canShare) {
   document.documentElement.classList.add('can-share');
 
   document.addEventListener('click', (event) => {
     const button = event.target.closest('.share-button');
-    if (!button) return;
-
-    const url = shareUrl(button);
-    if (canShare) {
-      // Rejects when the visitor closes the share sheet; nothing to report then.
-      navigator.share({ title: document.title, url }).catch(() => {});
-    } else {
-      navigator.clipboard.writeText(url).then(
-        () => flash(button, 'Link copied'),
-        () => flash(button, "Couldn't copy"),
-      );
-    }
+    // Rejects when the visitor closes the share menu; nothing to report then.
+    if (button) navigator.share({ title: document.title, url: shareUrl(button) }).catch(() => {});
   });
 }

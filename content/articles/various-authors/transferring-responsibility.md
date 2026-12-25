@@ -169,6 +169,8 @@ The Canada Revenue Agency seemed compelled to respond after we liened their acco
 
 ![CRA-response-4](/images/articles/transferring-responsibility/cra-response-4.webp)
 
+![CRA-response-5](/images/articles/transferring-responsibility/cra-response-5.webp)
+
 ![Proof](/images/articles/transferring-responsibility/proof.webp)
 
 ---
