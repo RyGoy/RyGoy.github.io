@@ -18,7 +18,7 @@ description = "An archive of THE TENDER FOR LAW Facebook group, 2013 to 2018: it
 # Copy citation; a long thread comes in parts; the reader's place, posts read and bookmarks stay in their own browser
 # (static/js/book.js). Folder names; a volume not listed keeps its cards and boxed comments.
 [params.reading_view]
-volumes = ["vol_iii"]
+volumes = ["vol_i", "vol_ii", "vol_iii", "vol_iv", "vol_v", "vol_vi", "vol_vii", "vol_viii", "vol_ix", "vol_x", "vol_xi", "vol_xii", "vol_xiii", "vol_xiv", "vol_xv", "vol_xvi", "vol_xvii", "vol_xviii", "vol_xix"]
 
 # The Telegram bot (telegram-bot/README.md; where it runs: docs/hosting.md).
 [params.telegram]

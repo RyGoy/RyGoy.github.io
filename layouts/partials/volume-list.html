@@ -12,7 +12,7 @@
 {{ $groups := .Pages.GroupByParamDate "created_time" "January 2006" "asc" }}
 {{ if $book }}<section class="book-start reading-column" aria-label="Reading this volume" data-volume="{{ .Section }}" data-total="{{ len $order }}">
   {{ with index $groups 0 }}{{ with index (.Pages.ByParam "created_time") 0 }}<a class="book-continue" href="{{ .RelPermalink }}">Start reading</a>{{ end }}{{ end }}
-  <p class="book-progress">{{ len $groups }} chapters, {{ len $order }} posts</p>
+  <p class="book-progress">{{ len $groups }} chapter{{ if ne (len $groups) 1 }}s{{ end }}, {{ len $order }} post{{ if ne (len $order) 1 }}s{{ end }}</p>
   <a href="{{ "bookmarks/" | relURL }}">My bookmarks</a>
 </section>{{ end }}
 <div class="reading-column volume-posts{{ if $book }} is-contents{{ end }}">
