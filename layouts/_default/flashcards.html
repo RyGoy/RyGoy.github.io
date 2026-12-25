@@ -1,4 +1,5 @@
 {{ define "main" }}
+<link rel="stylesheet" href="{{ "css/flashcards-scene.css" | relURL }}">
 {{/* Every file in data/flashcards/ is a deck. Format and rules: docs/flashcards.md. */}}
 {{ $kinds := slice "asset" "liability" "equity" "income" "expense" }}
 {{ $decks := slice }}
@@ -52,10 +53,15 @@
   {{/* Balance the Force: a lightsaber for each side of the entry (js/flashcards.js, "The sabers"), debit on the left and
        credit on the right. The words beneath say the same as the blades. */}}
   <div class="fc-duel" hidden>
-    <div class="fc-stage" aria-hidden="true"><span class="fc-saber is-debit"><i></i></span><span class="fc-saber is-credit"><i></i></span><b class="fc-spark"></b></div>
-    <dl class="fc-sides"><div><dt>Debit</dt><dd class="fc-side-debit"></dd></div><div><dt>Credit</dt><dd class="fc-side-credit"></dd></div></dl>
+    {{ partial "flashcards-scene.html" . }}
   </div>
-  <p class="fc-status" hidden><span class="fc-rank"></span><span class="fc-score" aria-live="polite"></span></p>
+  <p class="fc-status" hidden><span class="fc-rank-line"><span class="fc-medals" aria-hidden="true"></span><span class="fc-rank"></span></span><span class="fc-score" aria-live="polite"></span></p>
+  {{/* The route: a stop for each card, and a ship at the one being played. "Card 3 of 12" says the same. */}}
+  <div class="fc-route" aria-hidden="true" hidden><span class="fc-stops"></span><span class="fc-ship"><svg viewBox="0 0 48 28">
+    <g class="is-force"><path d="M2 13l14-3 22-1 8 5-8 4-22-1-14-2zM10 3h20v3H10zM10 22h20v3H10z" fill="#e9edf2"/><path d="M14 5l6 5M14 23l6-6" stroke="#e9edf2" stroke-width="2"/><path d="M12 11h10v2H12zM10 3h4v3h-4zM10 22h4v3h-4z" fill="#d8323f"/><path d="M27 9q4-4 8 0z" fill="#2b3442"/><circle cx="4" cy="14" r="2" fill="#ff9ad0"/></g>
+    <g class="is-trooper"><path d="M14 1h20l7 13-7 13H14L7 14z" fill="#2b323a" stroke="#c9d1d9" stroke-width="2"/><path d="M24 1v26M7 14h34M14 1l20 26M34 1L14 27" stroke="#c9d1d9"/><circle cx="24" cy="14" r="6.5" fill="#aab4be" stroke="#1c2127"/><circle cx="24" cy="14" r="3" fill="#1c2127"/></g>
+    <g class="is-hunter"><path d="M3 16q4-11 20-12 14 0 20 7 4 5-2 8-20 7-38-3z" fill="#7d8a5c"/><path d="M24 4q10-1 16 6l-12 2z" fill="#b5402e"/><path d="M34 9l7 3-8 1z" fill="#e9d9a0"/><path d="M12 19l-4 7h9l7-5z" fill="#59643f"/><circle cx="5" cy="15" r="2" fill="#ffb45e"/></g>
+  </svg></span></div>
   <form class="fc-card" hidden>
     <p class="eyebrow fc-progress"></p>
     <h2 class="fc-prompt" tabindex="-1"></h2>

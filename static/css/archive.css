@@ -1233,22 +1233,7 @@ iframe.video-embed { border: 1px solid var(--line); }
 .fc-toolbar button:disabled { opacity: .45; cursor: default; }
 .fc-toolbar button[aria-pressed="true"] { border-width: 2px; font-weight: 700; }
 .fc-status { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem 1.5rem; margin: 0 0 1rem; font-variant-numeric: tabular-nums; }
-/* The two sabers: debit's hilt at the left edge and credit's at the right, on a patch of night whatever the theme. */
-.fc-duel { margin-bottom: .75rem; scroll-margin-top: .5rem; color: #f2f5fa; background: radial-gradient(ellipse at 50% 40%, #1a2438, #05070d 75%); border: 1px solid #39445c; border-radius: 6px; overflow: hidden; }
-.fc-stage { position: relative; height: 5rem; }
-.fc-saber { position: absolute; top: 50%; left: 1rem; width: calc(50% - 1.1rem); height: .5rem; margin-top: -.25rem; transform-origin: 0 50%; transition: transform .5s ease-out, width .5s ease-out; }
-.fc-saber.is-credit { left: auto; right: 1rem; transform: translateY(0) rotate(0deg) translateX(-100%) scaleX(-1); transform-origin: 100% 50%; }
-.fc-saber::before { content: ""; position: absolute; left: 0; top: -.15rem; width: 3rem; height: .8rem; background: repeating-linear-gradient(90deg, #3b4048 0 .3rem, #8d949e .3rem .45rem) .9rem 0 / 1.2rem 100% no-repeat, linear-gradient(#d5d9df, #6c737d 55%, #3b4048); border-radius: 2px; }
-.fc-saber i { position: absolute; left: 3rem; right: 0; top: 0; bottom: 0; background: #fff; border-radius: 0 1rem 1rem 0; box-shadow: 0 0 .3rem .15rem var(--blade), 0 0 1.2rem .3rem var(--blade); transform: scaleX(0); transform-origin: 0 50%; opacity: 0; transition: transform .35s ease-out, opacity .1s; }
-.fc-saber.is-debit { --blade: #3d9bff; } .fc-saber.is-credit { --blade: #35d05f; }
-.has-debit .is-debit i, .has-credit .is-credit i { transform: none; opacity: 1; }
-.is-balanced .is-debit { width: calc(50% + 1rem); transform: translateY(1.1rem) rotate(calc(-1 * var(--cross, 4deg))); }
-.is-balanced .is-credit { width: calc(50% + 1rem); transform: translateY(1.1rem) rotate(var(--cross, 4deg)) translateX(-100%) scaleX(-1); }
-.fc-spark { position: absolute; left: 50%; top: 50%; width: 5rem; height: 5rem; margin: -2.9rem 0 0 -2.5rem; background: radial-gradient(circle, #fff 0 12%, #fff8 22%, transparent 65%); opacity: 0; transform: scale(.3); transition: opacity .3s .35s, transform .4s .35s; }
-.is-balanced .fc-spark { opacity: .9; transform: none; }
-.is-off .fc-saber i { animation: fc-flicker 1.2s ease-in-out; }
-@keyframes fc-flicker { 0%, 100% { opacity: 1; } 25% { opacity: .15; } 50% { opacity: .9; } 75% { opacity: .3; } }
-@media (prefers-reduced-motion: reduce) { .fc-saber, .fc-saber i, .fc-spark { transition: none; animation: none !important; } }
+/* The sabers, their backdrop, the droid, the route and the cards' Allegiance colours are in flashcards-scene.css. */
 .fc-sides { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 0; padding: 0 1rem .7rem; }
 .fc-sides div:last-child { text-align: right; }
 .fc-sides dt { font-weight: 700; }
@@ -1289,7 +1274,7 @@ iframe.video-embed { border: 1px solid var(--line); }
 .fc-accounts { margin: 0 0 1rem; padding: 0; list-style: none; }
 .fc-accounts li { display: grid; grid-template-columns: minmax(0, 1fr) 7em 7em; align-items: center; gap: .3rem .6rem; padding: .45rem .5rem; border-bottom: 1px solid var(--card-line); }
 .fc-account-name { font-size: 1.05em; }
-.fc-pick { position: relative; display: flex; align-items: center; justify-content: center; min-height: 3rem; border: 2px solid var(--card-muted); border-radius: 4px; background: #fffaf0; cursor: pointer; user-select: none; }
+.fc-pick { position: relative; display: flex; align-items: center; justify-content: center; min-height: 3rem; border: 2px solid var(--card-muted); border-radius: 4px; background: var(--card-key, #fffaf0); cursor: pointer; user-select: none; }
 .fc-pick input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: inherit; }
 .fc-pick:hover { border-color: var(--card-ink); }
 .fc-pick:has(:checked) { color: #fff; font-weight: 700; border-color: transparent; background: #14508c; }
@@ -1306,7 +1291,6 @@ iframe.video-embed { border: 1px solid var(--line); }
   .fc-accounts li { grid-template-columns: 1fr 1fr; padding-inline: 0; }
   .fc-account-name { grid-column: 1 / -1; font-weight: 600; }
   .fc-card { margin-right: .6rem; padding-inline: 1rem; box-shadow: .3rem .3rem 0 -1px #d2c6aa, .6rem .6rem 0 -2px #b3a688, 0 1rem 2rem #000b; }
-  .fc-stage { height: 4rem; --cross: 7deg; }
   .fc-answer-bar { gap: .4rem; padding-block: .6rem .5rem; }
   .fc-answer { flex-basis: 100%; line-height: 1.35; }
   .fc-check, .fc-next, .fc-again { width: 100%; }

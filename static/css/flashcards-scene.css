@@ -1,0 +1,89 @@
+/* The flash card game's Star Wars dressing (partials/flashcards-scene.html, js/flashcards.js): the stage, the sabers, the droid,
+   the route, the medals, and the cards in each Allegiance's colours (Hunter has no data-theme, Trooper is light, Force dark).
+   It decorates: every fact it shows is also said in words. Sizes, buttons and layout are in archive.css. */
+.fc-duel { margin-bottom: .75rem; scroll-margin-top: .5rem; color: #f2f5fa; background: #0a0d16; border: 1px solid #39445c; border-radius: 8px; overflow: hidden; }
+.fc-stage { position: relative; height: 9rem; overflow: hidden; border-bottom: 1px solid #ffffff2b; --cross: 4deg; --hilt: 5.4rem; }
+.fc-scene, .fc-ship g { display: none; }
+.fc-scene { position: absolute; inset: 0; width: 100%; height: 100%; }
+:root:not([data-theme]) :is(.fc-scene, .fc-ship g).is-hunter, :root[data-theme="light"] :is(.fc-scene, .fc-ship g).is-trooper, :root[data-theme="dark"] :is(.fc-scene, .fc-ship g).is-force { display: block; }
+.fc-episode { position: absolute; top: .6rem; left: 0; right: 0; margin: 0; padding-inline: 1rem; font-size: 1rem; line-height: 1.35; text-align: center; color: #ffe27a; text-shadow: 0 0 .5rem #000, 0 0 .2rem #000; transform: perspective(12rem) rotateX(14deg); transition: opacity .3s; }
+:is(.is-balanced, .is-off) .fc-episode { opacity: 0; }
+.fc-episode b { display: block; font-family: var(--display); letter-spacing: .2em; text-transform: uppercase; }
+
+/* A saber: hilt at the outer edge, blade to the middle. Debit is always blue and credit green, as on the buttons. */
+.fc-saber { position: absolute; top: 64%; left: .75rem; width: calc(50% - .85rem); height: .55rem; margin-top: -.27rem; transform-origin: 0 50%; transition: transform .5s ease-out, width .5s ease-out; }
+.fc-saber.is-credit { left: auto; right: .75rem; transform: translateY(0) rotate(0deg) translateX(-100%) scaleX(-1); transform-origin: 100% 50%; }
+.fc-hilt { position: absolute; left: 0; top: 50%; width: var(--hilt); height: auto; transform: translateY(-50%); filter: drop-shadow(0 2px 3px #000); }
+.fc-saber i { position: absolute; left: calc(var(--hilt) - .3rem); right: 0; top: 0; bottom: 0; background: linear-gradient(var(--blade) 0, #fff 30% 70%, var(--blade) 100%); border-radius: 0 1rem 1rem 0; box-shadow: 0 0 .25rem .1rem var(--blade), 0 0 1.1rem .3rem var(--blade), 0 0 2.4rem .3rem var(--blade); transform: scaleX(0); transform-origin: 0 50%; opacity: 0; transition: transform .35s ease-out, opacity .1s; }
+:is(.fc-saber, .fc-light).is-debit { --blade: #3d9bff; } :is(.fc-saber, .fc-light).is-credit { --blade: #35d05f; }
+.has-debit .is-debit i, .has-credit .is-credit i { transform: none; opacity: 1; }
+.is-balanced .fc-saber.is-debit { width: calc(50% + 1rem); transform: translateY(1rem) rotate(calc(-1 * var(--cross))); }
+.is-balanced .fc-saber.is-credit { width: calc(50% + 1rem); transform: translateY(1rem) rotate(var(--cross)) translateX(-100%) scaleX(-1); }
+.fc-light { position: absolute; inset: 0 50% 0 0; background: radial-gradient(ellipse at 55% 100%, var(--blade), transparent 70%); opacity: 0; mix-blend-mode: screen; transition: opacity .5s; }
+.fc-light.is-credit { inset: 0 0 0 50%; }
+.has-debit .fc-light.is-debit, .has-credit .fc-light.is-credit { opacity: .42; }
+.fc-spark { position: absolute; left: 50%; top: var(--spark, 57%); width: 7rem; height: 7rem; margin: -3.5rem 0 0 -3.5rem; background: radial-gradient(circle, #fff 0 8%, #fff7d688 18%, transparent 55%); opacity: 0; transform: scale(.2) rotate(-20deg); }
+.is-balanced .fc-spark { opacity: 1; transform: none; transition: opacity .3s .35s, transform .5s .35s ease-out; }
+.is-off .fc-saber i { animation: fc-flicker 1.2s ease-in-out; }
+@keyframes fc-flicker { 0%, 100% { opacity: 1; } 25% { opacity: .15; } 50% { opacity: .9; } 75% { opacity: .3; } }
+/* A new rank: the stars streak past once, as into hyperspace. */
+.fc-warp { position: absolute; inset: -60%; background: repeating-conic-gradient(from 0deg, transparent 0 5deg, #cfe2ff55 5.4deg, transparent 6deg 11deg); -webkit-mask: radial-gradient(circle, transparent 12%, #000 45%); mask: radial-gradient(circle, transparent 12%, #000 45%); opacity: 0; }
+.is-promoted .fc-warp { animation: fc-warp 2.2s ease-out; }
+@keyframes fc-warp { 0% { opacity: 0; transform: scale(.2); } 35% { opacity: 1; } 100% { opacity: 0; transform: scale(2.4); } }
+
+/* Under the stage: debit's accounts, the droid, credit's accounts, in one row where there is room. */
+.fc-console { display: grid; grid-template-columns: 1fr minmax(0, 22em) 1fr; align-items: center; gap: .3rem .8rem; padding: .5rem 1rem; }
+.fc-console .fc-sides { display: contents; }
+.fc-sides div:last-child { grid-column: 3; }
+.fc-sides dt { font-size: 1em; } .fc-sides div:first-child dt { color: #8cc4ff; } .fc-sides div:last-child dt { color: #7ee79b; }
+.fc-droid { display: flex; align-items: center; gap: .9rem; grid-column: 2; grid-row: 1; justify-content: center; --droid: #2f62c9; }
+:root[data-theme="light"] .fc-droid { --droid: #30353c; } :root:not([data-theme]) .fc-droid { --droid: #56733a; }
+.fc-droid svg { flex: none; width: 2.9rem; height: auto; overflow: visible; }
+.fc-droid-eye { fill: #ff5a4d; } .fc-droid-lamp { fill: #7fd0ff; }
+.is-balanced .fc-droid-eye, .is-balanced .fc-droid-lamp { fill: #62f08a; } .is-off .fc-droid-lamp { fill: #ffb347; }
+.fc-droid-line { position: relative; margin: 0; padding: .5rem .9rem; line-height: 1.4; color: #10131a; background: #e8eef6; border-radius: 8px; }
+.fc-droid-line::before { content: ""; position: absolute; left: -.55rem; top: 50%; margin-top: -.4rem; border: .4rem solid transparent; border-left: 0; border-right: .6rem solid #e8eef6; }
+.fc-droid-head { transform-box: fill-box; transform-origin: 50% 100%; }
+.is-balanced .fc-droid svg { animation: fc-hop .7s ease-out .3s; } .is-off .fc-droid-head { animation: fc-shake 1s ease-in-out .2s; }
+@keyframes fc-hop { 0%, 60%, 100% { transform: none; } 30% { transform: translateY(-.5rem) rotate(-5deg); } 80% { transform: translateY(-.15rem) rotate(3deg); } }
+@keyframes fc-shake { 0%, 100% { transform: none; } 25% { transform: rotate(-12deg); } 60% { transform: rotate(10deg); } }
+
+/* Medals, one per deck, lit when it is finished: kyber crystals, rank plates or credits. */
+.fc-rank-line { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .8rem; }
+.fc-medals { display: flex; gap: .3rem; }
+.fc-medals i { width: .95rem; height: 1.3rem; background: var(--text-dim); opacity: .35; clip-path: polygon(50% 0, 100% 25%, 85% 80%, 50% 100%, 15% 80%, 0 25%); }
+.fc-medals i.is-lit { opacity: 1; background: linear-gradient(120deg, #e9fbff 20%, #5fd2ff 45%, #1c86d8 75%); }
+:root[data-theme="light"] .fc-medals i { height: .95rem; clip-path: none; border: 1px solid #0006; }
+:root[data-theme="light"] .fc-medals i.is-lit { background: linear-gradient(#e2434c 50%, #1f5fb4 50%); }
+:root[data-theme="light"] .fc-medals i.is-lit:nth-child(3n) { background: #e6b32e; }
+:root:not([data-theme]) .fc-medals i { width: 1.1rem; height: 1.1rem; clip-path: circle(50%); }
+:root:not([data-theme]) .fc-medals i.is-lit { background: radial-gradient(circle, #8a5a12 0 22%, #ffe08a 26% 55%, #c98d2b 60%); }
+
+/* The route to the end of the deck. */
+.fc-route { position: relative; height: 2rem; margin: -.5rem 1.9rem .5rem; }
+.fc-stops { position: absolute; inset: 50% 0 auto; display: flex; justify-content: space-between; align-items: center; height: 0; border-top: 2px dashed var(--text-dim); }
+.fc-stops i { flex: none; width: .5rem; height: .5rem; margin: -1px -.25rem 0; border-radius: 50%; background: var(--bg); border: 2px solid var(--text-dim); }
+.fc-stops i.is-right { background: #35d05f; border-color: #35d05f; } .fc-stops i.is-wrong { background: #ffb347; border-color: #ffb347; border-radius: 1px; }
+.fc-stops i:last-child { width: 1.5rem; height: 1.5rem; margin-inline: -.75rem; border: 0; background: radial-gradient(circle at 35% 30%, #fff8, transparent 40%), var(--planet, #c9793a); }
+:root[data-theme="dark"] .fc-stops { --planet: #4a6fd0; } :root[data-theme="light"] .fc-stops { --planet: #7f909e; }
+.fc-ship { position: absolute; top: 50%; left: 0; width: 3rem; margin: -.9rem 0 0 -1.5rem; transition: left .8s ease-in-out; filter: drop-shadow(0 1px 2px #000a); }
+.fc-ship svg { display: block; width: 100%; height: auto; }
+
+/* The cards: a datapad in each Allegiance's colours, with a strip of lights along its top edge. */
+.flashcards .fc-card { border-radius: 10px; }
+.fc-card::before { content: ""; position: absolute; top: .7rem; right: 1.25rem; width: 5.4rem; height: .5rem; background: radial-gradient(circle, var(--card-rule) 45%, transparent 50%) 0 0 / 1.35rem .5rem; opacity: .75; }
+.fc-pick { box-shadow: inset 0 -3px 0 #0002; }
+.fc-pick:has(:checked) { box-shadow: 0 0 .7rem #3d9bffaa, inset 0 0 0 1px #9fd0ff; } .fc-pick:has([name="credit"]:checked) { box-shadow: 0 0 .7rem #35d05faa, inset 0 0 0 1px #9ff0b4; }
+:root[data-theme="light"] .fc-card { --card: #eef1f3; --card-ink: #15191d; --card-muted: #4d5862; --card-rule: #b3121d; --card-line: #7d8a9566; --card-right: #1f6528; --card-wrong: #a8141e; --card-key: #fff; background: linear-gradient(165deg, #fff, var(--card) 60%); border: 2px solid #20262c; box-shadow: .45rem .45rem 0 -1px #aeb8c0, .9rem .9rem 0 -2px #7f8b95, 0 1.5rem 3rem #0006; }
+:root[data-theme="dark"] .fc-card { --card: #17131b; --card-ink: #f6efef; --card-muted: #c0b2b7; --card-rule: #ff6f79; --card-line: #ffffff2e; --card-right: #7fe096; --card-wrong: #ff9196; --card-key: #2a222d; color-scheme: dark; background: linear-gradient(165deg, #241c29, var(--card) 60%); border: 1px solid #7a2630; box-shadow: 0 0 1.4rem #e3283a40, .45rem .45rem 0 -1px #331a22, .9rem .9rem 0 -2px #220f15, 0 1.5rem 3rem #000; }
+:root[data-theme="dark"] .fc-actions button:hover { background: #ffd3d6; }
+@media (max-width: 42rem) {
+  /* The answer is in words beside Check answer and in the result, so the sides' lists give up their room. */
+  .fc-console { display: block; padding: .45rem .8rem; } .fc-console .fc-sides { display: none; } .fc-droid { justify-content: flex-start; } .fc-droid svg { width: 2.4rem; }
+  .fc-rank-line { gap: 0 .8rem; } .flashcards .fc-status { margin-bottom: .6rem; }
+  .fc-stage { height: 6.4rem; --cross: 7deg; --hilt: 3.9rem; }
+  .fc-route { margin-inline: 1.6rem; } .fc-ship { width: 2.5rem; margin-left: -1.25rem; } .fc-stops i { width: .35rem; height: .35rem; border-width: 1px; margin-inline: -.17rem; }
+  :root .fc-card { box-shadow: 0 1rem 2rem #0009; margin-right: 0; }
+}
+@media (prefers-reduced-motion: reduce) { .fc-duel *, .fc-ship { transition: none !important; animation: none !important; } }
+@media print { .fc-duel, .fc-route { display: none; } }

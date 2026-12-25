@@ -108,6 +108,8 @@
   const answerLine = find('.fc-answer');
   const duel = find('.fc-duel');
   const rankLine = find('.fc-rank');
+  const route = find('.fc-route');
+  const droidLine = find('.fc-droid-line');
   const result = find('.fc-result');
   const checkButton = find('.fc-check');
   const nextButton = find('.fc-next');
@@ -168,7 +170,44 @@
     duel.className = `fc-duel ${debit.length || state ? 'has-debit' : ''} ${credit.length || state ? 'has-credit' : ''} ${state}`;
     find('.fc-side-debit').textContent = debit.join(', ') || '—';
     find('.fc-side-credit').textContent = credit.join(', ') || '—';
-    if (state) sound(state === 'is-balanced' ? 'balance' : 'off');
+    if (state) sound(state.includes('is-balanced') ? 'balance' : 'off');
+  }
+
+  // The droid beside the sabers. It cheers and steadies; it never hints at an answer, and screen readers skip it.
+  const LINES = {
+    dark: {
+      right: ['The Force is strong with you.', 'Balanced, this entry is.', 'Impressive. Most impressive.', 'Calm mind, tidy books.'],
+      wrong: ['A small disturbance in the books. The reason is below.', 'Patience. Read why, and go on.', 'Even masters miss. On to the next.'],
+    },
+    light: {
+      right: ['Direct hit, sir.', 'Books secured. Carry on.', 'The commander will hear of this.', 'All squads report: balanced.'],
+      wrong: ['Missed. Troopers know the feeling.', 'Regroup. The orders are below.', 'Adjust your aim and carry on, sir.'],
+    },
+    sepia: {
+      right: ['Bounty collected.', 'Credits where credits are due.', 'Clean work, hunter.', 'That one never saw you coming.'],
+      wrong: ['That one got away. The trail is below.', 'No bounty this time. Read the tracks.', 'Every hunter misses one.'],
+    },
+  };
+  let streak = 0; // right answers in a row on this visit
+  const say = text => { droidLine.textContent = text; };
+  function cheer(right) {
+    streak = right ? streak + 1 : 0;
+    const lines = LINES[allegiance()][right ? 'right' : 'wrong'];
+    say(`${streak > 2 ? `${streak} in a row! ` : ''}${lines[answered % lines.length]}`);
+  }
+
+  // The route: a stop for each card dealt, marked by its answer, and the ship at the card being played.
+  const NUMERALS = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'];
+  function showRoute(at = position) {
+    route.hidden = queue.length < 2;
+    const shown = queue.length > 60 ? [] : queue; // every deck shuffled together is too long for stops
+    find('.fc-stops').replaceChildren(...shown.map((c, i) => element('i', { className: i < at ? `is-${saved.cards[c.key]?.last || 'right'}` : '' })), ...(shown.length ? [] : [element('i')]));
+    find('.fc-ship').style.left = `${Math.min(100, (at / Math.max(1, queue.length - 1)) * 100)}%`;
+  }
+  function showEpisode() {
+    const number = NUMERALS[decks.indexOf(deck)];
+    find('.fc-episode').replaceChildren(element('b', { textContent: number ? `Episode ${number}` : 'The saga' }),
+      deck ? deck.title : mode === 'mistakes' ? 'My mistakes return' : 'Every deck, shuffled');
   }
 
   // Ranks, by how many decks have been finished, in the words of the reader's Allegiance (navigation.js, data-theme).
@@ -186,6 +225,7 @@
   const rankNews = n => (allegiance() === 'sepia' ? `Your bounty is now ${rankName(n)}` : `You are now ${/^[AEIOU]/.test(rankName(n)) ? 'an' : 'a'} ${rankName(n)}`);
   function showRank() {
     const n = rankAt();
+    find('.fc-medals').replaceChildren(...decks.map(d => element('i', { className: saved.decks[d.key] ? 'is-lit' : '' })));
     rankLine.textContent = `${allegiance() === 'sepia' ? 'Bounty' : 'Rank'}: ${rankName(n)} · ${n} of ${decks.length} decks finished`;
   }
   new MutationObserver(showRank).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
@@ -210,6 +250,22 @@
 
   // Short sounds made in the browser (no recordings): a blade lighting, two blades meeting, and one dying down.
   let audio = null;
+  // The droid's beeps, one after another.
+  function chirp(from, notes) {
+    notes.forEach((pitch, i) => {
+      const tone = audio.createOscillator();
+      const level = audio.createGain();
+      const at = from + i * 0.13;
+      tone.frequency.setValueAtTime(pitch, at);
+      tone.frequency.linearRampToValueAtTime(pitch * 1.15, at + 0.1);
+      level.gain.setValueAtTime(0.0001, at);
+      level.gain.linearRampToValueAtTime(0.05, at + 0.02);
+      level.gain.linearRampToValueAtTime(0.0001, at + 0.11);
+      tone.connect(level).connect(audio.destination);
+      tone.start(at);
+      tone.stop(at + 0.12);
+    });
+  }
   function sound(kind) {
     const Context = window.AudioContext || window.webkitAudioContext;
     if (!look.sound || !Context) return;
@@ -217,6 +273,7 @@
     audio.resume();
     const t = audio.currentTime;
     const [notes, length] = { ignite: [[[70, 130]], 0.5], balance: [[[110, 110], [165, 165], [220, 220]], 1.1], off: [[[120, 60]], 0.7] }[kind];
+    if (kind !== 'ignite') chirp(t + 0.45, kind === 'balance' ? [900, 1250, 1700] : [700, 480]);
     for (const [from, to] of notes) {
       const tone = audio.createOscillator();
       const level = audio.createGain();
@@ -272,6 +329,7 @@
     againButton.hidden = true;
     nextButton.textContent = 'Next card';
     renderBooks();
+    showEpisode();
     noteSaved(resume && fits && position ? `Picked up where you left off, at card ${position + 1}.` : '');
     showCard();
   }
@@ -302,6 +360,8 @@
     answerBar.hidden = false;
     nextButton.hidden = true;
     showAnswer();
+    showRoute();
+    say(position ? 'Next card. Take all the time you need.' : 'Beep! Light one blade for each side. No hurry.');
     deal();
   }
 
@@ -371,6 +431,7 @@
     );
     post(card);
     sabers(card.debit, card.credit, right ? 'is-balanced' : 'is-off');
+    cheer(right);
 
     const record = saved.cards[card.key] || { right: 0, wrong: 0 };
     record[right ? 'right' : 'wrong'] += 1;
@@ -379,6 +440,7 @@
     touched = true;
     remember(position + 1); // answered: a reload deals the next card
     fillDecks();
+    showRoute(position + 1);
     noteSaved('');
 
     answerBar.hidden = true;
@@ -467,7 +529,8 @@
     const now = rankAt();
     const rose = now > rankBefore;
     if (rose) showResult('is-right', rankNews(now));
-    sabers([], [], rose ? 'is-balanced' : '');
+    sabers([], [], rose ? 'is-balanced is-promoted' : '');
+    say(rose ? 'Beep-boop! A new medal for your wall.' : 'Journey complete. Rest, or fly on.');
     if (following) {
       nextButton.textContent = `Next deck: ${following.title}`;
       nextButton.dataset.deck = String(index + 1);
@@ -492,7 +555,12 @@
     const other = input.name === 'debit' ? 'credit' : 'debit';
     input.closest('li').querySelector(`input[name="${other}"]`).checked = false;
   });
-  rows.addEventListener('change', event => { showAnswer(); if (event.target.checked) sound('ignite'); });
+  rows.addEventListener('change', event => {
+    showAnswer();
+    const lit = [chosen('debit'), chosen('credit')].filter(names => names.length).length;
+    say(['Both blades are dark. Choose when you are ready.', 'One blade is lit. Every entry has two sides.', 'Both blades are lit. Check it when you are ready.'][lit]);
+    if (event.target.checked) sound('ignite');
+  });
 
   form.addEventListener('submit', event => {
     event.preventDefault();
