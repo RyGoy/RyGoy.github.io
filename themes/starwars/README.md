@@ -41,9 +41,8 @@ so it is the design visitors see.
       desert; the stormtrooper; Vader with a purple blade over his kneeling apprentice.
     - `foot-*.jpg` (the footer): Boba Fett on the battlefield, with sky added above him so he stands low; Vader leading his stormtroopers; Vader with the purple blade among the stars.
   - `images/starwars/stars.svg` (Hunter's and Force's pages) and `specks.svg` (the grains on Trooper's white).
-  - `share-band-sith.jpg` and `share-foot-balance.jpg`: the link previews (1200 by 630): the home page shows Force's
-    header (Anakin and Vader back to back), every other page Hunter's footer. Set in `overlay.toml` (`params.link_preview`, `params.link_preview_home`), in place of the site's
-    Grand Fluff Auto card. The archive's posts and comments show neither: each shows one of six cards (`share-hero-balance.jpg`,
-    `share-foot-balance.jpg` and the four `share-hero-sith.jpg`, `share-hero-trooper.jpg`, `share-foot-sith.jpg`, `share-foot-trooper.jpg`, cropped
-    to 1200 by 630 round the focal points `starwars.css` gives those pictures), chosen by the post's address
-    (`params.link_preview_random`).
+  - `share-*.jpg`: the link previews (1200 by 630), set in `overlay.toml`. The home page shows Force's footer
+    (`share-foot-sith.jpg`, `params.link_preview_home`). Every other page without a picture of its own, and every post and
+    comment, shows one of six, chosen by its address (`params.link_preview_random`): the three themes'
+    headers (`band`), Trooper's and Force's footers (`foot`), and the Better-Than-Jesus poster. `share-hero-*.jpg` and
+    `share-foot-balance.jpg` are not set any more; they stay because links shared earlier still load them.

@@ -7,18 +7,21 @@
        3. the first picture in the page's text (a Markdown image).
      Only pictures a link preview can show: jpg, png, gif and webp, at most 4096 pixels either way (no svg, no video, not the
      old /img/ ones, which are gone); a page whose own picture is not one of these gets the card.
-     A page with none of these gets the design's card, params.link_preview (the footer's picture in the Star Wars design),
-     and the home page its own card (params.link_preview_home) when the design sets one. The site's config.toml sets no
-     card or random cards: with none, a page that has no picture of its own has no preview picture.
+     A page with none of these gets one of the same random cards, chosen by its own address, and the home page its own card
+     (params.link_preview_home) when the design sets one. The site's config.toml sets no cards: with none, a page that has no
+     picture of its own has no preview picture.
      Returns a dict: src (a path under the site, or an address), w and h (the picture's size, or 0 when not known), alt, and
      own (true for the page's own picture, false for the card). An empty dict when there is none. */}}
 {{ $out := dict }}
 {{ $raster := `(?i)\.(jpe?g|png|gif|webp)(\?.*)?$` }}
-{{ if .Params.id }}{{ with site.Params.link_preview_random }}
-  {{ $key := $.Permalink }}{{ if isset $.Params "post_id" }}{{ $key = $.Parent.Permalink }}{{ end }}
-  {{ $card := index . (mod (hash.FNV32a $key) (len .)) }}
-  {{ $out = dict "src" $card.image "w" (int $card.image_width) "h" (int $card.image_height) "alt" $card.image_alt "own" false }}
-{{ end }}{{ end }}
+{{ $card := dict }}
+{{ with site.Params.link_preview_random }}
+  {{ $key := $.Permalink }}{{ if and $.Params.id (isset $.Params "post_id") }}{{ $key = $.Parent.Permalink }}{{ end }}
+  {{ $card = index . (mod (hash.FNV32a $key) (len .)) }}
+{{ end }}
+{{ with and .IsHome site.Params.link_preview_home }}{{ $card = . }}{{ end }}
+{{ with $card }}{{ $card = dict "src" .image "w" (int .image_width) "h" (int .image_height) "alt" .image_alt "own" false }}{{ end }}
+{{ if .Params.id }}{{ $out = $card }}{{ end }}
 {{ if not $out }}{{ with .Params.cover }}{{ with resources.Get . }}
   {{ $img := .Resize (printf "%dx jpg q85" .Width) }}
   {{ $out = dict "src" $img.Permalink "w" $img.Width "h" $img.Height "alt" ($.Params.cover_alt | default (printf "Cover of %s" $.Title)) "own" true }}
@@ -44,11 +47,5 @@
 {{ end }}
 {{/* X and other scrapers refuse a picture over 4096 pixels either way (some recovered photos are 700 by 10,000): that page gets the card. */}}
 {{ if and $out (or (gt $out.w 4096) (gt $out.h 4096)) }}{{ $out = dict }}{{ end }}
-{{ if not $out }}
-  {{ $card := site.Params.link_preview }}
-  {{ with and .IsHome site.Params.link_preview_home }}{{ $card = . }}{{ end }}
-  {{ with $card }}{{ with .image }}
-    {{ $out = dict "src" . "w" (int $card.image_width) "h" (int $card.image_height) "alt" $card.image_alt "own" false }}
-  {{ end }}{{ end }}
-{{ end }}
+{{ if not $out }}{{ $out = $card }}{{ end }}
 {{ return $out }}

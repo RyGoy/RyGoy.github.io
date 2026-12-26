@@ -79,11 +79,12 @@ cloudflare_token = "61cac0fcf395456db40abe04b363fb3b"
 worker = "https://ttfl-stats.commentaryttfl.workers.dev"
 
 # Link previews when a page is shared (Open Graph and Twitter tags in layouts/partials/head.html, and the articles'
-# structured data): a page shows its own picture when it has one (layouts/partials/share-image.html: a post's recovered
-# picture, a Library book's cover, image in the front matter, the first picture in its text). The site sets no card of its
-# own; a design gives the pages that have no picture one (params.link_preview, 1200 by 630, with image_width, image_height
-# and image_alt; the Star Wars design's overlay.toml uses the footer's picture) and the home page, if it wants, another
-# (params.link_preview_home). With none, such a page has no preview picture. The Grand Fluff Auto cover is not a preview.
+# structured data): a page shows its own picture when it has one (layouts/partials/share-image.html: a Library book's
+# cover, image in the front matter, the first picture in its text). The site sets no card of its own; a design gives the
+# pages that have no picture, and every post and comment, one of a list of cards (params.link_preview_random, 1200 by
+# 630, with image_width, image_height and image_alt; the Star Wars design's overlay.toml has six) and the home page, if
+# it wants, its own (params.link_preview_home). With none, such a page has no preview picture. The Grand Fluff Auto
+# cover is not a preview.
 
 # The Grand Fluff Auto pop-up's picture (layouts/partials/footer.html), shown 300 pixels wide. Its text is in the
 # template, with its links.
