@@ -41,10 +41,9 @@ so it is the design visitors see.
       desert; the stormtrooper; Vader with a purple blade over his kneeling apprentice.
     - `foot-*.jpg` (the footer): Boba Fett on the battlefield, with sky added above him so he stands low; Vader leading his stormtroopers; Vader with the purple blade among the stars.
   - `images/starwars/stars.svg` (Hunter's and Force's pages) and `specks.svg` (the grains on Trooper's white).
-  - `share-hero-balance.jpg` and `share-foot-balance.jpg`: the link previews (1200 by 630, cut from Hunter's main and
-    footer pictures, Hunter being the theme a first visit opens in): the home page shows its main picture, every other
-    page the footer's. Set in `overlay.toml` (`params.link_preview`, `params.link_preview_home`), in place of the site's
-    Grand Fluff Auto card. The archive's posts and comments show neither: each shows one of six cards (`share-*-balance.jpg`
-    and the four `share-hero-sith.jpg`, `share-hero-trooper.jpg`, `share-foot-sith.jpg`, `share-foot-trooper.jpg`, cropped
+  - `share-band-sith.jpg` and `share-foot-balance.jpg`: the link previews (1200 by 630): the home page shows Force's
+    header (Anakin and Vader back to back), every other page Hunter's footer. Set in `overlay.toml` (`params.link_preview`, `params.link_preview_home`), in place of the site's
+    Grand Fluff Auto card. The archive's posts and comments show neither: each shows one of six cards (`share-hero-balance.jpg`,
+    `share-foot-balance.jpg` and the four `share-hero-sith.jpg`, `share-hero-trooper.jpg`, `share-foot-sith.jpg`, `share-foot-trooper.jpg`, cropped
     to 1200 by 630 round the focal points `starwars.css` gives those pictures), chosen by the post's address
     (`params.link_preview_random`).
