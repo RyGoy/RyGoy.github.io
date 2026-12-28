@@ -1244,8 +1244,8 @@ iframe.video-embed { border: 1px solid var(--line); }
 /* The card is a cream index card on a small stack, so the game stands apart from the dark archive
    panels: a red rule under the column headings, blue ruled lines between the accounts. */
 .fc-card {
-  --card: #ece2c9; --card-ink: #2a2419; --card-muted: #6b604c; --card-rule: #a8383d; --card-line: #8ea4b866;
-  --card-right: #3d6b2b; --card-wrong: #a02e2e;
+  --card: #ece2c9; --card-ink: #2a2419; --card-muted: #6b604c; --card-rule: #990011; --card-line: #8ea4b866;
+  --card-right: #3d6b2b; --card-wrong: #990011;
   color-scheme: light; position: relative; margin: 0 .9rem 1.5rem 0; padding: 2rem clamp(1.25rem, 3.5vw, 3rem) 1.75rem;
   color: var(--card-ink); background: linear-gradient(160deg, #f3ead3, var(--card) 60%); border-radius: 6px;
   box-shadow: .45rem .45rem 0 -1px #d2c6aa, .9rem .9rem 0 -2px #b3a688, 0 1.5rem 3rem #000b;

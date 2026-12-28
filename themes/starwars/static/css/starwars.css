@@ -60,9 +60,9 @@
   --line: #cdcdc8;
   --accent: #1c1c1c;
   --accent-deep: #77777a;
-  --accent-bright: #c4101d;
+  --accent-bright: #990011;
   --accent-pale: #000000;
-  --accent-2: #c4101d;
+  --accent-2: #990011;
   --info: #1f5fbf;
   --shadow: #5a5a5a;
   --stone: url("../images/starwars/specks.svg") 0 0 / 480px 480px;
@@ -80,7 +80,7 @@
   --text-bright: #ffffff;
   --line: #3b1b1e;
   --accent: #e3283a;
-  --accent-deep: #8c1220;
+  --accent-deep: #990011;
   --accent-bright: #ff5c66;
   --accent-pale: #ffd3d6;
   --accent-2: #8a5cff;
@@ -406,8 +406,8 @@ body::after, .hero-copy::before, .sidebar::after, .site-footer::before, .site-fo
 .door-ways .door-main, .door-search button { justify-content: center; min-height: 2.75rem; padding: .4rem 1.1rem; font: inherit; font-size: 1rem; font-weight: 600; text-decoration: none; cursor: pointer; border: 1px solid var(--accent-2); border-radius: 0; }
 .door-ways .door-main { color: #fff; background: var(--door-fill, var(--accent-2)); }
 .door-ways .door-main:hover { text-decoration: underline; }
-:root[data-theme="dark"] { --door-fill: #b3202f; }
-:root[data-theme="dark"] .door-ways .door-main { border-color: #b3202f; }
+:root[data-theme="dark"] { --door-fill: #990011; }
+:root[data-theme="dark"] .door-ways .door-main { border-color: #990011; }
 .door-search { display: flex; }
 .door-search input { flex: 1; min-width: 0; min-height: 2.75rem; padding: .4rem .7rem; font: inherit; font-size: 1rem; color: var(--text); background: var(--bg); border: 1px solid var(--accent-deep); border-right: 0; border-radius: 0; }
 .door-search button { color: var(--text-bright); background: transparent; border-color: var(--accent-deep); }
