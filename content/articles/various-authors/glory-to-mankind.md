@@ -62,7 +62,7 @@ Something "bad" must happen, and it will happen soon; the accounting says so. It
 
 It didn't have to be a bloodbath. In an article about beating the courts at their own game, he wrote that "you won't have to put innocent people in harm's way", and that "we can reduce our bloodshed to a minimum". Don't take that for mercy. "Bloodshed is only useful when the people shedding blood have no money," he went on. "Otherwise, it's just bad for business."[^minimum]
 
-He could drop the act, too. Just before Christmas in 2013, about six weeks before he said he wasn't out to save anybody, he told them that if they didn't have a clue by the time it happened, "you're one of the 'bad guys', and you deserve what you've got coming." The NOTICE went on:
+It could seem he was "nicer" than he let on too. Just before Christmas in 2013, about six weeks before he said he wasn't out to save anybody, he told them that if they didn't have a clue by the time it happened, "you're one of the 'bad guys', and you deserve what you've got coming." The NOTICE went on:
 
 > I'm TRYING to save you, but you fiddle while Rome burns. Play if you want, but when you realize I've put out lifeboats and you try to board them, you will find out THEN that it's too late...[^trying]
 
