@@ -81,7 +81,9 @@ Jordan Peterson talks about responsibility, but he is wrong about Ayn Rand and a
 Medical Tyranny,\
 Government-sanctioned Murder,\
 Mutilated Children,\
-More than a fifth of Gen Z wiped out, more than 36 million abortions, so Grandmothers could be replaced with vapid whores,\
+More than a fifth of Gen Z wiped out,\
+More than 36 million abortions,\
+Grandmothers being replaced with vapid whores,\
 Unfathomable debt, and\
 Books that must balance.
 
